@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>반도체공학 Ch.10 — MOSFET 기초 · 강의 통합 해설 (Overview + 14~24쪽)</title>
+<title>반도체공학 Ch.10 — MOSFET 기초 · 강의 통합 해설 (1~24쪽 전체)</title>
 <style>/* 강의 통합 해설 표준 서식. build_html.py 에서 <style> 안에 그대로 넣는다. */
 :root{--ink:#1a1a1a;--dim:#6b7280;--line:#e3e7ec;--navy:#12305e;--acc:#0057b8;
       --bg:#fff;--soft:#f5f8fc;--code:#f7f9fb;--hand:#c0392b;--handbg:#fff5f4;
@@ -103,14 +103,14 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 </head>
 <body>
 <div class="wrap" id="top">
-<h1>반도체공학 Ch.10 — MOSFET 기초 · 강의 통합 해설 (Overview + 14~24쪽)</h1>
-<div class="intro">Ch.10 LMS 강의 영상 앞부분(Overview 판서)을 쪽마다 정리했다. 슬라이드 2쪽은 제목만 인쇄돼 있고 <b>본문은 전부 판서</b>라, 판서가 쌓이는 순서대로 사진 8장과 교수님 말을 나란히 붙였다. 고등학교 수학만 알면 읽히도록 풀었다. 이번 장의 뼈대는 하나다: <b>MOSFET 을 이해한다는 것은 MOS 를 이해하는 것이다.</b> 게이트 전압이 반도체 표면의 홀을 밀어내 <b>공핍층</b>을 만들고, 더 세게 걸면 <b>전도 채널</b>이 생긴다. 그 "얼마나 세게"를 계산하는 것이 이 장의 앞부분이다. 뒤이어 <b>14~24쪽</b>(LMS 영상 ②)에서 MOS 의 <b>C-V 특성</b>, MOSFET 의 <b>구조 · 동작 · I-V 식</b>, <b>body effect</b>, <b>CMOS</b> 까지 간다.</div>
+<h1>반도체공학 Ch.10 — MOSFET 기초 · 강의 통합 해설 (1~24쪽 전체)</h1>
+<div class="intro">Ch.10 LMS 강의 영상 앞부분(Overview 판서)을 쪽마다 정리했다. 슬라이드 2쪽은 제목만 인쇄돼 있고 <b>본문은 전부 판서</b>라, 판서가 쌓이는 순서대로 사진 8장과 교수님 말을 나란히 붙였다. 고등학교 수학만 알면 읽히도록 풀었다. 이번 장의 뼈대는 하나다: <b>MOSFET 을 이해한다는 것은 MOS 를 이해하는 것이다.</b> 게이트 전압이 반도체 표면의 홀을 밀어내 <b>공핍층</b>을 만들고, 더 세게 걸면 <b>전도 채널</b>이 생긴다. 그 "얼마나 세게"를 계산하는 것이 이 장의 앞부분이다. <b>3~13쪽</b>에서 MOS 밴드 그림으로 <b>문턱 전압 식</b>을 유도하고, <b>14~24쪽</b>(LMS 영상 ②)에서 MOS 의 <b>C-V 특성</b>, MOSFET 의 <b>구조 · 동작 · I-V 식</b>, <b>body effect</b>, <b>CMOS</b> 까지 간다.</div>
 <div class="cov ok"><b>LMS 강의 영상 00:00~10:28</b>(영상 전체 1:10:35) 화면 녹화 11분 54초 · 자동 전사 138줄을 쪽별로 전부 배정했다. 판서 캡처 <b>8장</b>(쌓여 가는 순서).</div>
 <div class="cov ok"><b>+ 12/02 오프라인 수업</b> 녹음 32:15~71:51(40분 · 자동 전사 826줄)을 전부 배정했다. Overview 를 다시 짚은 부분(공핍층 · inversion · 트랜지스터 종류)은 <a href="#rv1">수업 ①</a>, MOS 밴드 그리기 · flat band 는 <a href="#rv2">수업 ②</a>에 넣었다. 앞 32분은 Ch.9 몫이라 <a href="ch9-full.html#s905">Ch.9 통합 해설</a>에 있다. 판서 사진 <b>13장</b>(카톡 전송본). 손글씨 판서 정리 PDF: <a href="ch910-1202.pdf">ch910-1202.pdf</a>.</div>
 <div class="cov ok"><b>+ LMS 강의 영상 ② 14~24쪽</b> 화면 녹화 <b>62분 18초</b>(2026-12-06 · 영어 강의 · 자동 전사 648줄)를 쪽별로 전부 배정했다. 11쪽 모두 원문을 화면에서 옮겼고, 쪽마다 필기가 다 쌓인 화면 <b>11장</b>을 붙였다 → <a href="#w0">14쪽부터</a>.</div>
-<div class="cov bad"><b>빈 곳</b>: <b>3~13쪽</b>(MOS 밴드 · 일함수 · 산화막 전하 · V<sub>FB</sub> · V<sub>T</sub> 유도) 강의 영상이 아직 없다. 첫 녹화가 영상 10:28 에서 끝났고, 이번 녹화는 14쪽부터 시작한다. 12/02 수업 ②가 4 · 9 · 11쪽 내용 일부를 판서로 다뤘다.</div>
+<div class="cov ok"><b>+ LMS 강의 영상 ① 재녹화</b> 4토막 <b>73분 53초</b>(2026-12-06)로 영상 ① 전체(1:10:35)를 다시 받았다. 첫 녹화 뒤 <b>10:28~1:10:35</b> 를 전부 배정 — 2쪽 판서 뒷부분과 <a href="#u0">3~13쪽</a>(한국어 16:10 까지 · 그 뒤 영어 · 자동 전사 724줄). 쪽 사진 <b>12장</b>. 이로써 <b>1~24쪽 강의 영상이 빈 곳 없이</b> 다 들어왔다.</div>
 <div class="legend"><span><i class="chip c1"></i>원문</span><span><i class="chip c5"></i>강의에서 한 말</span><span><i class="chip c7"></i>판서</span><span><i class="chip c6"></i>자료에 없는 내용</span><span><i class="chip c3"></i>시험 포인트</span><span><i class="chip c4"></i>정리 · 배경</span></div>
-<div class="toc"><b>목차</b><a href="#s1">1쪽 · 표지</a><a href="#s2">2쪽 · Overview — MOSFET 은 결국 MOS</a><a href="#rv1" class="apx">12/02 수업 ① · 공핍층 · 왜 inversion · JFET/MESFET</a><a href="#rv2" class="apx">12/02 수업 ② · MOS 밴드 그리기 · flat band</a><a href="#s14">14쪽 · C-V ① 축적</a><a href="#s15">15쪽 · C-V ② 공핍 · C′<sub>min</sub></a><a href="#s16">16쪽 · C-V ③ 반전 · 곡선 · V<sub>FB</sub></a><a href="#s17">17쪽 · 주파수 효과</a><a href="#s18">18쪽 · MOSFET 네 종류</a><a href="#s19">19쪽 · 동작 ① 채널 전도도</a><a href="#s20">20쪽 · 동작 ② 핀치오프 · 포화</a><a href="#s21">21쪽 · I-V 식 · μ · V<sub>T</sub> 추출</a><a href="#s22">22쪽 · p-채널 · g<sub>m</sub></a><a href="#s23">23쪽 · body effect</a><a href="#s24">24쪽 · CMOS</a><a href="#s901" class="apx">부록 · 강조 포인트 모음</a><a href="#s903" class="apx">부록 · 녹화 전사 전문</a><a href="#s905" class="apx">부록 · 12/02 녹음 전사</a><a href="#s906" class="apx">부록 · 영상 ② 전사</a><a href="#s904" class="apx">부록 · 읽는 법 · 출처</a></div>
+<div class="toc"><b>목차</b><a href="#s1">1쪽 · 표지</a><a href="#s2">2쪽 · Overview — MOSFET 은 결국 MOS</a><a href="#s3">3쪽 · Contents</a><a href="#s4">4쪽 · MOS 구조 · 커패시터</a><a href="#s5">5쪽 · 축적 · 공핍</a><a href="#s6">6쪽 · 반전층</a><a href="#s7">7쪽 · 문턱 반전 2φ<sub>fp</sub></a><a href="#s8">8쪽 · 문턱 반전 (n형)</a><a href="#s9">9쪽 · 일함수 차 φ<sub>ms</sub></a><a href="#s10">10쪽 · 폴리실리콘 게이트</a><a href="#s11">11쪽 · flat band V<sub>FB</sub></a><a href="#s12">12쪽 · 문턱 전압 V<sub>TN</sub></a><a href="#s13">13쪽 · 문턱 전압 V<sub>TP</sub></a><a href="#rv1" class="apx">12/02 수업 ① · 공핍층 · 왜 inversion · JFET/MESFET</a><a href="#rv2" class="apx">12/02 수업 ② · MOS 밴드 그리기 · flat band</a><a href="#s14">14쪽 · C-V ① 축적</a><a href="#s15">15쪽 · C-V ② 공핍 · C′<sub>min</sub></a><a href="#s16">16쪽 · C-V ③ 반전 · 곡선 · V<sub>FB</sub></a><a href="#s17">17쪽 · 주파수 효과</a><a href="#s18">18쪽 · MOSFET 네 종류</a><a href="#s19">19쪽 · 동작 ① 채널 전도도</a><a href="#s20">20쪽 · 동작 ② 핀치오프 · 포화</a><a href="#s21">21쪽 · I-V 식 · μ · V<sub>T</sub> 추출</a><a href="#s22">22쪽 · p-채널 · g<sub>m</sub></a><a href="#s23">23쪽 · body effect</a><a href="#s24">24쪽 · CMOS</a><a href="#s901" class="apx">부록 · 강조 포인트 모음</a><a href="#s903" class="apx">부록 · 녹화 전사 전문</a><a href="#s905" class="apx">부록 · 12/02 녹음 전사</a><a href="#s906" class="apx">부록 · 영상 ② 전사</a><a href="#s907" class="apx">부록 · 영상 ① 재녹화 전사</a><a href="#s904" class="apx">부록 · 읽는 법 · 출처</a></div>
 
 <!-- ===================== 1쪽 ===================== -->
 <h2 id="s1">1쪽<small>표지 (영상 00:00~00:15)</small></h2>
@@ -191,9 +191,152 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="said"><b>강의</b> <span class="ts">08:49</span> "이 MOS structure 를 배우게 되면 이 목적이 뭘까요? 아까 제가 말씀드렸던 MOSFET 에서 전류가 흐른다는 것은 … conductive channel 이 만들어진다는 건데, conductive channel 이 <b>언제</b> 만들어지느냐 라는 게 우리가 궁금한 거죠. 게이트 전압을 얼마를 걸어야 이 conductive 채널이 만들어지냐."</div>
 <div class="said"><b>강의</b> <span class="ts">09:24</span> "그래서 이 MOS 스트럭처를 <b>MOS 캐패시터</b>라고 얘기를 합니다. 왜냐하면 전하를 모으는 거기 때문에 마치 캐패시터처럼 보이는 거죠. 그래서 MOS 캐패시터 구조를 이용해 가지고 얼마만큼의 게이트 전압을 걸어줬을 때 얘가 컨덕티브 채널을 만들 수 있냐 라는 그런 것들 이제 배우게 될 겁니다."</div>
 <div class="said"><b>강의</b> <span class="ts">09:48</span> "그게 사실 <b>상당히 많이 나옵니다</b>, 그 부분이 — 이 유도하는 과정이."</div>
-<div class="said"><b>강의</b> <span class="ts">09:54</span> "MOS 구조를 이용해서 게이트 전압이 필요하다 라는 걸 했었는데 … 좀 지워 가겠습니다. [판서를 지우기 시작] 그래서 여기 MOS 가 이렇게 있었잖아요. 그럼 얘를 이제 옆으로…" <span class="hand">(녹화 여기서 끝 — 영상 10:28)</span></div>
+<div class="said"><b>강의</b> <span class="ts">09:54</span> "MOS 구조를 이용해서 게이트 전압이 필요하다 라는 걸 했었는데 … 좀 지워 가겠습니다. [판서를 지우기 시작] 그래서 여기 MOS 가 이렇게 있었잖아요. 그럼 얘를 이제 옆으로…" <span class="hand">(첫 녹화는 여기서 끝 — 이어지는 부분은 아래 「이어서」)</span></div>
 <div class="exam"><b>★ 시험 포인트</b> — 09:48 "<b>상당히 많이 나옵니다 — 이 유도하는 과정이</b>". 가리키는 것은 MOS 커패시터로 "채널이 생기는 게이트 전압"(문턱 전압)을 유도하는 과정이다. Overview 전체에서 "나온다"는 말이 붙은 곳은 여기 한 곳이다. 다음 녹화 구간이 바로 그 유도이므로 <b>유도 순서를 통째로</b> 따라가 둘 것.</div>
 <div class="key"><b>정리 — Ch.10 Overview 한 장 요약</b><br>MOSFET = <b>MOS 구조</b>(금속 / SiO₂ / p 반도체) + <b>전계효과</b>(전기장으로 켬). 채널은 소스·드레인과 무관하게 <b>게이트 밑 MOS</b>에서 생긴다. 게이트에 + → 전기장 → 홀이 <b>drift 로 먼저 밀려나</b> 공핍층(pn 접합은 diffusion 으로 만듦) → 더 걸면 전자가 모여 <b>전도 채널</b>. 공핍층은 저항·전기장이 가장 큰 곳이라 소자 성능과 파괴를 좌우한다. MOS 는 전하를 모으므로 <b>MOS 커패시터</b>. 이 장 앞부분의 목표: <b>게이트 전압을 얼마 걸어야 채널이 생기나</b>를 유도한다("상당히 많이 나옵니다").</div>
+
+<h3>이어서 — 판을 지우고 다시 그린 Overview (영상 10:15~13:42)</h3>
+<div class="board"><b>판서</b> <span class="ts">10:15~13:42</span> <span class="hand">[판서] 오른쪽 위 "Energy band diagram", MOS 를 옆으로 눕혀 "M | ox | semi" 상자, 아래 "V → Threshold voltage" 크게 동그라미, "③ C-V 특성", "④ MOSFET 동작원리 I-V", 오른쪽 아래 "MOS FET" 의 MOS 에 겹동그라미</span><br><img src="img/ch10/u_s02.jpg" alt="2쪽 판서 최종 — 영상 13:42" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="fig">첫 녹화가 끊긴 10:28 바로 뒤부터다. 이 부분 전사는 한국어 자동 전사(whisper small)라 깨진 곳이 많아, 인용은 뜻을 살려 고쳤다.</div>
+<div class="row"><div class="orig"><span class="hand">[판서] M | ox | semi (MOS 를 옆으로 눕힘) → Energy band diagram</span></div><div class="exp">세로로 쌓은 MOS(위 금속, 가운데 산화막, 아래 반도체)를 <b>옆으로 눕혀서</b> 왼쪽부터 M · O · S 로 놓는다. 그래야 6장 pn 접합 · 9장 금속–반도체 접촉 때처럼 <b>가로축이 위치인 에너지 밴드 그림</b>을 그릴 수 있다. 그리는 규칙도 같다: 각 물질의 일함수를 놓고, 붙이면 페르미 준위가 일직선이 되고, 그 과정에서 계면 근처 밴드가 휜다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">10:35~11:12</span> "여기 MOS 가 이렇게 있었잖아요. 그럼 얘를 이제 옆으로 돌리는 거예요. 메탈, 옥사이드, 세미컨덕터 이렇게 돌려놓고 얘에 대한 에너지 밴드 다이어그램을 그리는 겁니다. … 이렇게 붙였을 때도 마찬가지로 페르미 레벨이 얼라인을 하게 되는 거고요. 그리고 … 밴드 밴딩을 하게 되는데, … 앞에서 배운 에너지 밴드 다이어그램 그렸던 기술들을 다 이용해서 얘를 잘 그려 주면"</div>
+<div class="row"><div class="orig"><span class="hand">[판서] V → Threshold voltage (큰 동그라미)</span></div><div class="exp">밴드 그림을 잘 그리면 나오는 답이 하나다: 반도체 안에 전도 채널을 만들려면 <b>금속에 몇 V 를 걸어야 하나</b>. 그 값이 전자회로에서 외운 <b>문턱 전압 V<sub>T</sub></b> 다. 이번엔 외우는 게 아니라 <b>밴드 그림에서 유도</b>한다 — 그게 3~13쪽 전부다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">11:15~11:49</span> "그러면 우리가 세미컨덕터 내부에서 컨덕티브 채널을 만들 수 있는, 금속에 걸어야 되는 전압값을 알 수가 있습니다. 그때 이 전압값이 전자회로 시간에 많이 배웠던 <b>threshold voltage</b> 입니다. 그래서 이 챕터 10에서 <b>가장 많이 시간을 할애하게 되는</b> 게 사실은 이 threshold voltage 가 어떻게 정의가 되냐, 이거를 이해를 하는 게 … 가장 시간이 많이 드는 단계죠."</div>
+<div class="row"><div class="orig"><span class="hand">[판서] ③ C-V 특성 / ④ MOSFET 동작원리 I-V</span></div><div class="exp">장 전체 순서: ① MOS 구조 → ② 그걸로 V<sub>T</sub> 찾기 → ③ MOS 가 커패시터이니 <b>C-V 특성</b>, 주파수에 따라 어떻게 달라지나(→ <a href="#s16">16쪽</a> · <a href="#s17">17쪽</a>) → ④ MOSFET <b>동작 원리와 I-V 식</b>을 소자 수준에서(→ <a href="#s19">19~22쪽</a>).</div></div>
+<div class="said"><b>강의</b> <span class="ts">11:58~12:38</span> "그런 다음에 배우는 것이 바로 capacitance–voltage 특성입니다. CV 특성이라고 부르는데, 이게 MOS 캐패시터이기 때문에 … 주파수 특징에 따라서 어떻게 달라지는지 그런 거를 살펴볼 거고요. … 네 번째로 배우는 것이 바로 MOSFET 의 동작 원리 및 IV 관계식인 거죠. … 소자 단위에서 조금 더 자세히 살펴보게 될 겁니다."</div>
+<div class="said"><b>강의</b> <span class="ts">12:44~13:39</span> "이번 챕터에서 사실 <b>가장 어려운 부분</b>은 이 MOS 캐패시터의 에너지 밴드 다이어그램을 그리고, 이걸 이용해서 threshold voltage 식을 유도하는 — 이 과정이 사실 여러분들이 제일 어려울 거예요. 그래서 플랫 밴드 볼테이지라든지, … 워크 펑션 디퍼런스라든지 그런 것들을 하게 되는데 그 부분이 조금 헷갈릴 수는 있습니다. 그런데 <b>이 과정이 중요하고</b>, 그리고 최종적으로 얻게 되는 이 threshold voltage 식, 이게 상당히 많은 의미를 가지고 있기 때문에 이 부분을 <b>중점적으로</b> 보시면 좋을 것 같습니다. 이 뒷부분은 사실 좀 쉬운 내용이 많이 있고요."</div>
+<div class="exam"><b>★ 시험 포인트</b> — 09:48 "상당히 많이 나옵니다"에 이어 12:44~13:31 에서 다시: <b>MOS 밴드 그림 → flat band voltage · work function difference → threshold voltage 식</b> 유도가 가장 어렵고 가장 중요하다. 뒤(C-V · I-V)는 "쉬운 내용". 그 유도가 <a href="#s7">7쪽</a>~<a href="#s13">13쪽</a>이다.</div>
+
+
+<!-- ===================== LMS 영상 ① 이어서 (3~13쪽) ===================== -->
+<h2 id="u0" style="background:#1f4f7a">LMS 강의 영상 ① 이어서 — 3쪽 ~ 13쪽<small>Contents · MOS 구조 · 축적/공핍/반전 · 문턱 반전 · 일함수 차 · 폴리실리콘 게이트 · flat band · 문턱 전압 유도 (화면 녹화 4토막 73:53 · 2026-12-06)</small></h2>
+<div class="fig">영상 ① 을 처음부터 끝(1:10:35)까지 다시 녹화한 것 가운데 <b>13:42 이후</b>를 여기 옮겼다(앞부분은 위 2쪽). 3쪽까지는 <b>한국어</b>, 4쪽(16:10)부터는 <b>영어</b> 강의다 — 한국어 Overview 를 따로 찍어 앞에 붙인 영상으로 보인다(16:03 "오늘은 수업을 마치도록 하겠습니다" 뒤에 영어 강의가 처음부터 시작). 아래 <span class="ts" style="display:inline-block;font-family:Consolas,monospace;font-size:12px;background:var(--saidb);color:#fff;border-radius:3px;padding:0 5px">mm:ss</span> 는 <b>영상 ① 시각</b>이다(셋째 토막 화면의 플레이어 표시 43:02 로 맞춤, ±3초). 쪽 사진은 그 쪽을 넘기기 직전, 필기가 다 쌓인 화면이다.</div>
+
+<!-- ===================== 3쪽 ===================== -->
+<h2 id="s3">3쪽<small>Contents — 이 장의 순서 (영상 13:42~16:10 · 한국어)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">13:42~16:10</span> <span class="hand">[필기] 10.1 MOS Structure → "threshold voltage", 10.2 옆 "f", 10.3 옆 "I-V characteristics", 10.5 CMOS 의 C 에 동그라미 → "Complementary", 가운데 큰 동그라미 안 "PMOS" "NMOS" → "logic gate"</span><br><img src="img/ch10/u_s03.jpg" alt="3쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="row"><div class="orig">10.1 The Two-Terminal MOS Structure <span class="hand">→ threshold voltage</span><br>10.2 Capacitance-Voltage Characteristics <span class="hand">→ f</span><br>10.3 The Basic MOSFET Operation <span class="hand">→ I-V characteristics</span><br><span style="color:#999">10.4 Frequency Limitations</span><br>10.5 The CMOS Technology</div><div class="exp">2쪽 판서를 목차로 다시 정리한 쪽이다.<br>• 10.1 <b>두 단자 MOS</b>(게이트와 기판뿐, 소스·드레인 없음) → 목표는 <b>V<sub>T</sub> 식</b>.<br>• 10.2 <b>C-V</b> → 필기 "f" 는 주파수(frequency) 효과(<a href="#s17">17쪽</a>).<br>• 10.3 <b>MOSFET 동작</b> → I-V 식.<br>• 10.4 는 <b>회색</b> — 이번 강의에서 <b>다루지 않는다</b>.<br>• 10.5 CMOS — 간단히 소개만.</div></div>
+<div class="said"><b>강의</b> <span class="ts">13:46~14:30</span> "먼저 우리 시작은 여기 MOS structure 부터. MOS structure 를 MOS capacitor 라고 많이 부른다고 했고요. 그래서 이것을 먼저 한 다음에, 이거를 이용해서 제가 아까 얘기한 threshold voltage 식을 유도하는 — 이게 이제 첫 번째 목표라고 생각을 하시면 되고요. 그런 다음에 이게 MOS capacitor 이기 때문에 capacitance–voltage 특성이 어떻게 되는지, 주파수 특성이 어떻게 되는지, 그런 다음에 MOSFET 의 기본적인 동작 원리, IV 관계식"</div>
+<div class="row"><div class="orig"><span class="hand">[필기] C → Complementary / PMOS · NMOS → logic gate</span></div><div class="exp"><b>CMOS</b> 의 C 는 <b>Complementary</b>(상호 보완). p형 MOSFET(PMOS)과 n형 MOSFET(NMOS)을 <b>같이</b> 써서 논리 게이트를 만든다. PMOS 만, NMOS 만으로도 게이트는 만들 수 있지만, 제대로 된 특성과 <b>낮은 소비 전력</b>을 얻으려면 둘을 조합해야 한다. 현대 반도체가 다 이 방식이라 반도체 공정을 통틀어 "CMOS 공정"이라고도 부른다(→ <a href="#s24">24쪽</a>).</div></div>
+<div class="said"><b>강의</b> <span class="ts">15:09~15:43</span> "이 로직 게이트라는 것은 PMOS 만 써서 만들 수도 있고 NMOS 만 써서 만들 수도 있습니다. 그런데 이 로직 게이트가 정말 제대로 된 특성을 가지고, 그 다음에 <b>낮은 전력을 소비</b>하고 그렇게 되려면 PMOS 와 NMOS 를 조합을 해서 써야 돼요. 그래서 상호 보완을 해서 complementary 를 붙여서 CMOS technology 라고 하고, 현대 전자산업에서는 다 CMOS technology 를 쓰기 때문에 이 반도체 공정을 통틀어서 CMOS 공정이다, 이렇게 얘기를 하기도 하는 거죠."</div>
+<div class="key"><b>정리</b> 10.1(V<sub>T</sub> 유도) → 10.2(C-V, 주파수) → 10.3(I-V) → 10.5(CMOS). <b>10.4 는 범위 밖</b>.</div>
+
+<!-- ===================== 4쪽 ===================== -->
+<h2 id="s4">4쪽<small>MOS Structure — MOSFET 의 MOS · MOS 커패시터 (영상 16:10~19:13 · 여기부터 영어)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">16:10~19:13</span> <span class="hand">[필기] 왼쪽 위 "MOSFET / BJT", (MOSFET) 동그라미, Metal(gate) · Silicon Oxide · insulator · Semiconductor · MOS structure 밑줄, MOS capacitor 그림의 Metal · insulator · Semiconductor substrate 동그라미, 평행판 그림 양쪽에 "M", Q′ = C′V 와 C′ = ε/d 의 ε · d 동그라미</span><br><img src="img/ch10/u_s04.jpg" alt="4쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="row"><div class="orig">■ Metal-Oxide-Semiconductor Field-Effect Transistor (MOSFET) <span class="hand">[필기] MOSFET / BJT</span><br>(단면 두 개) 왼쪽: n⁺ 소스·드레인, p 기판 / 오른쪽: p⁺ 소스·드레인, n 기판 — 가운데 점선 상자가 Metal (gate) · Silicon Oxide (insulator) · Semiconductor = <u>MOS structure</u></div><div class="exp">트랜지스터의 큰 두 갈래가 <b>BJT</b>(8장 무렵 배운 바이폴라)와 <b>MOSFET</b>이다. 이 장은 MOSFET.<br>단면에서 소스·드레인을 지우고 <b>게이트 밑 세로 한 줄</b>만 보면 금속–산화막–반도체 세 겹이다(점선 상자). 이게 <b>MOS 구조</b>이고, 이 장 앞부분(10.1)은 이 세 겹만 떼어 놓고 본다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">16:14~16:58</span> "As you know, MOSFET and bipolar junction transistor, they are two major types of transistor … if you look at the device structure of the MOSFET, you will find out that it used metal and silicon oxide and semiconductor structure. So this is called MOS structure."</div>
+<div class="row"><div class="orig">(Oxide = insulator)</div><div class="exp">"O" 는 원래 SiO₂(이산화규소)지만 꼭 그것일 필요는 없다. 질화규소(Si₃N₄) 등 다른 절연막도 쓴다. 가장 흔한 게 SiO₂ 라 <b>절연막을 대표해서 "oxide"</b> 라고 부를 뿐이다. (첫 녹화 Overview 04:44 "가장 많이 쓰는"과 같은 얘기.)</div></div>
+<div class="said"><b>강의</b> <span class="ts">17:03~17:25</span> "Oxide means silicon dioxide, and it represents an insulating layer, so gate insulator. It doesn't have to be silicon oxide, so it could be silicon nitride or something else. But because silicon dioxide is the most frequently used material in MOSFET, so we just use oxide to represent the insulating layer."</div>
+<div class="row"><div class="orig">■ MOS capacitor<br>(그림) Metal / insulator (oxide) / Semiconductor substrate — t<sub>ox</sub>: thickness of the oxide (insulator), ε<sub>ox</sub>: permittivity of the oxide (insulator)<br>Parallel-plate capacitor <span class="hand">[필기] 양쪽 판에 M</span><br><span class="eq">Q′ = C′V</span> &nbsp; Q′: magnitude of the charge per unit area<br><span class="eq">C′ = ε/d</span> &nbsp; C′: capacitance per unit area</div><div class="exp">MOS 는 <b>절연체를 금속판과 반도체 기판 사이에 끼운</b> 모양이다. 금속–절연체–금속(<b>MIM</b>) 평행판 커패시터와 거의 같다. 그래서 MOS 구조를 <b>MOS 커패시터</b>라고도 부른다.<br>커패시터 식도 그대로 쓴다: 단위면적당 전하 <span class="eq">Q′ = C′V</span>, 단위면적당 정전용량 <span class="eq">C′ = ε/d</span>. MOS 에선 ε → ε<sub>ox</sub>, d → t<sub>ox</sub> 이니 <span class="eq">C<sub>ox</sub> = ε<sub>ox</sub>/t<sub>ox</sub></span>(14쪽에서 다시 나온다).</div></div>
+<div class="said"><b>강의</b> <span class="ts">17:57~18:25</span> "Insulator is sandwiched between a metal plate and semiconductor substrate. So you may notice that this structure looks really similar to the parallel plate capacitor which has a metal insulator metal, MIM structure. So similar to the parallel plate capacitor, the MOS capacitor can also accumulate the charge carriers at the interface."</div>
+<div class="key"><b>정리</b> MOSFET 에서 게이트 밑 세로 한 줄 = <b>MOS 구조</b> = <b>MOS 커패시터</b>. 평행판(MIM)과 같은 식: <span class="eq">Q′ = C′V</span>, <span class="eq">C′ = ε/d</span>.</div>
+
+<!-- ===================== 5쪽 ===================== -->
+<h2 id="s5">5쪽<small>MOS Capacitor — 음 바이어스(축적) · 양 바이어스(공핍), 밴드로 다시 보기 (영상 19:13~24:45)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">19:13~24:45</span> <span class="hand">[필기] 왼쪽 그림 금속 위 ⊖ 동그라미, E-field 화살표, 아래 p 에 h⁺ 와 ⊕, 전원 기호에 ⊖/⊕, 축적층 동그라미 / 오른쪽 위 밴드 "M O" 와 "Zero bias applied", "Becomes more p-type" 동그라미, 계면의 E<sub>F</sub>–E<sub>v</sub> 간격에 동그라미 / 아래 양 바이어스: 금속 ⊕, E-field ↓, "Becomes less p-type", 계면 근처 밴드 아래로 휨, 공핍 영역 "depletion region" 동그라미</span><br><img src="img/ch10/u_s05.jpg" alt="5쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="row"><div class="orig">■ MOS capacitor (<u>negative bias condition</u>) — Top metal plate: gate<br>- Electric field → <u>holes experience a force toward the oxide-semiconductor interface</u><br>- Generation of an accumulation layer → <u>acts as a "plate" of the MOS capacitor</u></div><div class="exp">p형 기판 기준. 위 금속에 (−), 기판에 (+) 를 걸면 전기장이 반도체 → 금속 방향(위쪽)으로 생긴다. (+) 전하인 홀은 전기장 방향으로 힘을 받아 <b>계면 쪽으로 끌려 올라와</b> 쌓인다 — <b>축적층</b>. 홀이 빽빽하니 전도성이 크고, 그래서 <b>금속판처럼</b> 행동한다. 그러면 구조 전체가 금속–절연체–금속, 곧 MIM 커패시터와 똑같아진다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">20:26~20:53</span> "This accumulation is highly conductive because it has high hole concentration … act like a metal plate of the MOS capacitor. Then you can notice that this structure then looks really similar to the metal insulator metal, MIM structure capacitor."</div>
+<div class="row"><div class="orig">(밴드) Zero bias applied — Gate / Oxide / p type, 밴드 평평<br>Negative voltage applied → <u>Becomes more p-type</u> (Accumulation layer of holes)<br><span class="hand">[필기] 계면에서 E<sub>F</sub> 와 E<sub>v</sub> 사이 간격에 동그라미</span></div><div class="exp">같은 현상을 밴드로 본다. 게이트에 (−) 를 걸면 반도체 밴드가 계면에서 <b>위로</b> 휜다. 페르미 준위 E<sub>F</sub> 는 평형이라 평평하게 그대로이니, 계면에서는 <b>E<sub>F</sub> 가 가전자대 E<sub>v</sub> 에 더 가까워진다</b>. 4장의 <span class="eq">p₀ = n<sub>i</sub> exp[(E<sub>Fi</sub> − E<sub>F</sub>)/kT]</span> — E<sub>F</sub> 가 E<sub>v</sub> 에 가까울수록 홀이 많다 → 계면이 "<b>더 p형</b>"이 된다. 그림의 홀 축적층과 같은 말이다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">21:19~22:11</span> "When a negative voltage is applied to the gate plate here, this upshifts the energy band diagram of the semiconductor … So there will be a band bending … Then in this region, the Fermi level is located much closer to the valence band … So in other words, we have an accumulation of holes."</div>
+<div class="only"><b>말 바로잡기</b> <span class="ts">22:02 · 22:11</span> 녹음에서는 "we have more <b>electrons</b> at this interface … becomes more p-type because we have more <b>electron</b>"이라고 했지만, E<sub>F</sub> 가 E<sub>v</sub> 에 가까워지면 많아지는 건 <b>홀</b>이다. 바로 다음 문장("accumulation of holes")과 슬라이드("Accumulation layer of holes")가 맞다.</div>
+<div class="row"><div class="orig">■ MOS capacitor (<u>positive bias condition</u>)<br>- <u>Holes are pushed away from the interface</u> → <u>depletion region</u> (negative space charge region) is <u>generated</u><br>(오른쪽 밴드, 필기로 추가) Positive voltage applied → <u>Becomes less p-type</u> (space charge region)</div><div class="exp">반대로 금속에 (+) 를 걸면 전기장이 아래쪽 → 홀이 계면에서 <b>밀려난다</b>. 홀이 빠진 자리에 남는 건 움직이지 못하는 <b>이온화된 억셉터(−)</b>뿐이다 → <b>공핍층</b>(음의 공간전하 영역).<br>밴드로는 계면에서 <b>아래로</b> 휜다 → 계면에서 E<sub>F</sub> 가 E<sub>v</sub> 에서 <b>멀어진다</b> → 홀이 적다 → "<b>덜 p형</b>".</div></div>
+<div class="row"><div class="orig">(말로만) pn 접합의 공핍층과 다른 점</div><div class="exp">공핍층이 생긴 모양은 6장 pn 접합과 같지만 <b>만드는 힘</b>이 다르다. pn 접합은 농도 차에 의한 <b>확산(diffusion)</b>으로, MOS 는 게이트 전압이 만든 전기장에 의한 <b>드리프트(drift)</b>로 홀이 빠져나간다. (Overview 판서 "drift ↔ diffus" 와 같은 얘기.)</div></div>
+<div class="said"><b>강의</b> <span class="ts">23:26~23:50</span> "So this is similar to the PN junction. So different thing is in a PN junction, the depletion region is generated as a result of <b>diffusion</b> of holes and electrons. But here, the depletion region is generated as a result of <b>drift</b> of holes by the electric field."</div>
+<div class="key"><b>정리</b> p 기판에서 <b>(−) 게이트 → 홀 축적</b>(밴드 위로, 더 p형, 축적층 = 금속판). <b>(+) 게이트 → 홀 밀려남 → 공핍</b>(밴드 아래로, 덜 p형). MOS 공핍층은 <b>drift</b>, pn 공핍층은 <b>diffusion</b> 으로 생긴다.</div>
+
+<!-- ===================== 6쪽 ===================== -->
+<h2 id="s6">6쪽<small>Formation of Inversion Layer — 큰 양전압이면 p 표면이 n 이 된다 (영상 24:45~31:00)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">24:45~31:00</span> <span class="hand">[필기] 제목 위 ✓, "large positive bias" 밑줄, 밴드 세 장 위에 ⊕ → ⊕⊕ → ⊕⊕⊕, 각 그림 계면의 E<sub>F</sub>–E<sub>v</sub> 간격 화살표, "Less p-type" 동그라미, 셋째 그림 계면 동그라미 "inversion layer (p to n)" / 아래 n 기판: E-field 동그라미, 마지막 그림 "inversion layer (n to p)"</span><br><img src="img/ch10/u_s06.jpg" alt="6쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="row"><div class="orig">■ Inversion layer under <u>large positive bias</u> (p-type substrate)<br>Zero bias (p-type) → Positive bias applied (<u>Less p-type</u>, Induced space charge region) → <u>Large positive bias applied</u><br>"The region near the interface becomes n-type → inversion layer (p to n)"</div><div class="exp">게이트 전압을 0 → (+) → 큰 (+) 로 올리며 밴드 세 장을 본다.<br>① <b>0 V</b>: 밴드가 평평. E<sub>F</sub> 가 E<sub>v</sub> 가까이 있고 그 간격이 어디서나 같다 → 고르게 도핑된 p형.<br>② <b>(+)</b>: 계면에서 밴드가 아래로 휜다 → 계면에서 E<sub>F</sub>–E<sub>v</sub> 간격 증가 → 덜 p형(공핍). 깊은 곳(bulk)은 여전히 같은 p형이다.<br>③ <b>큰 (+)</b>: 더 휘어서 계면에서 <b>E<sub>F</sub> 가 진성 준위 E<sub>Fi</sub> 보다 위</b>로, 전도대 쪽으로 간다 → 계면에서 전자가 홀보다 많다 → 계면이 <b>n형</b>이 됐다. p형에서 시작했는데 뒤집혔으니 <b>반전층(inversion layer)</b>.</div></div>
+<div class="said"><b>강의</b> <span class="ts">27:22~28:24</span> "Then it will pull down the energy band much harder … the Fermi level is located above the intrinsic Fermi level … that means in this region, the region near the interface, we have accumulation of electron. So actually this region actually becomes the n-type semiconductor. So remember, we started with the P type semiconductor … So this region is called as the inversion layer."</div>
+<div class="exam"><b>시험 포인트</b> <span class="ts">28:42~28:50</span> "This is a <b>really important concept</b> for you to understand the working principle of MOSFET, so the formation of inversion layer. So this is <b>the most important part</b>." — 30:49 에도 "again a really important concept". 반전층 = MOSFET 의 <b>채널</b>이다(19쪽). 판단 기준: 계면에서 <b>E<sub>F</sub> 가 E<sub>Fi</sub> 를 넘었나</b>.</div>
+<div class="row"><div class="orig">■ MOS capacitor with an n-type substrate<br>- Positive bias: accumulation of electron near the oxide-semiconductor interface<br>- Negative bias: positive space charge region (fixed ionized donor atoms)<br>Large negative bias applied → inversion layer (n to p)</div><div class="exp">n 기판이면 모든 부호가 뒤집힌다.<br>• <b>(+)</b> → 전자가 끌려와 <b>축적</b>(더 n형).<br>• <b>(−)</b> → 전자가 밀려나 <b>공핍</b>. 남는 건 이온화된 도너(+) → <b>양의</b> 공간전하.<br>• <b>큰 (−)</b> → 계면에 홀이 모여 <b>p형으로 반전</b>(n to p). 이게 p-채널 MOSFET 의 채널이다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">29:45~30:32</span> "If we apply a negative bias to the gate electrode with respect to the n-type substrate, then the electric field will push the electron back … Then depletion region is generated near the interface. And if we increase the negative bias further, then it will start to attract [holes] near the interface. And this region near the interface becomes p-type. So we have an inversion layer."</div>
+<div class="key"><b>정리</b> p 기판: 0 → (+) 공핍 → <b>큰 (+) 반전(p→n)</b>. n 기판: 0 → (−) 공핍 → <b>큰 (−) 반전(n→p)</b>. 반전 = 계면에서 E<sub>F</sub> 가 E<sub>Fi</sub> 반대편으로 넘어감.</div>
+
+<!-- ===================== 7쪽 ===================== -->
+<h2 id="s7">7쪽<small>Threshold Inversion — 표면 전위 φ<sub>s</sub> = 2φ<sub>fp</sub> · 최대 공핍 폭 x<sub>dT</sub> (영상 31:00~38:09)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">31:00~38:09</span> <span class="hand">[필기] 왼쪽 위 "p₀ = n<sub>i</sub> exp((E<sub>Fi</sub> − E<sub>F</sub>)/kT)", 왼쪽 밴드의 eφ<sub>s</sub> 동그라미, "Space charge width" 동그라미 / 오른쪽 밴드 위 "Interface" · "bulk", 계면 쪽 "n₀ = n<sub>i</sub> exp((E<sub>F</sub> − E<sub>Fi</sub>)/kT)" (eφ<sub>fp</sub>), bulk 쪽 "p₀ = n<sub>i</sub> exp(eφ<sub>fp</sub>/kT)", φ<sub>s</sub> = 2φ<sub>fp</sub> 와 "threshold inversion" 겹동그라미, 오른쪽 아래 상자 밑줄</span><br><img src="img/ch10/u_s07.jpg" alt="7쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="fig">6쪽에서 "언제부터 반전인가"를 말로만 했다. 이 쪽이 그 경계를 <b>숫자로</b> 정한다. 이 정의가 12쪽 V<sub>T</sub> 식의 출발점이다.</div>
+<div class="row"><div class="orig">(밴드) Gate bias + : 계면 쪽 밴드 아래로 휨, eφ<sub>s</sub>, eφ<sub>fp</sub>, Space charge width<br>■ <u>Surface potential (φ<sub>s</sub>)</u>: the difference (in V) between E<sub>Fi</sub> measured in the bulk semiconductor and E<sub>Fi</sub> measured at the surface</div><div class="exp">새 변수 <b>표면 전위 φ<sub>s</sub></b>: 밴드가 계면에서 <b>얼마나 휘었나</b>를 전압으로 잰 것. 깊은 곳(bulk)의 진성 준위 E<sub>Fi</sub> 와 표면의 E<sub>Fi</sub> 의 높이 차를 e 로 나눈 값이다.<br>또 하나 <b>φ<sub>fp</sub></b>: bulk 에서 E<sub>Fi</sub> 와 E<sub>F</sub> 의 차(V). p형이 얼마나 진한지를 나타낸다(오른쪽 아래 상자).</div></div>
+<div class="said"><b>강의</b> <span class="ts">31:47~33:13</span> "From the energy difference between intrinsic Fermi energy and Fermi energy … we can calculate the hole concentration … So here, we define a new parameter, φ<sub>s</sub>, which is the surface potential. So this is the difference between intrinsic Fermi energy measured in the bulk semiconductor and intrinsic Fermi energy measured at the surface."</div>
+<div class="row"><div class="orig">■ Gate bias increases → φ<sub>s</sub> increases → <span class="eq">φ<sub>s</sub> = 2φ<sub>fp</sub></span>: <u>threshold inversion</u><br>■ <u>Threshold inversion point</u> (φ<sub>s</sub> = 2φ<sub>fp</sub>): electron concentration at the surface = hole concentration of the bulk → Applied gate voltage at this point: <u>threshold voltage</u></div><div class="exp">게이트 전압을 올릴수록 밴드가 더 휘어 φ<sub>s</sub> 가 커진다. <b>φ<sub>s</sub> = 2φ<sub>fp</sub></b> 가 되는 순간을 <b>문턱 반전점</b>으로 정한다. 왜 하필 2배인가 — 필기가 그 답이다:<br>• bulk: E<sub>Fi</sub> 가 E<sub>F</sub> 보다 eφ<sub>fp</sub> 위 → <span class="eq">p₀ = n<sub>i</sub> exp(eφ<sub>fp</sub>/kT)</span>.<br>• 표면: E<sub>Fi</sub> 가 2eφ<sub>fp</sub> 내려왔으니 이제 E<sub>F</sub> 가 E<sub>Fi</sub> 보다 <b>eφ<sub>fp</sub> 위</b> → <span class="eq">n<sub>s</sub> = n<sub>i</sub> exp(eφ<sub>fp</sub>/kT)</span>.<br>두 식이 같다 → <b>표면 전자 농도 = bulk 홀 농도</b>. "원래 p형만큼 진한 n형이 됐다"는 뜻이다. 반만 휘면(φ<sub>s</sub> = φ<sub>fp</sub>) 표면이 겨우 진성(n = p = n<sub>i</sub>)일 뿐이다. 이 점에서 걸린 게이트 전압이 <b>문턱 전압 V<sub>T</sub></b>.</div></div>
+<div class="exam"><b>시험 포인트</b> <span class="ts">34:35</span> φ<sub>s</sub> = 2φ<sub>fp</sub> 에서 "<b>So this is really important.</b>" · <span class="ts">35:34</span> 표면 전자 = bulk 홀에서 또 "<b>really important</b>". 정의 두 줄(φ<sub>s</sub> = 2φ<sub>fp</sub> ⇔ n<sub>s</sub> = p<sub>0</sub>)과 그 <b>이유</b>(필기의 두 지수식)를 같이 쓸 수 있어야 한다.</div>
+<div class="said"><b>강의</b> <span class="ts">35:44~36:56</span> "In the bulk semiconductor, … we have this amount of hole according to this equation. And because we have the same amount of energy here, … you can set as 2eφ<sub>fp</sub>. And in this interface, we have electron concentration … So that means when this condition is satisfied, we have the electron concentration at the interface which is same as the hole concentration in the bulk semiconductor."</div>
+<div class="row"><div class="orig">■ Space charge width<br><span class="eq">x<sub>d</sub> = (2ε<sub>s</sub>φ<sub>s</sub>/eN<sub>a</sub>)<sup>1/2</sup></span><br><span class="eq">x<sub>dT</sub> = (4ε<sub>s</sub>φ<sub>fp</sub>/eN<sub>a</sub>)<sup>1/2</sup></span> Maximum space charge width (space charge width at <u>threshold inversion</u>)<br>(상자) <span class="eq">p₀ = n<sub>i</sub> exp[−(E<sub>F</sub> − E<sub>Fi</sub>)/kT] ≈ N<sub>a</sub> → φ<sub>fp</sub> = V<sub>t</sub> ln(N<sub>a</sub>/n<sub>i</sub>)</span></div><div class="exp">공핍 폭은 <b>한쪽 계단 접합(one-sided pn)</b> 공식과 같은 꼴이다. pn 접합의 V<sub>bi</sub>+V<sub>R</sub> 자리에 φ<sub>s</sub> 가 들어간다. φ<sub>s</sub> 가 커질수록 넓어지다가, 문턱(φ<sub>s</sub> = 2φ<sub>fp</sub>)에서 <b>최대 x<sub>dT</sub></b> 에 멈춘다 — 그 뒤 전압은 반전층 전자를 늘리는 데 쓰인다(15·16쪽의 C′<sub>min</sub> 이 바로 이 x<sub>dT</sub> 에서 나온다).<br>φ<sub>fp</sub> 는 4장 식에서: p₀ ≈ N<sub>a</sub> 이니 <span class="eq">φ<sub>fp</sub> = (kT/e) ln(N<sub>a</sub>/n<sub>i</sub>)</span>, V<sub>t</sub> = kT/e ≈ 0.0259 V.</div></div>
+<div class="said"><b>강의</b> <span class="ts">37:11~37:55</span> "The space charge width of the MOS structure can be found very similarly with that of one-sided pn junction. And it is dependent on the surface potential … the space charge width increases as increasing the gate bias until the threshold inversion is achieved … maximum space charge width is the space charge width at threshold inversion."</div>
+<div class="key"><b>정리</b> φ<sub>s</sub>(표면 전위) = 밴드 휜 양. <b>문턱 반전: φ<sub>s</sub> = 2φ<sub>fp</sub></b> ⇔ 표면 전자 = bulk 홀. 그때 게이트 전압 = V<sub>T</sub>, 공핍 폭 = 최대 <span class="eq">x<sub>dT</sub> = √(4ε<sub>s</sub>φ<sub>fp</sub>/eN<sub>a</sub>)</span>, <span class="eq">φ<sub>fp</sub> = V<sub>t</sub> ln(N<sub>a</sub>/n<sub>i</sub>)</span>.</div>
+
+<!-- ===================== 8쪽 ===================== -->
+<h2 id="s8">8쪽<small>Threshold Inversion (n-type) — φ<sub>s</sub> = 2φ<sub>fn</sub> (영상 38:09~40:40)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">38:09~40:40</span> <span class="hand">[필기] 위 "n₀ = n<sub>i</sub> exp(eφ<sub>fn</sub>/kT)" (n₀ 동그라미), 왼쪽 아래 "p₀ = n<sub>i</sub> exp(eφ<sub>fn</sub>/kT)", 밴드 위 ⊖⊖, Gate bias 와 "− −", φ<sub>s</sub> = 2φ<sub>fn</sub> 동그라미, 문장들 밑줄</span><br><img src="img/ch10/u_s08.jpg" alt="8쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="row"><div class="orig">■ For n-type substrate<br><span class="eq">φ<sub>fn</sub> = V<sub>t</sub> ln(N<sub>d</sub>/n<sub>i</sub>)</span><br>Threshold inversion point: <span class="eq">φ<sub>s</sub> = 2φ<sub>fn</sub></span><br><u>hole concentration at the surface = electron concentration of the bulk</u><br>Applied gate voltage at this point: <u>threshold voltage</u><br>Maximum space charge width: <span class="eq">x<sub>dT</sub> = (4ε<sub>s</sub>φ<sub>fn</sub>/eN<sub>d</sub>)<sup>1/2</sup></span></div><div class="exp">7쪽을 n 기판으로 뒤집은 것이다. 게이트에 큰 (−) → 밴드가 계면에서 <b>위로</b> 휜다. φ<sub>fn</sub> = bulk 에서 E<sub>F</sub> 가 E<sub>Fi</sub> 보다 얼마나 위인가.<br>• bulk: <span class="eq">n₀ = n<sub>i</sub> exp(eφ<sub>fn</sub>/kT)</span>.<br>• 표면(φ<sub>s</sub> = 2φ<sub>fn</sub>): 이제 E<sub>Fi</sub> 가 E<sub>F</sub> 보다 eφ<sub>fn</sub> 위 → <span class="eq">p<sub>s</sub> = n<sub>i</sub> exp(eφ<sub>fn</sub>/kT)</span> = n₀.<br>→ <b>표면 홀 = bulk 전자</b>. 공핍 폭 식도 N<sub>a</sub>, φ<sub>fp</sub> → N<sub>d</sub>, φ<sub>fn</sub>.</div></div>
+<div class="said"><b>강의</b> <span class="ts">38:23~40:20</span> "For n-type substrate, if we apply a strong negative voltage to the gate plate, then the surface potential increases … surface potential equal to 2 times φ<sub>fn</sub> … when this condition is satisfied, then at the interface we have a hole concentration which is same as the electron concentration in the bulk … So applying the gate voltage at this point is called as the threshold voltage. So you will deal with this concept more when we discuss the MOS transistor."</div>
+<div class="key"><b>정리</b> n 기판: <b>φ<sub>s</sub> = 2φ<sub>fn</sub></b> ⇔ 표면 홀 = bulk 전자. <span class="eq">φ<sub>fn</sub> = V<sub>t</sub> ln(N<sub>d</sub>/n<sub>i</sub>)</span>, <span class="eq">x<sub>dT</sub> = √(4ε<sub>s</sub>φ<sub>fn</sub>/eN<sub>d</sub>)</span>.</div>
+
+<!-- ===================== 9쪽 ===================== -->
+<h2 id="s9">9쪽<small>Work Function Differences — 전압을 안 걸어도 밴드는 휘어 있다 · φ<sub>ms</sub> (영상 40:40~51:26)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">40:40~51:26</span> <span class="hand">[필기] 제목 위 "E<sub>F1</sub> –(e)→ E<sub>F2</sub>, A · B", 오른쪽 위 M | ox | S 상자와 전선, 왼쪽 "φ<sub>m</sub> &lt; φ<sub>s</sub>", eφ<sub>m</sub> · eφ<sub>s</sub> 화살표, 금속에서 e 가 건너가다 ✕(산화막 통과 못 함) / 가운데 밴드 "V<sub>ox0</sub>" 동그라미, 아래 "e", 오른쪽 "Constant Fermi level…" 밑줄 / 식의 V<sub>ox0</sub> · φ<sub>s0</sub> 동그라미 → "potential drop across the oxide" · "surface potential", φ<sub>ms</sub> 큰 겹동그라미</span><br><img src="img/ch10/u_s09.jpg" alt="9쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="fig">목표 선언: "V<sub>T</sub> 식을 유도하려면 먼저 <b>금속과 반도체의 일함수 차</b>를 고려해야 한다"(40:52). 이 쪽은 슬라이드가 애니메이션으로 쌓이며 11분 가까이 이어진다.</div>
+<div class="row"><div class="orig"><span class="hand">[판서] A (E<sub>F1</sub>) —e→ B (E<sub>F2</sub>) : 접촉하면 E<sub>F</sub> 가 같아진다</span></div><div class="exp">9장 금속–반도체 접촉과 같은 원리다. 페르미 준위가 다른 두 물질 A, B 를 붙이면 전자가 <b>더 낮은 에너지 상태를 찾아</b> 높은 쪽(E<sub>F</sub> 높은 쪽)에서 낮은 쪽으로 옮겨 가고, 결국 <b>전체에서 E<sub>F</sub> 가 일직선</b>이 된다. MOS 도 같다. 다른 점은 금속과 반도체 사이에 <b>산화막(절연체)</b>이 있다는 것.</div></div>
+<div class="said"><b>강의</b> <span class="ts">41:09~41:58</span> "In most cases, the work function of the metal and work function of the semiconductor are different. So that means the Fermi level locations are different. And remember, when we bring two material, material A with Fermi level 1 and material B with Fermi level 2 … electrons move one material to another to find the lowest possible energy state. And as a result, the Fermi level is aligned … But there's an insulator between metal and semiconductor."</div>
+<div class="row"><div class="orig">(밴드) <u>Before contact</u> — Metal (eφ<sub>m</sub>, E<sub>Fm</sub>) / Silicon dioxide (eχ<sub>i</sub>, E<sub>g</sub> ≈ 9 eV) / p-type silicon (eχ, eφ<sub>s</sub>)<br><span class="hand">[필기] φ<sub>m</sub> &lt; φ<sub>s</sub></span></div><div class="exp">붙이기 전. 진공 준위를 맞춰 셋을 나란히 놓는다. 일함수 = 진공 준위에서 E<sub>F</sub> 까지의 깊이. 이 그림은 <b>φ<sub>m</sub> &lt; φ<sub>s</sub></b>: 금속의 E<sub>F</sub> 가 반도체의 E<sub>F</sub> 보다 <b>위</b>에 있다. 그러니 전자는 금속 → 반도체로 갈 것이다.<br>SiO₂ 는 밴드갭이 약 9 eV 로 아주 넓은 절연체다.</div></div>
+<div class="row"><div class="orig">After contact at thermal equilibrium<br>φ<sub>m</sub> &lt; φ<sub>s</sub>: electrons flow from metal to p-silicon<br><u>Constant Fermi level through the entire system at thermal equilibrium</u><br><span class="hand">[필기] 금속 → 산화막 사이 e ✕, 바깥 전선으로 e</span></div><div class="exp">전자는 산화막을 <b>뚫고 가지 못한다</b>(필기의 ✕). 대신 금속과 반도체를 잇는 <b>바깥 전선(전기적 접촉)</b>으로 돌아 반도체로 들어간다. 들어온 전자는 p 영역의 <b>홀과 재결합</b>한다. 재결합으로 홀이 줄면 계면 근처 홀이 bulk 쪽으로 보충하러 움직이고, 결국 <b>계면 근처 홀 농도가 줄어든다</b> → <b>게이트 전압을 하나도 안 걸었는데 공핍층이 생긴다</b>.</div></div>
+<div class="said"><b>강의</b> <span class="ts">43:11~44:23</span> "Because of insulator in between metal and semiconductor, electron cannot move directly from the metal and semiconductor. Instead, electron moves through the electrical contact … Then electron reaches to the p-type region … and they recombine with hole … And as a result, we have reduced hole concentration at the surface … And this creates depletion region at this interface."</div>
+<div class="exam"><b>시험 포인트 — 왜 일함수 차를 따지나</b> <span class="ts">44:45~45:13</span> "What we see here is that depletion region can be formed <b>without applying any bias</b> … could be generated because of the work function differences. So that's why we need to consider the work function differences when we derive the expression for the threshold voltage." — 0 V 에서 이미 밴드가 휘어 있으니, V<sub>T</sub> 를 셀 때 그 몫을 빼거나 더해야 한다.</div>
+<div class="row"><div class="orig">(가운데 밴드 — after contact) Vacuum level · Metal · Oxide · p-type semiconductor / eφ′<sub>m</sub>, eV<sub>ox0</sub>, eχ′, eφ<sub>s0</sub>, eφ<sub>fp</sub>, E<sub>g</sub>/2<br>Modified work function <span class="eq">φ′<sub>m</sub> = φ<sub>m</sub> − χ<sub>i</sub></span><br>Modified electron affinity <span class="eq">χ′ = χ − χ<sub>i</sub></span> &nbsp; χ<sub>i</sub>: electron affinity of oxide<br>V<sub>ox0</sub>: potential drop across oxide at equilibrium</div><div class="exp">붙인 뒤 밴드. 두 군데가 휜다.<br>① <b>반도체 표면</b>: 공핍층 전하(−) → 전기장 → 밴드 휨. 그 양이 <b>φ<sub>s0</sub></b>(0 V 일 때의 표면 전위).<br>② <b>산화막 안</b>: 금속 표면엔 전자가 빠져 (+), 반도체 표면엔 (−) → 산화막 안에 전기장 → 산화막 전도대가 <b>기울어진다</b>. 그 전압 강하가 <b>V<sub>ox0</sub></b>.<br>"수정된" 일함수·전자친화도는 기준을 진공이 아니라 <b>산화막 전도대</b>로 잡은 것이다(χ<sub>i</sub> 만큼 뺌). 그림에서 금속 E<sub>F</sub> 부터 산화막 전도대까지가 eφ′<sub>m</sub>, 산화막 전도대부터 반도체 전도대까지가 eχ′.</div></div>
+<div class="said"><b>강의</b> <span class="ts">47:18~48:33</span> "We have a space charge … That means we have an electric field … presence of electric field means we have a potential, that means we have a band bending … We have positive [charge] at the metal surface and we have negative charges at the semiconductor surface. So we have another electric field generated within the oxide … So we also have a band bending in this oxide region."</div>
+<div class="row"><div class="orig"><span class="eq">eφ′<sub>m</sub> + eV<sub>ox0</sub> = eχ′ + E<sub>g</sub>/2 + eφ<sub>fp</sub> − eφ<sub>s0</sub></span><br>→ <span class="eq">eV<sub>ox0</sub> + eφ<sub>s0</sub> = −eφ′<sub>m</sub> + e(χ − χ<sub>i</sub>) + E<sub>g</sub>/2 + eφ<sub>fp</sub></span><br><span class="eq">V<sub>ox0</sub> + φ<sub>s0</sub> = −[φ′<sub>m</sub> − (χ′ + E<sub>g</sub>/2e + φ<sub>fp</sub>)] = −φ<sub>ms</sub></span><br><span class="eq">φ<sub>ms</sub> ≡ [φ′<sub>m</sub> − (χ′ + E<sub>g</sub>/2e + φ<sub>fp</sub>)]</span> : <u>Metal-semiconductor work function difference</u><br><span class="hand">[필기] V<sub>ox0</sub> = potential drop across the oxide, φ<sub>s0</sub> = surface potential</span></div><div class="exp">식은 그림에서 <b>높이 맞추기</b> 하나다. 금속 E<sub>F</sub> 와 반도체 E<sub>F</sub> 는 같은 높이(평형). 그러니 "금속 E<sub>F</sub> → 산화막 전도대(왼쪽 끝)" 경로와 "반도체 E<sub>F</sub> → 산화막 전도대(왼쪽 끝)" 경로의 에너지 합이 같아야 한다.<br>• 왼쪽(금속 쪽): eφ′<sub>m</sub>, 그리고 기울어진 산화막을 따라 eV<sub>ox0</sub>.<br>• 오른쪽(반도체 쪽): E<sub>F</sub> → E<sub>Fi</sub>(eφ<sub>fp</sub>) → E<sub>c</sub>(E<sub>g</sub>/2) → 산화막(eχ′), 그런데 표면이 eφ<sub>s0</sub> 만큼 내려가 있으니 빼 준다.<br>정리하면 <b>V<sub>ox0</sub> + φ<sub>s0</sub> = −φ<sub>ms</sub></b>. 뜻: 0 V 에서 일함수 차 φ<sub>ms</sub> 가 <b>산화막 강하와 표면 휨 두 곳에 나눠</b> 걸린다. φ<sub>ms</sub> 는 금속 일함수에서 반도체 일함수(χ + E<sub>g</sub>/2e + φ<sub>fp</sub>)를 뺀 것 — 이름 그대로 "일함수 차"다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">49:31~51:08</span> "The right hand side of this equation is becoming the work function difference between metal and semiconductor … V<sub>ox0</sub> is the potential drop across the oxide … φ<sub>s0</sub> is the surface potential … So this equation implies that because of the work function difference between metal and semiconductor, we have a surface potential as a result of movement of electron from the metal to semiconductor, and we also have electric field generated within the oxide region … This creates the potential drop across the oxide."</div>
+<div class="key"><b>정리</b> 붙이면 E<sub>F</sub> 정렬 → 전자가 <b>바깥 전선으로</b> 금속 → p 반도체 → 홀과 재결합 → <b>0 V 에서도 공핍층</b>. 일함수 차는 두 곳에 나뉜다: <span class="eq">V<sub>ox0</sub> + φ<sub>s0</sub> = −φ<sub>ms</sub></span>, <span class="eq">φ<sub>ms</sub> = φ′<sub>m</sub> − (χ′ + E<sub>g</sub>/2e + φ<sub>fp</sub>)</span>.</div>
+
+<!-- ===================== 10쪽 ===================== -->
+<h2 id="s10">10쪽<small>Work Function Differences: Poly-Silicon Gate — n 기판의 φ<sub>ms</sub> · n⁺/p⁺ 폴리 게이트 (영상 51:26~55:49)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">51:26~55:49</span> <span class="hand">[필기] φ<sub>ms</sub> 동그라미 → "φ<sub>s0</sub> + V<sub>ox0</sub>", 왼쪽 밴드의 M · O · S 동그라미, "N<sub>a</sub>↑↑ N<sub>d</sub>↑↑", "Degenerate semiconductor" 밑줄 → "behaves like a metal!", n⁺ poly 의 φ<sub>m</sub> = χ 동그라미, E<sub>F</sub> = E<sub>c</sub> · E<sub>F</sub> = E<sub>v</sub> 동그라미, 아래 두 식에서 χ′ 지움(✕), 결과 (E<sub>g</sub>/2e + φ<sub>fp</sub>) · (E<sub>g</sub>/2e − φ<sub>fp</sub>) 동그라미</span><br><img src="img/ch10/u_s10.jpg" alt="10쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="row"><div class="orig">■ For n-type substrate<br><span class="eq">φ<sub>ms</sub> = φ<sub>m</sub> − φ<sub>s</sub> = (φ′<sub>m</sub> + χ<sub>i</sub>) − (χ + E<sub>g</sub>/2e − φ<sub>fn</sub>) = φ′<sub>m</sub> − (χ′ + E<sub>g</sub>/2e − φ<sub>fn</sub>)</span></div><div class="exp">n 기판이면 반도체 일함수가 <span class="eq">χ + E<sub>g</sub>/2e − φ<sub>fn</sub></span>(E<sub>F</sub> 가 E<sub>Fi</sub> 보다 φ<sub>fn</sub> <b>위</b>라서 빼기). 나머지는 9쪽과 같다. p형과 n형 식의 차이는 φ<sub>fp</sub> 앞 부호(+)와 φ<sub>fn</sub> 앞 부호(−) 하나뿐이다. 그리고 φ<sub>ms</sub> 는 역시 V<sub>ox0</sub> + φ<sub>s0</sub> 로 나뉘어 걸린다(필기).</div></div>
+<div class="said"><b>강의</b> <span class="ts">51:34~52:31</span> "The work function difference can be also found similarly in the MOS structure with the n-type semiconductor … expression looks pretty similar … So again because of the work function difference … electrons move one to another and this leads to a creation of depletion region … And also we have a voltage drop across the oxide."</div>
+<div class="row"><div class="orig">■ <u>Poly-silicon gate</u>: <u>Degenerate semiconductor</u> can be used as the metal gate <span class="hand">[필기] behaves like a metal! · N<sub>a</sub>↑↑ N<sub>d</sub>↑↑</span></div><div class="exp">실제 공정에서는 게이트로 금속 대신 <b>아주 진하게 도핑한 다결정 실리콘(poly-Si)</b>을 많이 쓴다. 도핑이 아주 진하면 E<sub>F</sub> 가 밴드 가장자리에 붙거나 넘어간 <b>축퇴(degenerate) 반도체</b>가 되고(4장), 전자가 금속처럼 많아 <b>금속처럼 행동</b>한다. 이때 φ<sub>ms</sub> 가 어떻게 바뀌나를 본다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">52:53~53:34</span> "When we increase the doping concentration N<sub>a</sub> or N<sub>d</sub>, a semiconductor becomes degenerate semiconductor … degenerate semiconductors behave like a metal … So we can use a degenerate semiconductor instead of metal in integrated circuit."</div>
+<div class="row"><div class="orig">(n⁺ poly gate) E<sub>F</sub> = E<sub>c</sub> → <span class="eq">φ<sub>m</sub> = χ</span><br><span class="eq">φ<sub>ms</sub> = [χ′ − (χ′ + E<sub>g</sub>/2e + φ<sub>fp</sub>)] = −(E<sub>g</sub>/2e + φ<sub>fp</sub>)</span></div><div class="exp"><b>n⁺ 폴리</b>: E<sub>F</sub> 가 전도대 끝 E<sub>c</sub> 에 붙는다 → 진공에서 E<sub>F</sub> 까지 = 진공에서 E<sub>c</sub> 까지 = <b>전자친화도 χ</b>. 그러니 φ<sub>m</sub> = χ(수정형으로 φ′<sub>m</sub> = χ′). 9쪽 식에 넣으면 χ′ 가 지워지고(필기의 ✕) <b>φ<sub>ms</sub> = −(E<sub>g</sub>/2e + φ<sub>fp</sub>)</b>. 항상 음수다.</div></div>
+<div class="row"><div class="orig">(p⁺ poly gate) E<sub>F</sub> = E<sub>v</sub> → <span class="eq">φ<sub>m</sub> = χ + E<sub>g</sub>/2e</span> (슬라이드 표기)<br><span class="eq">φ<sub>ms</sub> = [(χ′ + E<sub>g</sub>/e) − (χ′ + E<sub>g</sub>/2e + φ<sub>fp</sub>)] = (E<sub>g</sub>/2e − φ<sub>fp</sub>)</span></div><div class="exp"><b>p⁺ 폴리</b>: E<sub>F</sub> 가 가전자대 끝 E<sub>v</sub> 에 붙는다 → 진공에서 E<sub>F</sub> 까지 = χ + <b>E<sub>g</sub></b>(전도대에서 가전자대까지 밴드갭 하나 더). 아래 φ<sub>ms</sub> 식도 실제로 χ′ + E<sub>g</sub>/e 를 넣었고, 결과는 <b>φ<sub>ms</sub> = E<sub>g</sub>/2e − φ<sub>fp</sub></b>.</div></div>
+<div class="only"><b>슬라이드 오타 주의</b> p⁺ 폴리 그림 옆에 <b>"φ<sub>m</sub> = χ + E<sub>g</sub>/2e"</b> 로 찍혀 있고 강의에서도 "electron affinity plus <b>half</b> of the band gap"(55:17)이라고 읽었지만, E<sub>F</sub> = E<sub>v</sub> 면 <b>φ<sub>m</sub> = χ + E<sub>g</sub>/e</b>(밴드갭 하나 전부)가 맞다. 같은 쪽 아래 φ<sub>ms</sub> 식도 E<sub>g</sub>/e 를 쓰고, 최종 답 (E<sub>g</sub>/2e − φ<sub>fp</sub>) 도 그래야 나온다. 시험에선 <b>최종식</b>을 쓰면 된다.</div>
+<div class="said"><b>강의</b> <span class="ts">53:43~55:41</span> "Because the doping concentration is high, … Fermi energy is located at the conduction band edge. Then the work function of the metal part becomes same as the electron affinity … this part cancels out and we have this equation … And similarly, if we use a p-type degenerate semiconductor … the Fermi level is located at the edge of the valence band … these equations are the work function differences for polysilicon MOS structure."</div>
+<div class="key"><b>정리</b> n 기판: <span class="eq">φ<sub>ms</sub> = φ′<sub>m</sub> − (χ′ + E<sub>g</sub>/2e − φ<sub>fn</sub>)</span>. 폴리 게이트(p 기판): <b>n⁺ 폴리 φ<sub>ms</sub> = −(E<sub>g</sub>/2e + φ<sub>fp</sub>)</b>, <b>p⁺ 폴리 φ<sub>ms</sub> = E<sub>g</sub>/2e − φ<sub>fp</sub></b>. 축퇴 반도체 = 금속처럼 행동.</div>
+
+<!-- ===================== 11쪽 ===================== -->
+<h2 id="s11">11쪽<small>Flat Band Voltage — V<sub>FB</sub> = φ<sub>ms</sub> − Q′<sub>ss</sub>/C<sub>ox</sub> (영상 55:49~64:19)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">55:49~64:19</span> <span class="hand">[필기] 정의 문장 밑줄, "→ zero net space charge" 옆 "no surface potential", 왼쪽 밴드(일함수 차로 휜 것) 크게 동그라미, 가운데 Flat band 그림의 산화막 안 "+ + +" 와 "c(t)d!", "oxide charge" 동그라미 / V<sub>G</sub> 식의 ΔV<sub>ox</sub> · Δφ<sub>s</sub> · (V<sub>ox0</sub> + φ<sub>s0</sub>) · V<sub>ox</sub> · φ<sub>s</sub> · φ<sub>ms</sub> 동그라미 → 0, Q′<sub>m</sub>/C<sub>ox</sub> 동그라미, 오른쪽 전하 그림 Q′<sub>m</sub> · Q′<sub>ss</sub> · "V<sub>ox</sub>" / 마지막 V<sub>FB</sub> = φ<sub>ms</sub> − Q′<sub>ss</sub>/C<sub>ox</sub> 세 칸 동그라미</span><br><img src="img/ch10/u_s11.jpg" alt="11쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="exam"><b>시험 포인트</b> <span class="ts">55:49</span> "Okay, so the next concept to learn is <b>very important</b>. So that is a flat band voltage." — 12/02 오프라인 수업(<a href="#rv2">⑧</a>)에서도 flat band 를 따로 다뤘다.</div>
+<div class="row"><div class="orig">■ <u>Flat-band voltage</u>: the applied gate voltage such that there is no band bending in the <u>semiconductor</u> → zero net space charge <span class="hand">[필기] no surface potential</span></div><div class="exp"><b>flat band 전압 V<sub>FB</sub></b> = 반도체 밴드를 <b>평평하게 펴는</b> 게이트 전압. 밴드가 휘는 이유는 공간전하 → 전기장 → 전위차 때문이었다. 그러니 "평평하다" = 반도체에 <b>순 공간전하가 0</b> = <b>표면 전위 φ<sub>s</sub> = 0</b>.<br>9쪽에서 0 V 인데도 일함수 차로 밴드가 휘어 있었다. 그걸 <b>되돌려 펴는</b> 데 필요한 전압이 V<sub>FB</sub> 다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">56:28~57:14</span> "So remember why we had a band bending? So band bending happened because we have space charges … we have an electric field … we have a surface potential, then we have a band bending, right? And now we have no band bending, that means we don't have any space charges and we have no surface potential."</div>
+<div class="row"><div class="orig">- Band bending in equilibrium: work function difference + <u>oxide charge</u><br>- <u>Oxide charge</u>: <u>fixed charge generated due to the dangling bonds at the oxide-semiconductor interface</u> (usually positive)<br>Q′<sub>ss</sub>: the equivalent oxide charge at the interface</div><div class="exp">0 V 에서 밴드를 휘게 하는 원인은 <b>두 가지</b>다.<br>① <b>일함수 차</b> φ<sub>ms</sub>(9·10쪽).<br>② <b>산화막 전하</b>: 공정이 완벽하지 않아 산화막–반도체 계면에 남는 <b>고정 전하</b>. 실리콘 표면 원자 중 짝을 못 찾은 결합손(<b>dangling bond</b>) 때문이고, 보통 <b>양(+)</b>이다. 실제로는 산화막 안에 퍼져 있지만 계산을 위해 <b>계면에 몰린 등가 전하 Q′<sub>ss</sub></b> 로 둔다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">58:54~59:59</span> "However, there is one more component we need to consider for the flat band voltage. That is oxide charge … There are some charges within the oxide region because of the imperfection of the fabrication process … Oxide charges are fixed charges generated at the oxide–semiconductor interface and due to the dangling bond. This is usually a positive quantity."</div>
+<div class="row"><div class="orig">Zero gate voltage: <span class="eq">V<sub>ox0</sub> + φ<sub>s0</sub> = −φ<sub>ms</sub></span><br>Gate voltage, V<sub>G</sub>, applied: <span class="eq">V<sub>G</sub> = ΔV<sub>ox</sub> + Δφ<sub>s</sub> = (V<sub>ox</sub> − V<sub>ox0</sub>) + (φ<sub>s</sub> − φ<sub>s0</sub>) = V<sub>ox</sub> + φ<sub>s</sub> − (V<sub>ox0</sub> + φ<sub>s0</sub>) = V<sub>ox</sub> + φ<sub>s</sub> + φ<sub>ms</sub></span></div><div class="exp">게이트에 V<sub>G</sub> 를 걸면 그 전압은 <b>산화막 강하의 변화</b>와 <b>표면 전위의 변화</b> 두 곳에 나뉘어 쓰인다. 0 V 상태(V<sub>ox0</sub>, φ<sub>s0</sub>)에서 출발하니 변화량으로 쓰고, 9쪽 결과 V<sub>ox0</sub> + φ<sub>s0</sub> = −φ<sub>ms</sub> 를 넣으면<br><b>V<sub>G</sub> = V<sub>ox</sub> + φ<sub>s</sub> + φ<sub>ms</sub></b><br>— 앞으로 V<sub>FB</sub> 와 V<sub>T</sub> 둘 다 이 한 식에 조건만 넣어 얻는다. 이 장의 <b>뼈대 식</b>.</div></div>
+<div class="said"><b>강의</b> <span class="ts">60:08~61:11</span> "We start from this equation which was derived at zero gate voltage. We apply a gate voltage V<sub>G</sub>. This will change both potential drop across the oxide and … the surface potential … So applied gate bias V<sub>G</sub> can be expressed in three terms, V<sub>ox</sub>, φ<sub>s</sub>, and φ<sub>ms</sub>."</div>
+<div class="row"><div class="orig">When the flat-band voltage is applied to the gate,<br><span class="eq">Q′<sub>m</sub> + Q′<sub>ss</sub> = 0</span> (charge neutrality) &nbsp; <span class="eq">V<sub>ox</sub> = Q′<sub>m</sub>/C<sub>ox</sub></span> &nbsp; <span class="eq">V<sub>ox</sub> = −Q′<sub>ss</sub>/C<sub>ox</sub></span><br>In the flat-band condition, the surface potential (φ<sub>s</sub>) is zero<br><span class="eq">V<sub>G</sub> = V<sub>FB</sub> = φ<sub>ms</sub> − Q′<sub>ss</sub>/C<sub>ox</sub></span><br>(오른쪽) Charge distribution at flat-band: Metal Q′<sub>m</sub> | Oxide | p-type Q′<sub>ss</sub></div><div class="exp">flat band 에서 반도체엔 공간전하가 없다. 남은 전하는 금속 표면 Q′<sub>m</sub> 과 계면의 Q′<sub>ss</sub> 둘뿐 → <b>전하 중성: Q′<sub>m</sub> = −Q′<sub>ss</sub></b>.<br>산화막은 커패시터이니 <span class="eq">V<sub>ox</sub> = Q′<sub>m</sub>/C<sub>ox</sub> = −Q′<sub>ss</sub>/C<sub>ox</sub></span>. 그리고 φ<sub>s</sub> = 0.<br>뼈대 식에 넣으면 <b>V<sub>FB</sub> = φ<sub>ms</sub> − Q′<sub>ss</sub>/C<sub>ox</sub></b>.<br>뜻: 일함수 차를 상쇄할 몫(φ<sub>ms</sub>) + 산화막 양전하를 상쇄할 몫(−Q′<sub>ss</sub>/C<sub>ox</sub>). Q′<sub>ss</sub> 가 보통 (+) 라서 V<sub>FB</sub> 를 <b>음(−) 쪽으로</b> 민다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">61:11~64:10</span> "When the flat band voltage applied to the gate, … there is zero net charge in the semiconductor because the energy bands are flat … Then we can assume that the oxide charge is balanced with the surface charge at the metal … V<sub>ox</sub> equals to minus Q′<sub>ss</sub> over C<sub>ox</sub> … at the flat band condition, φ<sub>s</sub> goes to zero. Then we can write V<sub>FB</sub> … φ<sub>ms</sub> minus Q′<sub>ss</sub> over C<sub>ox</sub> … the first term φ<sub>ms</sub> is the work function difference … and second term is due to the oxide charges."</div>
+<div class="key"><b>정리</b> 뼈대: <b>V<sub>G</sub> = V<sub>ox</sub> + φ<sub>s</sub> + φ<sub>ms</sub></b>. flat band(φ<sub>s</sub> = 0, Q′<sub>m</sub> = −Q′<sub>ss</sub>) → <b>V<sub>FB</sub> = φ<sub>ms</sub> − Q′<sub>ss</sub>/C<sub>ox</sub></b> = 일함수 차 + 산화막 전하.</div>
+
+<!-- ===================== 12쪽 ===================== -->
+<h2 id="s12">12쪽<small>Threshold Voltage (p-type) — V<sub>TN</sub> = |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> + 2φ<sub>fp</sub> (영상 64:19~69:20)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">64:19~69:20</span> <span class="hand">[필기] 정의 밑줄, 2φ<sub>fp</sub> 동그라미, 전하 중성 식 동그라미, |Q′<sub>SD</sub>(max)| = eN<sub>a</sub>x<sub>dT</sub> 의 N<sub>a</sub> 동그라미, V<sub>G</sub> 식의 φ<sub>s</sub> → 2φ<sub>fp</sub>, V<sub>TN</sub> = V<sub>oxT</sub> + 2φ<sub>fp</sub> + φ<sub>ms</sub> 상자, 오른쪽 밴드 "n" "p", x<sub>dT</sub> "max", 전하 그림의 Q′<sub>mT</sub> · 공핍 영역 빗금 / 맨 아래 "V<sub>TN</sub> = |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> + 2φ<sub>fp</sub>" 세 칸에 동그라미와 ↑ 화살표, V<sub>FB</sub> 위 "VFB"</span><br><img src="img/ch10/u_s12.jpg" alt="12쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="row"><div class="orig">■ <u>Threshold Voltage</u>: the applied gate voltage required to achieve the threshold inversion point<br><span class="eq">φ<sub>s</sub> = 2φ<sub>fp</sub></span> (p-type semiconductor) &nbsp; <span class="eq">φ<sub>s</sub> = 2φ<sub>fn</sub></span> (n-type semiconductor)</div><div class="exp">드디어 목표. <b>V<sub>T</sub></b> = 문턱 반전점(7·8쪽)에 도달시키는 게이트 전압. 조건은 표면 전위 φ<sub>s</sub> = 2φ<sub>fp</sub>. 그 순간엔 표면 전자 = bulk 홀이고, 공핍 폭은 최대 x<sub>dT</sub> 다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">64:10~65:20</span> "Then finally we can find the equation for the threshold voltage. So threshold voltage is the applied gate voltage required to achieve the threshold inversion point … at this threshold inversion point for p-type semiconductor, … electron concentration at this interface should become the same as the hole concentration in the bulk … And also at this threshold inversion point, the depletion region width x<sub>d</sub> becomes maximum."</div>
+<div class="row"><div class="orig"><span class="eq">Q′<sub>mT</sub> + Q′<sub>ss</sub> = |Q′<sub>SD</sub>(max)|</span> (charge neutrality)<br><span class="eq">|Q′<sub>SD</sub>(max)| = eN<sub>a</sub>x<sub>dT</sub></span><br>(오른쪽 전하 그림) Metal Q′<sub>mT</sub> | Oxide Q′<sub>ss</sub> | p-type 공핍 영역 x<sub>dT</sub>, |Q′<sub>SD</sub>(max)| = eN<sub>a</sub>x<sub>dT</sub><br>Q′<sub>SD</sub>(max): maximum space charge density per unit area of the depletion region</div><div class="exp">문턱에서 전하는 세 덩어리: 금속 표면 <b>Q′<sub>mT</sub></b>(+), 계면의 산화막 전하 <b>Q′<sub>ss</sub></b>(+), 공핍층의 이온화된 억셉터 <b>Q′<sub>SD</sub>(max)</b>(−). 반전층 전자도 있긴 하지만 문턱에선 아직 아주 적어서 <b>무시</b>한다. 전체가 중성이니 (+) 둘의 합 = (−) 의 크기.<br>공핍 전하 = 억셉터 농도 × 공핍 폭 × e.</div></div>
+<div class="said"><b>강의</b> <span class="ts">65:35~66:26</span> "And Q<sub>SD</sub> max is charged in the depletion region. So of course here, because we have inversion, so we have electron in this region, but <b>we neglect charges by electron</b>. So we only consider space charges … can be written as e times N<sub>a</sub> times x<sub>dT</sub>."</div>
+<div class="row"><div class="orig"><span class="eq">V<sub>G</sub> = ΔV<sub>ox</sub> + Δφ<sub>s</sub> = V<sub>ox</sub> + φ<sub>s</sub> + φ<sub>ms</sub></span><br>At threshold: V<sub>G</sub> = V<sub>TN</sub> → <span class="eq">V<sub>TN</sub> = V<sub>oxT</sub> + 2φ<sub>fp</sub> + φ<sub>ms</sub></span><br>V<sub>oxT</sub>: the voltage across the oxide at threshold inversion point<br><span class="eq">V<sub>oxT</sub> = Q′<sub>mT</sub>/C<sub>ox</sub> = (1/C<sub>ox</sub>)(|Q′<sub>SD</sub>(max)| − Q′<sub>ss</sub>)</span></div><div class="exp">11쪽 뼈대 식에 문턱 조건(φ<sub>s</sub> = 2φ<sub>fp</sub>)을 넣는다: <b>V<sub>TN</sub> = V<sub>oxT</sub> + 2φ<sub>fp</sub> + φ<sub>ms</sub></b>.<br>V<sub>oxT</sub> 는 산화막 커패시터 전압 = 금속 전하/C<sub>ox</sub>. 금속 전하는 위 전하 중성 식에서 <span class="eq">Q′<sub>mT</sub> = |Q′<sub>SD</sub>(max)| − Q′<sub>ss</sub></span>.</div></div>
+<div class="row"><div class="orig">V<sub>TN</sub>: the threshold voltage that creates the electron inversion layer<br><span class="eq">V<sub>TN</sub> = |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> − Q′<sub>ss</sub>/C<sub>ox</sub> + φ<sub>ms</sub> + 2φ<sub>fp</sub> = (|Q′<sub>SD</sub>(max)| − Q′<sub>ss</sub>)(t<sub>ox</sub>/ε<sub>ox</sub>) + φ<sub>ms</sub> + 2φ<sub>fp</sub></span><br><span class="hand">[필기] V<sub>TN</sub> = |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> + 2φ<sub>fp</sub> (가운데 두 항 묶어 V<sub>FB</sub>)</span></div><div class="exp">넣어서 정리하면 위 식. 가운데 두 항 −Q′<sub>ss</sub>/C<sub>ox</sub> + φ<sub>ms</sub> 는 11쪽의 <b>V<sub>FB</sub></b> 그대로다. 그래서 교수님 판서 꼴:<br><b>V<sub>TN</sub> = |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> + 2φ<sub>fp</sub></b><br>세 항을 <b>순서대로 걸어 주는 전압</b>으로 읽는다:<br>① <b>V<sub>FB</sub></b> — 먼저 휘어 있는 밴드를 평평하게 편다(일함수 차 · 산화막 전하 상쇄).<br>② <b>|Q′<sub>SD</sub>(max)|/C<sub>ox</sub></b> — 공핍층 음전하를 산화막 너머에서 받쳐 줄 몫.<br>③ <b>2φ<sub>fp</sub></b> — 표면을 문턱 반전까지 휘는 몫.<br>C<sub>ox</sub> = ε<sub>ox</sub>/t<sub>ox</sub> 라서 1/C<sub>ox</sub> 를 t<sub>ox</sub>/ε<sub>ox</sub> 로 쓴 게 대괄호 안 꼴이다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">67:53~69:12</span> "So here the second and third term becomes a flat band voltage … So this is the general expression for the threshold voltage with the p-type semiconductor. So first, in order to achieve the threshold voltage, first we need to apply the flat band voltage in order to make the band of the semiconductor flat … Then we need to compensate charges by the space charge region … we need to apply additional bias … Then after compensating charges in the depletion region, then we need to apply voltage to make a threshold inversion."</div>
+<div class="exam"><b>시험 포인트</b> 이 장 앞부분 전체의 목적지. Overview 09:48 "상당히 많이 나옵니다 — 이 유도하는 과정이", 12:44 "가장 어렵고 … 이 과정이 중요". 유도 순서를 통째로: <b>V<sub>G</sub> = V<sub>ox</sub> + φ<sub>s</sub> + φ<sub>ms</sub></b>(11쪽) → 문턱 φ<sub>s</sub> = 2φ<sub>fp</sub>(7쪽) → 전하 중성 Q′<sub>mT</sub> + Q′<sub>ss</sub> = |Q′<sub>SD</sub>(max)| → V<sub>oxT</sub> = Q′<sub>mT</sub>/C<sub>ox</sub> → <b>V<sub>TN</sub> = |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> + 2φ<sub>fp</sub></b>, 세 항의 뜻(평평하게 → 공핍 전하 → 반전).</div>
+
+<!-- ===================== 13쪽 ===================== -->
+<h2 id="s13">13쪽<small>Threshold Voltage (n-type) — V<sub>TP</sub> (영상 69:20~70:35)</small></h2>
+<div class="board"><b>필기</b> <span class="ts">69:20~70:35</span> <span class="hand">[필기] V<sub>TP</sub> 식의 네 항(V<sub>TP</sub> · |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> · Q′<sub>ss</sub>/C<sub>ox</sub> + φ<sub>ms</sub> · 2φ<sub>fn</sub>)에 각각 동그라미와 ↓, 식 밑에 물결 밑줄, 밴드 그림의 휜 부분 크게 동그라미</span><br><img src="img/ch10/u_s13.jpg" alt="13쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="row"><div class="orig">■ For n-type substrate<br><span class="eq">V<sub>TP</sub> = −|Q′<sub>SD</sub>(max)|/C<sub>ox</sub> − Q′<sub>ss</sub>/C<sub>ox</sub> + φ<sub>ms</sub> − 2φ<sub>fn</sub> = (−|Q′<sub>SD</sub>(max)| − Q′<sub>ss</sub>)(t<sub>ox</sub>/ε<sub>ox</sub>) + φ<sub>ms</sub> − 2φ<sub>fn</sub></span><br>where <span class="eq">|Q′<sub>SD</sub>(max)| = eN<sub>d</sub>x<sub>dT</sub></span>, <span class="eq">x<sub>dT</sub> = (4ε<sub>s</sub>φ<sub>fn</sub>/eN<sub>d</sub>)<sup>1/2</sup></span><br><span class="eq">φ<sub>ms</sub> = φ′<sub>m</sub> − (χ′ + E<sub>g</sub>/2e − φ<sub>fn</sub>)</span>, <span class="eq">φ<sub>fn</sub> = V<sub>t</sub> ln(N<sub>d</sub>/n<sub>i</sub>)</span></div><div class="exp">n 기판(→ p-채널, 홀 반전층)의 문턱 전압. 12쪽과 같은 세 단계인데 방향이 반대다.<br>① <b>V<sub>FB</sub> = φ<sub>ms</sub> − Q′<sub>ss</sub>/C<sub>ox</sub></b> — 그대로(가운데 두 항).<br>② 공핍층 전하가 이번엔 <b>양(+)</b>(이온화된 도너)이라 그걸 받치는 몫이 <b>−</b>|Q′<sub>SD</sub>(max)|/C<sub>ox</sub>.<br>③ 밴드를 <b>위로</b> 2φ<sub>fn</sub> 휘어야 하니 <b>−2φ<sub>fn</sub></b>.<br>그래서 <b>V<sub>TP</sub> = −|Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> − 2φ<sub>fn</sub></b>. 보통 음수다 — 22쪽 p-채널 식에서 V<sub>T</sub> 를 음수로 두는 이유가 여기 있다.</div></div>
+<div class="said"><b>강의</b> <span class="ts">69:19~70:27</span> "Similarly, we can also find a general expression for threshold voltage with the n-type semiconductor … to achieve the threshold voltage, we first need to apply a flat band voltage to make the band of the semiconductor flat. Then we need to compensate the charges in the depletion region. And after compensating charges, we need to apply this amount of voltage to … achieve the threshold inversion point." — 영상 ① 은 여기서 끝난다(1:10:35). 다음 영상 ②가 <a href="#s14">14쪽</a>부터.</div>
+<div class="key"><b>정리 — 문턱 전압 두 식</b><br>p 기판(n-채널): <b>V<sub>TN</sub> = +|Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> + 2φ<sub>fp</sub></b><br>n 기판(p-채널): <b>V<sub>TP</sub> = −|Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> − 2φ<sub>fn</sub></b><br>공통: <span class="eq">V<sub>FB</sub> = φ<sub>ms</sub> − Q′<sub>ss</sub>/C<sub>ox</sub></span>. 세 단계: 평평하게 → 공핍 전하 받치기 → 2φ<sub>f</sub> 만큼 반전.</div>
+
 
 <!-- ===================== 12/02 오프라인 수업 ===================== -->
 <h2 id="rv1">12/02 오프라인 수업 ①<small>Ch.10 도입 — 공핍층이 왜 중요한가 · 왜 inversion 인가 · 트랜지스터 ≠ MOSFET (녹음 32:15~56:37)</small></h2>
@@ -448,7 +591,7 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="said"><b>강의</b> <span class="ts">60:25</span> "So this is a very practical circuit element and actually a basic element of modern electronics. So this is CMOS technology and CMOS inverter." — 녹화는 62:18 까지, 60:33 이후엔 말이 없다.</div>
 
 <!-- ===================== 부록 ===================== -->
-<h2 id="s901">부록<small>강조 포인트 모음 (LMS 녹화 00:00~10:28 + 12/02 수업 + 영상 ② 14~24쪽)</small></h2>
+<h2 id="s901">부록<small>강조 포인트 모음 (LMS 영상 ① · ② 전체 + 12/02 수업)</small></h2>
 <div class="exam"><b>1. "이 유도하는 과정이 상당히 많이 나옵니다"</b> <span class="ts">09:48</span> — MOS 커패시터로 채널 생성 게이트 전압을 구하는 유도. Overview 에서 유일하게 "나온다"가 붙은 대목.</div>
 <div class="exam"><b>2. 이 장의 두 질문</b> <span class="ts">03:52 · 03:58 · 09:02 · 09:08 · 09:39</span> — conductive channel 이 <b>어떻게</b> 생기나 / 게이트 전압을 <b>얼마</b> 걸어야 하나. 다섯 번 반복, 판서 세 겹 동그라미.</div>
 <div class="exam"><b>3. "MOSFET 을 이해한다는 것은 실제로는 MOS 를 이해하는 것"</b> <span class="ts">05:06</span> — 판서에서 MOS 에만 큰 동그라미, "MOS Structure 를 배우는 거다" 두 번 연달아(08:42 · 08:47).</div>
@@ -466,6 +609,13 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="exam"><b>13. 핀치오프 뒤에도 전류는 흐른다 ("don't be confused")</b> <span class="ts">영상② 37:25</span> — 전자는 공핍층 E-field 에 쓸려 드레인으로. V<sub>DS</sub>(sat) = V<sub>GS</sub> − V<sub>T</sub>. <a href="#s20">20쪽</a></div>
 <div class="exam"><b>14. I-V 식 — "I recommend you to memorize this equation"</b> <span class="ts">영상② 41:46</span> — 선형 (W/L)μC<sub>ox</sub>[(V<sub>GS</sub>−V<sub>T</sub>)V<sub>DS</sub> − ½V<sub>DS</sub>²], 포화 ½(W/L)μC<sub>ox</sub>(V<sub>GS</sub>−V<sub>T</sub>)². 출력 특성(V<sub>GS</sub> 고정) / 전달 특성(V<sub>DS</sub> 고정) → 기울기에서 μ, x절편에서 V<sub>T</sub>(포화는 √I<sub>D</sub>). <a href="#s21">21쪽</a></div>
 <div class="exam"><b>15. Body effect</b> <span class="ts">영상② 51:14~55:31</span> — body 에는 음전압만, V<sub>SB</sub> 의 S = source. ΔV<sub>T</sub> = γ[√(2φ<sub>fp</sub>+V<sub>SB</sub>) − √(2φ<sub>fp</sub>)], γ = √(2eε<sub>s</sub>N<sub>a</sub>)/C<sub>ox</sub>. <a href="#s23">23쪽</a></div>
+
+<div class="exam"><b>16. Overview 다시 — "가장 어렵고, 이 과정이 중요"</b> <span class="ts">영상① 12:44~13:31</span> — MOS 밴드 그림 → flat band · 일함수 차 → V<sub>T</sub> 식 유도. 뒤는 "쉬운 내용". 10.4 는 범위 밖(회색). <a href="#s2">2쪽</a> · <a href="#s3">3쪽</a></div>
+<div class="exam"><b>17. 반전층 형성 — "the most important part"</b> <span class="ts">영상① 28:42~28:50 · 30:49</span> — 큰 (+) 게이트 → 계면에서 E<sub>F</sub> 가 E<sub>Fi</sub> 위로 → p 가 n 으로. n 기판은 반대. <a href="#s6">6쪽</a></div>
+<div class="exam"><b>18. 문턱 반전 φ<sub>s</sub> = 2φ<sub>fp</sub> — "really important" ×2</b> <span class="ts">영상① 34:35 · 35:34</span> — 표면 전자 = bulk 홀, 그 이유(두 지수식). x<sub>dT</sub> = √(4ε<sub>s</sub>φ<sub>fp</sub>/eN<sub>a</sub>). <a href="#s7">7쪽</a></div>
+<div class="exam"><b>19. 일함수 차 — 0 V 에서도 공핍층</b> <span class="ts">영상① 44:45~45:13</span> — 전자는 바깥 전선으로 이동, V<sub>ox0</sub> + φ<sub>s0</sub> = −φ<sub>ms</sub>. 폴리 게이트: n⁺ −(E<sub>g</sub>/2e + φ<sub>fp</sub>), p⁺ E<sub>g</sub>/2e − φ<sub>fp</sub>(슬라이드 φ<sub>m</sub> 표기 오타 주의). <a href="#s9">9쪽</a> · <a href="#s10">10쪽</a></div>
+<div class="exam"><b>20. Flat band — "very important"</b> <span class="ts">영상① 55:49</span> — V<sub>G</sub> = V<sub>ox</sub> + φ<sub>s</sub> + φ<sub>ms</sub> → V<sub>FB</sub> = φ<sub>ms</sub> − Q′<sub>ss</sub>/C<sub>ox</sub>(산화막 전하 = dangling bond, 보통 +). <a href="#s11">11쪽</a></div>
+<div class="exam"><b>21. 문턱 전압 유도</b> <span class="ts">영상① 64:10~70:27</span> — V<sub>TN</sub> = |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> + 2φ<sub>fp</sub>, V<sub>TP</sub> = −|Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + V<sub>FB</sub> − 2φ<sub>fn</sub>. 세 단계(평평 → 공핍 전하 → 반전). <a href="#s12">12쪽</a> · <a href="#s13">13쪽</a></div>
 
 <h2 id="s903">부록<small>녹화 전사 전문 (자동 전사 138줄, 영상 시각)</small></h2>
 <div class="fig">자동 전사(whisper)를 그대로 실었다. 영어 용어가 소리 나는 대로 깨진 곳이 많다(예: "5스펙" = MOSFET, "M+" = n⁺, "디플레이션" = depletion). 07:09 줄 끝에 인식기가 같은 말을 반복 출력한 부분은 잘라냈다. 본문 인용은 이 전사를 문맥으로 복원한 것이라 조사·어미가 실제와 다를 수 있다.</div>
@@ -2088,8 +2238,735 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 [60:25] So this is a very practical circuit element and actually a basic element of modern electronics.
 [60:33] So this is a CMOS, CMOS technology and CMOS inverter.</pre></details></div>
 
+<h2 id="s907">부록<small>LMS 영상 ① 재녹화 전사 (10:15~1:10:35 · 자동 전사 724줄 · 영상 시각)</small></h2>
+<div class="fig">16:06 까지는 한국어 자동 전사, 16:00 부터는 영어 자동 전사(whisper small)를 손보지 않고 이었다. 00:00~10:15 는 위 <a href="#s903">첫 녹화 전사</a>와 같은 구간이라 뺐다. 영어 쪽에서 깨진 말: "horse"/"whole" = hole, "balance band" = valence band, "firm energy" = Fermi energy, "pi fp" = φ<sub>fp</sub>, "desiccation"/"dislocation"/"occasion" = this equation, "depression region" = depletion region, "speck charge" = space charge, "D regenerate" = degenerate, "anti semiconductor" = n-type semiconductor.</div>
+<div class="said"><details><summary>펼치기</summary><pre style="white-space:pre-wrap;font-size:13px;line-height:1.55">[10:15] 지우가겠습니다.
+[10:35] 그래서 여기 mos가 이렇게 있었잖아요.
+[10:37] 그럼 얘를 이제 옆으로 돌리는 거예요.
+[10:40] 메탈
+[10:43] 옥사이드
+[10:44] 그리고 세미커너부터
+[10:46] 이렇게 돌려놓고
+[10:48] 얘에 대한 에너지 밴드 다이어그룸이 그리는 겁니다.
+[10:51] 그럼 메탈의 워크 функ션이 되겠죠.
+[10:55] 페르미 에너지.
+[10:56] 그래서 이렇게 붙였을 때도
+[10:58] 마찬가지로 페르미 레벨이 이제 온라인을 하게 되는 거고요.
+[11:01] 그리고 이 개면조나에 따라서
+[11:03] 얘네들이 밴드 밴딩을 하게 되는데
+[11:05] 이제 그런 것들을 다 고려를 해 주면서
+[11:07] 얘네들의 워크 функ션과
+[11:08] 우리가 앞에서 배운 그런
+[11:10] 에너지 밴드 다이어그룸 그렸던 기술들을
+[11:12] 다 이용해서 얘를 잘 그려 주면
+[11:15] 우리가 세미컨덕터 내부에서
+[11:17] 컨다큐브 채널을 만들 수 있는
+[11:20] 금속에 걸어오셔야 되는
+[11:22] 전압값을 알 수가 있습니다.
+[11:24] 그때 이 전압값이
+[11:26] 전자여러 시간대 많이 배웠던
+[11:27] Threshold 볼테이지입니다.
+[11:33] 그래서 이제 우리가
+[11:35] 이 챡터 10에서
+[11:37] 가장 많이 시간을 할 땅이 되는 게
+[11:40] 사실은 이 Threshold 볼테이지를
+[11:42] 이제 이해를 하는
+[11:43] 이 Threshold 볼테이지가 어떻게
+[11:45] 정의가 되냐.
+[11:46] 이거를 이제 이해를 하는 게
+[11:48] 사실 첫 번째
+[11:49] 가장 시간이 많이 되는 단계죠.
+[11:51] 그래서 모스 스트럭처를 배우고
+[11:52] 이걸 이용해서
+[11:54] Threshold 볼테이지 10을 찾는다
+[11:56] 라는 게 두 번째 단계고요.
+[11:58] 그런 다음에 이제 배우는 것이 바로
+[12:00] 캐페시탄드 볼테이지 특성입니다.
+[12:04] CV 특성이라고 불렸는데
+[12:08] 이게 모스 캐페시터이기 때문에
+[12:10] 이 캐페시터가
+[12:12] 캐페시터 특성을 보는 건데
+[12:14] 이게 이제 주파수 특징에 따라서
+[12:16] 어떻게 달라지 그런 거를 살고 볼 거고요.
+[12:18] 그런 다음에
+[12:20] 세 번째
+[12:21] 그 다음에 이제 네 번째로
+[12:23] 배우는 것이 바로 모스펫의 동작 원리입니다.
+[12:25] 동작
+[12:29] 원리 및 이제 IV 관계식인 거죠.
+[12:32] 그래서 여러분들이 동작 원리는
+[12:34] 기본적으로 다 파악을 하고 있겠지만
+[12:36] 이것을 소자 단위에서 조금 더
+[12:38] 자세히 살펴보게 될 겁니다.
+[12:40] 그렇게 하게 되면
+[12:42] 이제 이번 챕터가 마치게 되는 거죠.
+[12:44] 그래서 이번 챕터에서 사실 가장
+[12:46] 하려운 부분은 이 모스 캐페시터의
+[12:48] 에너지 밴드 다이어그램
+[12:55] 모스 캐페시터의 에너지 밴드
+[12:57] 다이어그램을 그리고
+[12:59] 이걸 이용해서 이제 Threshold도 볼테이지
+[13:01] 식을 유도하네. 이 과정이 사실
+[13:03] 여러분들이 제일 어려울 거예요.
+[13:05] 그래서 뭐 플랫 밴드 볼테이지라든지
+[13:07] 뭐 그런 다양한 그
+[13:09] 그리고 이제 그 다양한 변수들을
+[13:11] 고려를 하기 위해서
+[13:13] 워크평지한 디프런스라든지
+[13:15] 뭐 그런 것들을 하게 되는데
+[13:17] 그 부분이 조금 헷갈 수는 있습니다. 그런데
+[13:19] 이 과정이 중요하고
+[13:21] 그리고 최종적으로 얻게 되는
+[13:23] 이 볼테이지 식, Threshold도 볼테이지
+[13:25] 이게 이제 상당히 많은 의미를
+[13:27] 가지고 있기 때문에
+[13:29] 이 부분을
+[13:31] 중점적으로 보시면 좋을 것 같습니다.
+[13:33] 이 뒷부분은 사실 좀 쉬운 내용이 많이 있고요.
+[13:35] 그래서 첫 번째
+[13:37] 이제 좀 어려운 부분부터
+[13:39] 한번 시작해 보도록 하겠습니다.
+[13:41] 그래서 방금 얘기한 것처럼
+[13:46] 먼저 우리 시작은
+[13:48] 여기 MOS Structure부터
+[13:50] MOS Structure를
+[13:52] MOS Capacitor
+[13:54] MOS Capacitor라고 많이 부른다고 했고요.
+[13:56] 그래서 이것을 먼저 한 다음에
+[13:58] 그리고
+[14:00] 이거를 이용해서
+[14:02] 제가 아까 얘기한 Threshold 볼테이지
+[14:04] Threshold도 볼테이지 식을
+[14:12] 유도하는 이게 이제 첫 번째
+[14:14] 목표라고 생각을 하시면 되고요.
+[14:16] 그런 다음에 이게 MOS Capacitor이기 때문에
+[14:18] 얘가 이제
+[14:20] Capacitor 볼테이지 특성이 어떻게
+[14:22] 되는지 이거를 이제 또
+[14:24] 주파소 특성이 어떻게 되는지
+[14:26] 그런 다음에 이 MOS PATH의
+[14:28] 기본적인 동작 원리, IV 관계식
+[14:30] 이런 것들을 배우게 될 거고요.
+[14:37] 그리고 이제 마지막으로
+[14:39] CMOS Tecnology에 대해서 간단히
+[14:41] 소개를 드리고자 합니다.
+[14:43] CMOS Tecnology는
+[14:45] MOS는 마찬가지로
+[14:47] MOS에서 왔는데 C는
+[14:49] Complimentary에서 왔습니다.
+[14:51] Complimentary
+[14:53] 그래서 이 P type MOS PATH
+[14:55] P MOS라고 그러고
+[14:57] 그리고 N type MOS PATH
+[14:59] N MOS라고 합니다.
+[15:01] 그래서 P type MOS PATH
+[15:03] N type MOS PATH 이 두 가지를
+[15:05] 동시에 써서
+[15:07] 로직 게이트를 만들게 되는데요.
+[15:09] 근데 이 로직 게이트라는 것은
+[15:11] P type P MOS만 써서
+[15:13] 만들 수도 있고 M MOS만 써서
+[15:15] 만들 수도 있습니다. 그런데 이 로직 게이트
+[15:17] 정말 제대로 된 특성을 가지고
+[15:19] 그 다음에 낮은 전력을
+[15:21] 소비하고 그렇게
+[15:23] 되려면 P MOS와 M MOS를
+[15:25] 조합을 해서 써야 돼요. 그래서
+[15:27] 상호 보완을 해서
+[15:29] 이것을 Complimentary를
+[15:31] 붙여서 CMOS Tecnology라고 하고
+[15:33] 현대 전자산업에서는
+[15:35] 다 CMOS Tecnology를
+[15:37] 쓰기 때문에
+[15:39] 이 반도체 공정을
+[15:41] 통틀어서 CMOS 공정이다.
+[15:43] 이렇게 얘기를 하기도 하는 거죠. 그래서
+[15:45] CMOS Tecnology를 기께나 안 들어가지만
+[15:47] 간단하게
+[15:49] 소개를 하고 이번 챕터
+[15:51] 마치도록 하겠습니다.
+[15:53] 그러면 이제 복습과
+[15:55] 주의는 여기까지 하도록 하고요. 본격적으로
+[15:57] 진도
+[15:59] MOS Capacitor 부분
+[16:01] 간단히 소개를 하고 오늘은
+[16:03] 소업을 마치도록 하겠습니다.
+[16:14] So as you know, MOSFET and by Foller-Jungsian transistor, they are two major types of transistor,
+[16:26] and we will learn the working principle of MOSFET in this chapter.
+[16:31] So MOSFET is the metal oxide semiconductor field effect transistor.
+[16:38] And it is called MOSFET because if you look at the structure, device structure of the MOSFET,
+[16:45] you will find out that it used metal and silicon oxide and semiconductor structure.
+[16:52] So this is called MOS structure, because they use MOS structure.
+[16:58] So they are called as MOSFETs.
+[17:03] So here oxide, oxide means silicon dioxide, and it represents an insulating layer, so gate
+[17:11] insulator.
+[17:12] It doesn&#x27;t have to be silicon oxide, so it could be silicon nitride or something else.
+[17:18] But because silicon dioxide is the most frequently used material in MOSFET, so we just use
+[17:25] oxide to represent the insulating layer.
+[17:31] So MOS structure is also called as the MOS capacitor.
+[17:38] So this is the structure of the MOS capacitor, MOS capacitor and insulator here, insulator,
+[17:48] not this one, insulator here.
+[17:57] Insulator is sandwiched between a metal plate and semiconductor substrate.
+[18:06] So you may notice that this structure looks really similar to the parallel plate capacitor
+[18:13] which has a metal insulator, metal MIM structure.
+[18:19] So similar to the parallel plate capacitor, the MOS capacitor can also accumulate the
+[18:25] charge carriers at the interface.
+[18:28] That means it can accumulate the charge carrier defined by this equation, and that means there
+[18:38] will be capacitance according to this equation.
+[18:44] So capacitance of the MOS capacitor can be also defined as the epsilon, which is
+[18:52] the permittivity over D, which is the distance between the metal plate and the semiconductor
+[19:00] substrate.
+[19:01] So because this is a capacitor, basic equations are the same as the equation of the MIM capacitor.
+[19:13] Okay, then let&#x27;s see what happens when we apply a positive or negative bias to the MOS
+[19:20] capacitor.
+[19:21] So we will consider the MOS capacitor with a P-type semiconductor.
+[19:27] First the negative bias condition is that we apply a negative bias to the top metal
+[19:39] plate with respect to the P-type semiconductor.
+[19:46] So this is the negative bias condition.
+[19:49] Then the electric field is generated and the whole experience is forced toward the oxide
+[20:03] semiconductor interface.
+[20:08] Then the horse will be accumulated at the interface and it will generate an accumulation
+[20:16] layer.
+[20:17] So the horse will be accumulated at this interface and there will be the accumulation layer of
+[20:24] horse.
+[20:26] And this accumulation is highly conductive because it has high horse concentration.
+[20:34] Does it act like a metal plate?
+[20:38] Act like a metal plate of the MOS capacitor.
+[20:41] Then you can notice that this structure then looks really similar to the metal insulator,
+[20:49] metal MIM structure capacitor.
+[20:53] Because this is highly conductive so it acts like a metal plate.
+[20:59] So this situation can be re-examined using the energy band diagram.
+[21:04] So this is the energy band diagram, simplified energy band diagram with zero bias applied.
+[21:11] So this is metal and oxide and semiconductor.
+[21:19] And when a negative voltage is applied to the gate plate here, this upshifts the energy
+[21:29] band diagram of the semiconductor.
+[21:31] So applying the negative bias, it will pull this energy band to the upward direction.
+[21:40] So there will be a band bending at the interface, band bending of the semiconductor at the interface.
+[21:48] Then in this region, the Fermi level is located much closer to the balance band.
+[22:02] That means we have more electrons at this interface.
+[22:05] So in other words, we have an accumulation of horse.
+[22:11] So that means this interface becomes more p-type because we have more electron.
+[22:18] So that&#x27;s the interpretation by using the energy band diagram.
+[22:23] Then let&#x27;s see what happens when we apply a positive bias to the metal plate.
+[22:29] So the opposite situation.
+[22:33] So if we apply a positive bias to the metal plate with respect to the p-type semiconductor,
+[22:42] then electric field is generated.
+[22:45] So this is the direction of the e-field.
+[22:48] And electric field is in the opposite direction as the previous case.
+[22:54] And as a result, a hole will be pushed away from the interface.
+[22:59] So hole will be pushed away from the interface.
+[23:02] And the deposition region is generated because all holes are swept out by the electric field.
+[23:13] So holes are pushed away.
+[23:17] from the interface and depletion region is generated.
+[23:20] So in other words, space charge region is generated.
+[23:26] So this is similar to the PN junction.
+[23:32] So different thing is in a PN junction,
+[23:35] the depletion region is generated as a result
+[23:38] of diffusion of whole electrons.
+[23:41] But here, the depletion region is generated
+[23:44] as a result of drift of whole by the electric field.
+[23:52] And this situation can be also interpreted
+[23:55] using the energy band diagram.
+[23:57] So applying the positive bias to the gate plate,
+[24:03] push the energy band diagram downwards.
+[24:08] So energy bands of the semiconductor
+[24:11] bend downward like this at the interface.
+[24:16] And as a result, the Fermi level is located far away,
+[24:24] far from the balance band.
+[24:27] That means we have less hole.
+[24:30] So hole concentration is reduced at the interface.
+[24:34] That means this region becomes less P type
+[24:38] by the applied positive bias.
+[24:45] Then let&#x27;s see what will happen when we increase
+[24:48] the applied positive bias.
+[24:52] So that means we apply a very large positive bias.
+[24:58] So let&#x27;s start from the case that we
+[25:03] don&#x27;t apply any bias to the metal plate.
+[25:06] So this is the energy band diagram with the zero bias
+[25:09] applied.
+[25:10] So when we apply a zero bias to the gate electrode,
+[25:17] all the bands are aligned pretty well.
+[25:21] And because the Fermi level is located
+[25:24] close to the balance band, so this semiconductor
+[25:29] is considered as a P type semiconductor.
+[25:32] And because the distance between Fermi energy level
+[25:35] and balance band is uniform throughout the entire range,
+[25:40] that means this P type semiconductor
+[25:42] has a uniform doping concentration.
+[25:46] And let&#x27;s consider the case when we apply a positive bias
+[25:50] to the gate electrode.
+[25:52] And as we discussed previously, it will pull down,
+[25:55] applying the positive bias to the gate electrode,
+[25:59] it will pull down the energy bands.
+[26:02] And as a result of energy banding, the Fermi level,
+[26:08] this one, Fermi level at the interface
+[26:11] is located apart from the balance band compared
+[26:15] to the previous case.
+[26:16] So distance between Fermi level and balance band
+[26:19] is increased.
+[26:22] So by applying a positive bias to the gate electrode,
+[26:27] the region near the interface becomes less P type,
+[26:31] because we have lower concentration of horse.
+[26:38] So the increased distance between Fermi energy level
+[26:43] to the balance band means that we have lower concentration
+[26:47] of horse.
+[26:48] So we still have the same concentration of horse here,
+[26:52] but the region near the interface,
+[26:54] we have lower concentration of horse.
+[26:57] So this region becomes less P type.
+[27:01] And if we increase the positive bias further,
+[27:07] so we apply higher positive voltage to the gate electrode.
+[27:17] That means we apply a very large positive bias
+[27:20] to the gate electrode.
+[27:22] Then it will pull down the energy band much harder.
+[27:29] So we have more energy banding here, more energy banding.
+[27:34] And as a result, the Fermi level
+[27:39] is located above the intrinsic Fermi level.
+[27:43] And actually this Fermi level is located very near the conduction
+[27:49] band.
+[27:50] And that means in this region, the region near the interface,
+[27:56] this region, we have accumulation of electron.
+[27:59] So actually this region actually becomes the n-type semiconductor.
+[28:05] So remember, we started with the P type semiconductor.
+[28:11] But as we apply a positive bias further and further,
+[28:15] increase the positive bias further and further,
+[28:19] then the region near the interface
+[28:21] becomes a n-type semiconductor.
+[28:24] So this region is called as the inversion layer,
+[28:28] because we started from the P type material,
+[28:31] but now we have more concentration
+[28:33] of electron than horse.
+[28:35] So this region becomes n-type.
+[28:37] So this is called inversion layer.
+[28:42] So this is a really important concept
+[28:44] for you to understand the working principle of MOSFET,
+[28:47] so the formation of inversion layer.
+[28:50] So this is the most important part.
+[28:54] And similar situation can happen
+[28:57] when we use the n-type substrate as well.
+[29:02] So when a positive bias is applied to the gate electrode
+[29:06] with respect to the n-type semiconductor substrate,
+[29:14] then the electric field is generated
+[29:17] and the accumulation of electron near the oxide semiconductor
+[29:23] interface happens because of the e-field,
+[29:26] the electric field.
+[29:27] And this region becomes more n-type,
+[29:31] because the Fermi level here is located near the balance band
+[29:40] because of the band bending.
+[29:42] And let&#x27;s consider the opposite situation.
+[29:45] So if we apply a negative bias to the gate electrode
+[29:53] with respect to the n-type substrate,
+[29:57] then the electric field will push the electron
+[30:00] back to the oxide semiconductor interface.
+[30:05] Then depletion region is generated near the interface.
+[30:10] And if we increase the negative bias further,
+[30:15] then it will start to attract more near the interface.
+[30:22] And this region near the interface becomes p-type.
+[30:27] So we have an inversion layer.
+[30:29] So we started with the n-type semiconductor.
+[30:32] But because of the applied negative bias,
+[30:36] it will accumulate more horse.
+[30:40] So this region becomes p-type.
+[30:42] So we have an inversion layer.
+[30:45] So this is the formation of the inversion layer.
+[30:49] Here&#x27;s again a really important concept
+[30:51] when you study the working principle of the MOSBET.
+[31:00] Then let&#x27;s see the condition for creating the inversion layer.
+[31:05] So that is threshold inversion.
+[31:11] So as we discussed previously, when
+[31:15] we apply a positive bias to the gate electrode
+[31:18] with respect to the p-type semiconductor,
+[31:23] so the hole will be pushed away from the interface
+[31:28] by the electric field.
+[31:30] And as a result, there will be generation
+[31:32] of a space charge region.
+[31:34] In other words, depletion region.
+[31:37] So we have a different distribution of hole.
+[31:41] And this is represented by the energy band bending.
+[31:47] So from the energy difference between intrinsic firm energy
+[31:50] and firm energy, this amount of energy,
+[31:53] we can calculate the hole concentration
+[31:59] using the equation minus EF.
+[32:11] So energy difference between firm energy
+[32:13] and intrinsic firm energy is directly related
+[32:17] to the hole concentration.
+[32:19] So we can see that by approaching to the interface,
+[32:23] we have a reduced hole.
+[32:26] And in this region, in this bulk region,
+[32:29] we have a uniform hole concentration.
+[32:33] So reduced hole concentration means
+[32:35] that there are some holes swept by the electric field,
+[32:41] by the polygate bias.
+[32:43] So we have a depletion region generated.
+[32:48] So here, we define a new parameter, pi s,
+[32:53] which is the surface potential.
+[32:56] So this is the difference between intrinsic firm energy
+[33:00] measured in the bulk semiconductor
+[33:03] and intrinsic firm energy measured at the surface.
+[33:08] So this is the surface potential.
+[33:12] And in this figure, so this is the intrinsic firm energy
+[33:22] measured in the bulk semiconductor.
+[33:25] And this is the intrinsic firm energy
+[33:29] measured at the surface.
+[33:30] So energy difference between those two energy,
+[33:34] so this amount of energy is defined
+[33:37] as the surface potential.
+[33:41] So this is a new parameter, pi s.
+[33:44] So this is due to the energy band bending.
+[33:48] And consider that if we increase the gate bias further.
+[33:55] And as we increase the gate bias further,
+[33:58] the surface potential increases as more energy
+[34:02] band, more energy band bending happens.
+[34:06] So band bending happens more.
+[34:11] And so we have more surface potential.
+[34:16] So when we increase the gate bias,
+[34:19] then we have increased the surface potential.
+[34:22] And when this surface potential equals to 2 times pi fp,
+[34:30] then this is the condition for the threshold inversion.
+[34:35] So this is really important.
+[34:39] So here, pi fp.
+[34:45] Pi fp is the difference between the intrinsic firm energy
+[34:49] and firm energy in the bulk semiconductor.
+[34:52] So this amount of energy, so difference
+[34:55] between intrinsic firm energy and firm energy
+[34:57] in the bulk semiconductor.
+[35:01] And again, this is related to the whole concentration
+[35:04] according to this equation.
+[35:09] So this condition, threshold inversion point,
+[35:16] this condition is set to the threshold inversion point
+[35:21] because at this point, electron concentration
+[35:27] at the surface equals to the whole concentration of the bulk.
+[35:34] So this is really important.
+[35:36] And applied gate voltage at this point
+[35:39] is called as this threshold voltage.
+[35:44] Because here, so when this condition is satisfied,
+[35:52] that means this energy is same as this energy.
+[35:59] So that means in the bulk semiconductor,
+[36:01] so this is bulk and this is interface,
+[36:07] so we have this amount of hole according to this equation.
+[36:21] And because we have the same amount of energy here,
+[36:25] so this is, you can set as 2e pi fp.
+[36:31] And in this interface, we have electron concentration.
+[36:42] And this becomes pi fp.
+[36:45] So that means when this condition is satisfied,
+[36:49] we have the electron concentration at the interface,
+[36:53] which is same as the whole concentration
+[36:56] in the bulk semiconductor.
+[36:59] So that&#x27;s why this condition is considered as the threshold
+[37:07] inversion point.
+[37:11] So the speck charge width of the M1 structure
+[37:14] can be found very similarly with that of one side pn junction.
+[37:19] And it is dependent on the surface potential here.
+[37:25] And the speck charge width increases as increasing the gate
+[37:30] bias until the threshold inversion is achieved.
+[37:34] So the maximum speck charge width
+[37:38] can be calculated using this equation.
+[37:41] And this maximum speck charge width
+[37:46] corresponds to the situation of the threshold inversion.
+[37:51] So maximum speck charge width is the speck charge width
+[37:55] at threshold inversion.
+[37:59] And here again, pi fp can be calculated
+[38:03] using this relationship.
+[38:09] So we consider the MOS structure with the p-type semiconductor
+[38:13] substrate.
+[38:14] And we can also find the threshold inversion point
+[38:17] for n-type semiconductor MOS structure.
+[38:23] So for n-type substrate, if we apply a strong negative voltage
+[38:30] to the gate plate, then the surface potential increases.
+[38:38] And it reaches to the threshold inversion point
+[38:44] that condition is defined as desegration.
+[38:49] So similar to the p-type semiconductor MOS structure.
+[38:53] So surface potential equal to 2 times phi fn.
+[38:57] And phi fn is the energy difference
+[38:59] between fermi energy and intrinsic fermi energy.
+[39:03] Again, this is related to the whole concentration,
+[39:06] no, electron concentration, n0.
+[39:16] And I exponential kt.
+[39:25] So the electron concentration in this bulk semiconductor
+[39:30] is defined like this.
+[39:31] And when this condition is satisfied,
+[39:34] then at the interface, we have a whole concentration,
+[39:45] which is same as the electron concentration in the bulk.
+[39:51] So that&#x27;s why this condition is again
+[39:53] called as the threshold inversion point.
+[39:57] And in this point, so whole concentration surface
+[40:01] equals to the electron concentration of the bulk.
+[40:05] So applying the gate voltage at this point
+[40:09] is called as the threshold voltage.
+[40:11] So you will deal with this concept more
+[40:15] when we discuss the MOS transistor, so MOSFET,
+[40:20] later on.
+[40:21] And maximum space charge width can be also found similarly
+[40:28] using this equation.
+[40:30] So this is dependent on phi fn.
+[40:40] So we learn the condition for the threshold inversion.
+[40:45] And required gate voltage to achieve the threshold
+[40:48] inversion is called the threshold voltage.
+[40:52] So our purpose here is to derive the mathematical expression
+[40:56] for the threshold voltage.
+[40:58] So first, we need to consider work function differences
+[41:02] between metal and semiconductor in order
+[41:05] to derive the expression for the threshold voltage.
+[41:09] So in most cases, the work function of the metal
+[41:12] and work function of the semiconductor are different.
+[41:14] So that means the Fermi level locations are different.
+[41:19] And remember, when we bring two material,
+[41:22] material A with Fermi level 1 and material B
+[41:27] with Fermi level 2, when we bring two material together
+[41:32] to produce contact, electrons move one material to another
+[41:37] to find the lowest possible energy stage.
+[41:40] And as a result, the Fermi level is aligned.
+[41:45] Fermi level is aligned throughout the entire system.
+[41:48] So this situation happens in the MOS structure as well.
+[41:52] But there&#x27;s an insulator between metal and semiconductor.
+[41:58] So there&#x27;s an insulator oxide.
+[42:01] So because there&#x27;s an oxide in between metal and semiconductor,
+[42:09] so movement of electron, not through the oxide,
+[42:14] but through the electrical contact.
+[42:20] So this is the energy band diagram of the MOS structure
+[42:24] with the P-type silicon before we produce contact.
+[42:28] And as shown in this figure, the Fermi level of the metal
+[42:34] is located above the Fermi level of the semiconductors.
+[42:39] So that means the work function of the semiconductor
+[42:42] is greater than the work function of the metal.
+[42:45] So this is the work function of the semiconductor.
+[42:50] And this is work function of the metal.
+[42:53] So this is greater than work function of metal.
+[42:58] Contact. What happens here is electron move from the metal toward the semiconductor to find the lowest possible energy stage.
+[43:11] But because of insulator in between metal and semiconductor, between a metal semiconductor, electron cannot move directly from the metal and semiconductor.
+[43:25] Instead, electron moves through the electrical contact. Because when we produce contact, we usually produce electrical contact as well.
+[43:36] So electron moves from metal to semiconductor through the electrical contact. Then electron reaches to the p-type region, this region, and they recombine with hole.
+[43:51] So electron reaches here and hole recombine with electron. And the hole concentration in this region is reduced.
+[44:01] And because of recombination, so holes near the oxide, so holes from this region move to the right to supply holes.
+[44:13] And as a result, we have reduced hole concentration at the surface. So we have reduced hole concentration at this surface.
+[44:23] And this creates depletion region at this interface. So this is what happens when we produce contact.
+[44:33] So previously, we considered the situation that we apply a bias to the gate electrode and make a depletion region by pushing electron from the surface.
+[44:45] Or pushing hole from the surface. But now what we see here is that depletion region can be formed without applying any bias.
+[44:56] So we have an electrical contact, but we did not apply any electrical bias.
+[45:01] But without applying a bias, we have a depletion region already.
+[45:06] And so the depletion region could be formed, could be generated because of the work function differences.
+[45:13] So that&#x27;s why we need to consider the work function differences when we derive the expression for the threshold voltage.
+[45:23] So this shows the energy band diagram after we produce contact.
+[45:36] So as I explained previously, there&#x27;s an electrical contact between metal and semiconductor.
+[45:46] And because of the work function difference, electron from metal
+[45:51] move toward the semiconductor.
+[45:54] And they reach to the p-type semiconductor here and they recombine with hole.
+[46:03] And the hole concentration becomes reduced at this area. So hole will be supplied from the surface.
+[46:13] So we have reduced hole concentration at this surface. So this is what happens when we produce contact.
+[46:19] Okay. So let&#x27;s look at the energy band diagram. And as you can see, the Fermi level is aligned throughout the entire system.
+[46:32] So constant Fermi level through the entire system at thermal equilibrium.
+[46:37] So and there&#x27;s your energy bending here.
+[46:43] There&#x27;s your energy bending because of charge distribution in this MOS structure.
+[46:48] And as I explained before, electron move from metal to semiconductor and hole move from the interface bulk to recombine with hole.
+[46:58] So we have a space charge region here.
+[47:02] So we have a space charge region here.
+[47:09] Okay. So we have space charge here. So we have
+[47:18] So that means we have an electric field. Okay. So we have space charge.
+[47:22] That means we have an electric field. Okay. In this region. That means the presence of electric field in this region
+[47:31] Result in band bending.
+[47:34] Band bending in this region. So presence of electric field means we have a potential. That means we have a band bending. Okay.
+[47:44] And we have an or so.
+[47:47] Another thing to consider is
+[47:50] Because of electron, electron move from metal to semiconductor. Okay.
+[47:57] And the hole is moving from the interface to the bulk to recombine to supply the holes.
+[48:05] So we have a positive.
+[48:08] We have positive metal ion at the metal surface and we have negative charges
+[48:14] At the semiconductor surface. So we have another electric field generated during within the oxide. Right.
+[48:23] So we have an electric field
+[48:26] within the oxide layer. So we also have a band bending in this oxide region.
+[48:33] So we have this kind of band structure with
+[48:37] band bending in the oxide layer and band bending in the depression region. Okay.
+[48:42] So let me erase a little bit.
+[48:46] So here
+[48:48] We define some parameter and then
+[48:53] We can write we can write a dislocation
+[48:58] So this occasion is basically summation of our energy from the Fermi level on the metal side
+[49:06] and the
+[49:08] Summation of the early energy from the Fermi level on the semiconductor side. Okay. And if we rearrange this occasion
+[49:16] Then we have a dislocation here
+[49:20] And dividing elemental charge e on the both sides
+[49:24] Give us a dislocation here. Okay.
+[49:28] And here
+[49:31] The right hand side right hand side of this occasion
+[49:34] Is becoming the work function difference between metal and semiconductor. Okay. So
+[49:43] So this phi ms is defined like this is a metal semiconductor work function difference
+[49:49] So what does this occasion mean? Okay. So here
+[49:54] V o x zero is the potential drop across the
+[49:59] Oxide so potential drop across the oxide. So this one. Okay. And
+[50:08] Psi i&#x27;m phi s phi s zero is the surface potential. So let me write it down
+[50:16] Surface potential and this is a potential drop across the oxide
+[50:29] Okay, so this and so this occasion implies that because of the work function difference because of the work difference
+[50:39] between metal and semiconductor, we have a surface potential
+[50:44] surface potential
+[50:48] As a result of movement of electron from the metal to semiconductor
+[50:53] And we also have electric field generated within the oxide region because of negative charges at
+[51:00] Are present at the semiconductor surface and positive charges are present at the
+[51:05] Metal surface. So this is
+[51:08] This creates the potential drop across the oxide. Okay. So that&#x27;s the effect of work function difference
+[51:14] So because of the work work version difference, we have surface potential and we also have the potential drop across the oxide layer
+[51:26] So we look at the effect of work function differences in the m o structure with a p-type semiconductor
+[51:34] So the work function difference can be also found similarly
+[51:40] In the m o structure with the anti semiconductor
+[51:46] So this is the work function difference between metal and semiconductor and expression looks pretty similar
+[51:53] With the one we derived in the m o structure with the p-type semiconductor
+[51:58] So again because of the work function difference between metal and semiconductor
+[52:03] So electrons move one to another and this leads to a creation of depression region
+[52:09] So we have a depression region. That means we have a surface charge phi s
+[52:16] And also phi s zero. Okay. And because of the movement of charge carrier
+[52:21] So we have an electric field generated within the oxide oxide layer
+[52:26] and also
+[52:28] And also we have a voltage drop
+[52:31] Across the oxide. So this is the effect of the work function difference. Okay
+[52:38] And our next situation to consider is
+[52:44] When we use poly silicon
+[52:47] Poly silicon gate in the m o structure
+[52:50] So as I explained previously
+[52:53] When we increase the doping concentration n a or n d
+[53:00] A semiconductor becomes
+[53:03] D regenerate semiconductor. Okay, so if we increase the doping concentration semiconductor becomes degenerate semiconductor and
+[53:13] D regenerate degenerate semiconductors behave like a metal and they behave
+[53:23] Like a metal
+[53:26] Okay, so we can use a degenerate semiconductor instead of metal in integrated circuit. Okay
+[53:34] So then let&#x27;s see what happened when we use a degenerate semiconductor for metal in the m o structure
+[53:43] So, uh, this is the energy band diagram of the m o structure with the degenerate n type semiconductor gate
+[53:51] So because each doping concentration is high, it&#x27;s a firmy energy firmy level
+[53:56] Firm energy is located at the conduction band edge
+[54:01] Okay, it&#x27;s located at the conduction band edge
+[54:04] Then the work function of the metal
+[54:07] Metal part becomes same as the electron affinity
+[54:13] Okay, so work function of the metal is same as the electron affinity because the firm energy is located
+[54:20] At the edge of the conduction band
+[54:23] The work function of the metal equals to chi, which is electron affinity
+[54:28] Okay, then uh the equation of the metal
+[54:32] So equation of the metal semiconductor work function differences
+[54:37] Can be written like this. So instead of phi
+[54:41] m we put
+[54:43] chi prime
+[54:44] And this part cancels out and we have this equation
+[54:49] For uh for the metal semiconductor work function difference
+[54:54] And similarly, uh, if we use a p type degenerate
+[54:58] semiconductor instead of metal in the m o structure
+[55:02] Then the work and then the firmy level because doping concentration is high
+[55:07] The firmy level is located at the edge of the balance band
+[55:12] Then, uh, the work function of the metal becomes electron affinity
+[55:17] Plus half of the band gap energy
+[55:20] then the energy the
+[55:23] Work function difference between metal and semiconductor
+[55:28] Can be written like this and this part
+[55:31] Cancels out and we have a desiccation
+[55:35] Uh for work function difference. Okay, so desiccation here this and this
+[55:41] Desiccations are the work function differences for polysilicon m o structure
+[55:49] Okay, so the next concept to learn is very important. So that is a flat band voltage. Okay
+[55:58] So flat band voltage is the applied gate voltage such that uh, there&#x27;s no band bending in the semiconductor
+[56:08] Okay, so no band bending means there&#x27;s no
+[56:13] There&#x27;s no space charges in the m o structure. So therefore there&#x27;s no surface potential
+[56:28] So remember why we had a band bending?
+[56:31] So band bending happened because we have a space charges
+[56:35] So when we have a charges in the semiconductor region
+[56:38] That means uh because of charges we have an electric field within that region
+[56:44] In particular a depletion region
+[56:46] So we have an electric field that means we have a potentiometer. So we have a surface potentiometer
+[56:52] Then we have a band bending, right?
+[56:54] And now we have a no band bending that means we don&#x27;t have any space charges and we have no surface potential
+[57:02] Okay
+[57:04] So remember how the energy band diagram of the m o structure looks like. Okay, so this is the
+[57:11] energy band diagram and we have a two
+[57:15] Two band bending because of the work function differences. Okay, so
+[57:21] Because the um
+[57:23] Work because of the work function difference electron move from the metal to semiconductor
+[57:28] And a hole move from the interface to the uh bark bark. So we have a depletion region here
+[57:35] So we have a charges in this depletion region. So we have a band bending in the semiconductor at the surface of the semiconductor
+[57:43] And we have a positively charged ion here. We have negative
+[57:48] Electrons here. So we have an electric field generated
+[57:53] Within the oxide region. So we have we also have a band bending in the
+[57:57] Oxide we have a voltage drop across the oxide layer. So that&#x27;s what happened because of the
+[58:06] Work function differences
+[58:08] So uh flat band voltage
+[58:12] Flat band voltage is the voltage applied to the metal electrode
+[58:16] To make the energy band of the
+[58:24] Semiconductor flat. No band banding here. We apply some bias to metal to compensate the
+[58:35] work function differences. We can make the band flat. We had a band banding because of
+[58:43] the work function difference. We compensate this work function difference by applying some
+[58:47] bias to the metal electrode. Then we can make the semiconductor energy band flat. That&#x27;s
+[58:54] the flat band voltage. However, there is one more component we need to consider for the flat
+[59:01] band voltage. That is oxide charge. Band banding in equilibrium is not only due to the work function
+[59:11] difference, but also due to the oxide charges. There are some charges within the oxide region
+[59:24] because of the imperfection of the fabrication process. We have some charges and because of
+[59:34] the charges, we also have the band banding. For deriving flat band voltage, we also need to
+[59:41] consider these oxide charges. Oxide charges are fixed charges generated at the oxide
+[59:50] semiconductor interface and due to the dangling point. This is usually a positive quantity.
+[59:59] This also influences the band banding. We are going to consider this time.
+[60:08] We start from this equation which was derived at zero gate voltage. We apply a gate bias,
+[60:17] gate voltage Vg. This will change both potential drop across the oxide and this will also change
+[60:26] the surface potential. So applying Vg will change both V0x and phi s. We can express delta V0x
+[60:38] as V0x minus V0x0 and delta phi s as phi s minus phi s0. This equation becomes like this.
+[60:53] Here, third and first term comes to the phi ms which is the work function difference between metal
+[60:59] and semiconductor. So applied gate bias Vg can be expressed in three terms V0x, phi s, and phi ms.
+[61:11] So when the flat band voltage is applied, when the flat band voltage applied to the gate,
+[61:22] so assume that the band of the semiconductor are flat, so that means there is zero net charge
+[61:31] in the semiconductor because the energy bands are flat. So no surface charges and no surface potential.
+[61:41] Because we have a flat band condition. Then we can assume that the oxide charge is balanced
+[61:48] with the surface charge at the metal. We assume that the oxide charge Qss prime
+[61:57] exists at the oxide semiconductor interface. So of course Qss in this oxide layer there are
+[62:07] charges exist in this region. These charges are distributed within the oxide region,
+[62:14] but we assume that these charges exist only at the interface between oxide and
+[62:22] p-type semiconductor. So then Qm prime also exists at the metal oxide interface.
+[62:38] We can write this equation based on the charge neutrality condition.
+[62:45] Then the voltage across the oxide, voltage across the oxide, this V0x can be described
+[62:59] using Qm prime. So it&#x27;s going to be Qm prime over Cox. And this can be written in terms of Qss prime
+[63:10] using the charge neutrality condition. So V0x equals to minus Qss prime over Cox.
+[63:19] Then in the flat band condition, the first surface potential phi s equal to zero because of
+[63:25] no band bending. Then we can use this equation here. Vg equals to V0x phi s phi ms. And at the
+[63:36] flat band condition, this phi s goes to zero. Then we can write Vfb which is a flat band voltage
+[63:47] to phi ms minus Qss prime over Cox. So this first term, this is flat band voltage Vfb.
+[63:58] So this flat band voltage consists of two terms. So the first term phi ms is the
+[64:04] work portion differences between metal and semiconductor. And second term is due to the
+[64:10] oxide charges. So this is the expression for the flat band voltage. Then finally we can find the
+[64:21] equation for the threshold voltage. So threshold voltage is the applied gate voltage required to
+[64:28] achieve the threshold inversion point. So before we learn that surface potential should be 2 times
+[64:38] phi fp or 2 times phi fn in order to achieve this threshold inversion point. So here phi fp is the
+[64:48] energy difference between our farm energy and intrinsic farm energy. So this needs to be
+[64:56] satisfied in order to achieve this threshold inversion point. So at this threshold inversion
+[65:02] point for p-type semiconductor, for example, electron concentration at this interface n0
+[65:11] should become the same as the whole concentration in the bulk semiconductor. And also at this
+[65:20] threshold inversion point, the depletion region with xd becomes maximum.
+[65:35] So at the threshold inversion point we can write, we can write the dislocation
+[65:45] based on the charge neutrality condition. So this is the charge distribution in the MOS structure.
+[65:53] And here we have a depletion region here. So we have charges here, charge distribution
+[66:00] in this region. And qsd max is charged in the depletion region. So of course here,
+[66:10] because we have inversion, so we have electron in this region, but we neglect charges by electron.
+[66:15] So we only consider space charges. So the charge in the depletion region qsd prime max
+[66:26] can be written as e times na times xdt. Here na is the acceptor concentration and xdt is the
+[66:38] space charge width at the threshold inversion point. Then using the equation we derived before,
+[66:46] vg equals to vox plus phi s plus phi ms, we can write threshold voltage equals to voxt and surface
+[67:00] potential equals to 2 phi, 2 phi fp and phi ms. So using the previous equation we can write
+[67:11] the threshold voltage, the equation for the threshold voltage. So here voxt is the threshold
+[67:18] voltage across the oxide, this amount of energy at the threshold voltage inversion point,
+[67:25] threshold inversion point. And here the voltage across the oxide at the threshold inversion
+[67:33] point voxt can be expressed as q prime mt over cox. And using this charge in neutralization condition,
+[67:45] we can write the equation like this. Then threshold voltage equation,
+[67:53] threshold voltage equation becomes like this. So here the second and third term,
+[68:01] this term, this term becomes a flat band voltage. Then we can write this equation.
+[68:11] So this is the general expression for the threshold voltage with the p-type semiconductor.
+[68:20] So first, in order to achieve the threshold voltage, first we need to apply the flat band
+[68:27] voltage in order to make the band of the semiconductor flat. So we apply flat band voltage to make the
+[68:36] band flat. So this is first. Then we need to compensate charges by the space charges region.
+[68:45] So we have a space charge region in the semiconductor. We need to apply additional bias
+[68:51] to the gate voltage to compensate these charges. So this is for compensating charges in this space
+[69:00] charge region. Then after compensating charges in the depletion region, then we need to apply
+[69:12] voltage to make a threshold inversion. So that&#x27;s how threshold voltage is described.
+[69:19] Similarly, we can also find a general expression for threshold voltage with the n-type semiconductor.
+[69:35] This is the expression of the threshold voltage for the n-type semiconductor.
+[69:44] And again here, for threshold voltage, to achieve the threshold voltage,
+[69:56] we first need to apply a flat band voltage to make the band of the semiconductor flat.
+[70:03] Then we need to compensate the charges in the depletion region.
+[70:10] And after compensating charges, we need to apply this amount of voltage to make the
+[70:19] inversion to achieve the threshold inversion point. So that&#x27;s how threshold voltage is defined in the
+[70:27] n-type semiconductor MOS structure.
+[70:43] So that&#x27;s how threshold voltage is defined in the depletion region.</pre></details></div>
+
 <h2 id="s904">부록<small>이 문서 읽는 법 · 출처</small></h2>
-<div class="fig"><b>원문</b> = [반도체공학 강의자료] Ch. 10 Fundamentals of the Metal-Oxide-Semiconductor Field-Effect Transistor. PDF 가 없어 영상 화면에 보이는 1·2쪽과 14~24쪽을 옮겼다.<br><b>강의</b> = LMS 강의 영상(전체 1:10:35)을 화면 녹화한 11분 54초(2026-11-30). 영상 00:00~10:28 에 해당하고, 녹화 시각과 영상 시각이 거의 같아 타임스탬프는 영상 기준으로 읽어도 된다.<br><b>판서</b> = 녹화에서 판서가 쌓이는 시점마다 잘라 낸 8장. 원본 해상도가 낮아(슬라이드 영역 612×460) 1.5배로 키웠다.<br><b>오프라인(12/02)</b> = 2026-12-02 강의실 수업 굿노트 녹음 71분 52초 가운데 32:15~71:51. 타임스탬프는 녹음 기준이다. 판서 = 카톡으로 받은 강의실 화면 사진 가운데 Ch.10 몫 13장. 수치 예시(n<sub>0</sub> ≈ 2×10<sup>4</sup>, ε<sub>s</sub>/ε<sub>ox</sub> = 3)는 Si 300 K 로 직접 계산한 값이다.<br><b>영상 ②</b> = LMS 강의 영상을 14쪽 첫머리부터 화면 녹화한 62분 18초(2026-12-06, 15분 35초 × 4토막). 강의는 영어. 타임스탬프는 녹화 기준이고 영상 시각은 약 +13초. 쪽 사진 = 쪽을 넘기기 직전, 필기가 다 쌓인 화면(슬라이드 영역 700×520).<br>3~13쪽 강의 영상이 들어오면 2쪽과 14쪽 사이에 이어 붙인다.</div>
+<div class="fig"><b>원문</b> = [반도체공학 강의자료] Ch. 10 Fundamentals of the Metal-Oxide-Semiconductor Field-Effect Transistor. PDF 가 없어 영상 화면에 보이는 1·2쪽과 14~24쪽을 옮겼다.<br><b>강의</b> = LMS 강의 영상(전체 1:10:35)을 화면 녹화한 11분 54초(2026-11-30). 영상 00:00~10:28 에 해당하고, 녹화 시각과 영상 시각이 거의 같아 타임스탬프는 영상 기준으로 읽어도 된다.<br><b>판서</b> = 녹화에서 판서가 쌓이는 시점마다 잘라 낸 8장. 원본 해상도가 낮아(슬라이드 영역 612×460) 1.5배로 키웠다.<br><b>오프라인(12/02)</b> = 2026-12-02 강의실 수업 굿노트 녹음 71분 52초 가운데 32:15~71:51. 타임스탬프는 녹음 기준이다. 판서 = 카톡으로 받은 강의실 화면 사진 가운데 Ch.10 몫 13장. 수치 예시(n<sub>0</sub> ≈ 2×10<sup>4</sup>, ε<sub>s</sub>/ε<sub>ox</sub> = 3)는 Si 300 K 로 직접 계산한 값이다.<br><b>영상 ②</b> = LMS 강의 영상을 14쪽 첫머리부터 화면 녹화한 62분 18초(2026-12-06, 15분 35초 × 4토막). 강의는 영어. 타임스탬프는 녹화 기준이고 영상 시각은 약 +13초. 쪽 사진 = 쪽을 넘기기 직전, 필기가 다 쌓인 화면(슬라이드 영역 700×520).<br><b>영상 ① 재녹화</b> = LMS 영상 ① 을 처음부터 끝까지 다시 화면 녹화한 4토막(23:17 · 19:42 · 15:27 × 2, 2026-12-06). 타임스탬프는 <b>영상 시각</b>(셋째 토막의 플레이어 표시 43:02 로 맞춤, ±3초). 3쪽까지 한국어, 4쪽부터 영어. 쪽 사진 = 쪽을 넘기기 직전 화면(u_s02~u_s13).</div>
 <a class="top" href="#top">맨 위로</a>
 </div>
 
