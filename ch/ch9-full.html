@@ -88,6 +88,7 @@ sub,sup{font-size:11px}
 /* 오프라인(한국어) 수업 */
 :root{--rv:#e8f6f2;--rvb:#1f8a78}
 h3.rvh{color:#176b5d;border-bottom-color:#9fd6cb;margin-top:34px}
+h3.lmsh{color:#1f4f7a;border-bottom:2px solid #9ec3e6;margin-top:34px;padding-bottom:4px}
 .said.rv{background:var(--rv);border-left-color:var(--rvb)}
 .said.rv b{color:#176b5d}
 .said.rv .ts{background:var(--rvb)}
@@ -104,14 +105,15 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <body>
 <div class="wrap" id="top">
 <h1>반도체공학 Ch.9 — 금속–반도체 접합 · 이종접합 · 강의 통합 해설</h1>
-<div class="intro">슬라이드 원문 12쪽을 한 줄씩 옮기고, 그 옆에 <b>11/25 · 12/02 오프라인 수업에서 교수님이 한 말과 판서</b>를 쪽마다 붙였다. 고등학교 수학만 알면 읽히도록 풀었다. 이번 장의 뼈대는 하나다: <b>금속과 반도체를 붙이면 페르미 준위가 맞춰지면서 장벽이 생긴다.</b> 그 장벽이 전류를 한쪽으로만 흘리면 <b>쇼트키 다이오드</b>, 장벽이 없거나 전자가 뚫고 지나가면 <b>오믹 접촉</b>이다.</div>
+<div class="intro">슬라이드 원문 12쪽을 한 줄씩 옮기고, 그 옆에 <b>11/25 · 12/02 오프라인 수업에서 교수님이 한 말과 판서</b>를 쪽마다 붙였다. 여기에 <b>LMS 강의 영상</b>(1~11쪽)을 쪽마다 파란 머리로 더했다. 고등학교 수학만 알면 읽히도록 풀었다. 이번 장의 뼈대는 하나다: <b>금속과 반도체를 붙이면 페르미 준위가 맞춰지면서 장벽이 생긴다.</b> 그 장벽이 전류를 한쪽으로만 흘리면 <b>쇼트키 다이오드</b>, 장벽이 없거나 전자가 뚫고 지나가면 <b>오믹 접촉</b>이다.</div>
 <div class="cov ok"><b>11/25 오프라인 수업 녹음 64분</b>(굿노트 녹음) 자동 전사 583줄을 쪽별로 전부 배정했다. 판서 사진 <b>9장</b>, 내 굿노트 필기 <b>6쪽</b>(18~23쪽)을 같은 자리에 넣었다.</div>
 <div class="cov ok"><b>+ 12/02 오프라인 수업</b>: 굿노트 녹음 2개(36초 + 71분 52초)를 Whisper(medium)로 자동 전사했다(6 + 1,372줄). Ch.9 몫인 <b>00:00~32:15</b> 를 전부 배정했다. 접촉 저항 재기(TLM)·킬 메시지는 <a href="#s905">12/02 수업 시작</a>, 이종접합은 <a href="#s12">12쪽</a>에 넣었다. 32:15 이후 40분(Ch.10 MOS)은 <a href="ch10-full.html#rv1">Ch.10 통합 해설</a>에 넣었다. 판서 사진 <b>8장</b>(카톡 전송본)을 같은 자리에 넣었다. 손글씨 판서 정리 PDF: <a href="ch910-1202.pdf">ch910-1202.pdf</a>.</div>
 <div class="cov ok"><b>손글씨 판서 정리 PDF 11쪽</b>: <a href="ch9-1125.pdf">ch9-1125.pdf</a></div>
 <div class="cov ok"><b>+ 작년(2025) 필기 6쪽</b>(11/19 수업, Ch.9)을 쪽마다 <b>갈색 상자</b>로 대조했다. 작년에 별표 친 자리 4곳은 시험 포인트로 따로 묶었다.</div>
-<div class="cov bad"><b>빈 곳</b>: 이번 장은 LMS 강의 영상이 없다(받은 자료 기준). <b>6쪽(이상 접합 성질)·8쪽(J–V 식)·9쪽(쇼트키 vs pn)</b>은 두 번의 수업 모두 직접 다루지 않았다. 그래서 해설과 작년 필기로만 채웠다. 12/02 수업은 오믹 정리 → 12쪽 이종접합 → Ch.10 으로 넘어갔다.</div>
+<div class="cov ok"><b>+ LMS 강의 영상</b> 화면 녹화 3토막(2026-12-09 · 16:18 × 3)을 자동 전사(Overview 한국어 68줄 + 본론 영어 254줄)해 <b>1~11쪽</b>에 전부 배정했다. 쪽마다 <b>파란 "LMS 강의 영상" 머리</b> 아래에 있다. 2쪽 Overview 는 영상에서 판서로 채워서 쌓이는 순서대로 <b>7장</b>을 실었다. 3~11쪽은 필기가 다 쌓인 쪽 사진 <b>9장</b>이다. 이로써 오프라인 수업이 건너뛴 <b>6 · 8 · 9쪽</b>도 강의가 생겼다 → <a href="#l6">6쪽</a> · <a href="#l8">8쪽</a> · <a href="#l9">9쪽</a>.</div>
+<div class="cov bad"><b>빈 곳</b>: 녹화가 <b>43:18</b>, 11쪽 설명 중간에서 끊겼다. 11쪽 끝 문장과 <b>12쪽(이종접합) 강의 영상</b>은 아직 없다. 12쪽은 12/02 오프라인 수업으로만 채워져 있다. 12/02 수업은 오믹 정리 → 12쪽 이종접합 → Ch.10 으로 넘어갔다.</div>
 <div class="legend"><span><i class="chip c1"></i>원문</span><span><i class="chip c5" style="background:var(--rv);border-color:var(--rvb)"></i>오프라인 수업에서 한 말</span><span><i class="chip c7"></i>판서 사진</span><span><i class="chip c6"></i>자료에 없는 내용</span><span><i class="chip c8"></i>작년(2025) 필기</span><span><i class="chip c3"></i>시험 포인트</span><span><i class="chip c4"></i>정리 · 배경</span></div>
-<div class="toc"><b>목차</b><a href="#s0" class="apx">수업 시작 · Ch.8 보충 — 전류가 "계속" 흐르려면 · 사이리스터</a><a href="#s00" class="apx">수업 중 이야기 — AI 시대의 시험</a><a href="#s1">1쪽 · 표지</a><a href="#s2">2쪽 · Overview — 두 가지 관점</a><a href="#s3">3쪽 · Contents</a><a href="#s4">4쪽 · Schottky Barrier</a><a href="#s5">5쪽 · The Schottky Barrier (바이어스)</a><a href="#s6">6쪽 · Ideal Junction Properties</a><a href="#s7">7쪽 · Nonideal Effects — Barrier Lowering</a><a href="#s8">8쪽 · Ideal Current-Voltage Equation</a><a href="#s9">9쪽 · Schottky vs pn</a><a href="#s10">10쪽 · Ohmic Contacts (이상적 비정류 장벽)</a><a href="#s11">11쪽 · Ohmic Contacts (터널링 장벽)</a><a href="#s901" class="apx">부록 · 실리사이드 — W→Ti→Co→Ni, FinFET</a><a href="#s905" class="apx">12/02 수업 시작 · 접촉 저항 재기(TLM) · 킬 메시지</a><a href="#s12">12쪽 · Heterojunction (12/02 수업)</a><a href="#s902" class="apx">부록 · 시험 포인트 모음</a><a href="#s903" class="apx">부록 · 11/25 녹음 전사 전문</a><a href="#s906" class="apx">부록 · 12/02 녹음 전사 전문</a><a href="#s904" class="apx">부록 · 읽는 법 · 출처</a></div>
+<div class="toc"><b>목차</b><a href="#s0" class="apx">수업 시작 · Ch.8 보충 — 전류가 "계속" 흐르려면 · 사이리스터</a><a href="#s00" class="apx">수업 중 이야기 — AI 시대의 시험</a><a href="#s1">1쪽 · 표지</a><a href="#s2">2쪽 · Overview — 두 가지 관점</a><a href="#s3">3쪽 · Contents</a><a href="#s4">4쪽 · Schottky Barrier</a><a href="#s5">5쪽 · The Schottky Barrier (바이어스)</a><a href="#s6">6쪽 · Ideal Junction Properties</a><a href="#s7">7쪽 · Nonideal Effects — Barrier Lowering</a><a href="#s8">8쪽 · Ideal Current-Voltage Equation</a><a href="#s9">9쪽 · Schottky vs pn</a><a href="#s10">10쪽 · Ohmic Contacts (이상적 비정류 장벽)</a><a href="#s11">11쪽 · Ohmic Contacts (터널링 장벽)</a><a href="#s901" class="apx">부록 · 실리사이드 — W→Ti→Co→Ni, FinFET</a><a href="#s905" class="apx">12/02 수업 시작 · 접촉 저항 재기(TLM) · 킬 메시지</a><a href="#s12">12쪽 · Heterojunction (12/02 수업)</a><a href="#s902" class="apx">부록 · 시험 포인트 모음</a><a href="#s903" class="apx">부록 · 11/25 녹음 전사 전문</a><a href="#s906" class="apx">부록 · 12/02 녹음 전사 전문</a><a href="#s904" class="apx">부록 · 읽는 법 · 출처</a><a href="#s907">LMS 영상 전사</a></div>
 
 <!-- ===================== 수업 시작 ===================== -->
 <h2 id="s0">수업 시작<small>Ch.8 보충 — pn 접합에서 전류가 "계속" 흐르려면 · 사이리스터 (녹음 00:00~13:26)</small></h2>
@@ -147,6 +149,8 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <h2 id="s1">1쪽<small>표지 — Ch.9 Metal-Semiconductor and Semiconductor Heterojunctions</small></h2>
 <div class="row"><div class="orig">Semiconductor Engineering<br>Ch. 9 Metal-Semiconductor and Semiconductor Heterojunctions<br>Dept. of Electrical Engineering · Jeongkyun Roh</div><div class="exp">9장 제목은 <b>"금속–반도체 접합과 반도체 이종접합"</b>이다.<br>7·8장은 <b>같은 반도체(Si)</b>끼리 p 와 n 을 붙였다(동종접합). 9장은 붙이는 짝을 바꾼다 — ① <b>금속 + 반도체</b>(9.1·9.2), ② <b>밴드갭이 다른 두 반도체</b>(9.3, 이종접합).</div></div>
 
+<h3 class="lmsh" id="l1">LMS 강의 영상 <span class="ts">00:00~00:24</span></h3>
+<div class="said"><b>강의</b> <span class="ts">00:00</span> "반도체공학 챕터 9 강의 시작하도록 하겠습니다. 이번 챕터는 <b>쇼트키 컨택</b>이라고 하는 메탈–세미컨덕터 정션에 대한 내용과, 세미컨덕터 <b>헤테로 스트럭처 · 헤테로 정션</b>에 대한 이야기입니다. 다른 챕터와 마찬가지로 오버뷰를 하고 진도를 나가겠습니다."</div>
 <h2 id="s2">2쪽<small>Overview — 빈 쪽 · 수업에서는 "왜 중요한가" 두 관점</small></h2>
 <div class="row"><div class="orig">Chapter 9 · Overview</div><div class="exp">PDF 에서는 제목만 있고 비어 있다. 오프라인 수업에서 교수님이 말로 채웠다.</div></div>
 <div class="said rv"><b>오프라인</b> <span class="ts">16:38</span> "쇼트키 다이오드, 챕터 9. 이 부분은 중요한 관점이 두 가지 있는데, 첫째는 이게 <b>다이오드</b>라는 관점 — 한쪽 방향으로 전기를 흘리는 정류 역할. … 두 번째 관점은 반도체에서 <b>오믹 컨택</b>이 되는데, 이게 중요하기 때문에."</div>
@@ -156,9 +160,31 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="y25"><b>작년(2025) 필기</b> 첫 쪽이 같은 틀이다. "Schottky diode → 가장 simple 한 반도체 소자 (<b>Ga₂O₃ 로 제작 가능</b> — p-doping ✕, n-doping 만 가능)" · M–S contact ① Schottky diode → <b>Rectifying</b> contact ② Metalization(전극 거는 것) → <b>Ohmic</b> contact(Non-rectifying). 아래에 MOSFET 그림과 <b>R<sub>tot</sub> = R<sub>ch</sub> + R<sub>contact</sub></b>(100 + 2 → 채널을 10 으로 줄이면 R<sub>contact</sub> 를 무시 못 함).<br><img src="img/ch9/y25_p1.jpg" alt="작년 필기 1 — 쇼트키·오믹, majority/minority device" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
 <div class="only"><b>자료에 없음 (작년 수업)</b> 작년엔 이 자리에서 <b>"소자가 작아질수록 접촉 저항 비중이 커진다"</b>를 숫자로 보였다. 채널 저항 100 일 땐 접촉 2 가 무시되지만 채널을 10 으로 줄이면 2 가 20 % 다. 그래서 첨단 공정일수록 오믹 접촉(→ 실리사이드, 부록)이 중요하다. 올해 수업 마지막(61:37~)의 실리사이드 얘기와 이어진다.</div>
 
+<h3 class="lmsh" id="l2">LMS 강의 영상 <span class="ts">00:24~08:02</span> — 한국어 · 판서로 채운 Overview</h3>
+<div class="fig">PDF 에서 비어 있던 2쪽을 강의 영상에서는 <b>판서로 전부 채웠다</b>. 판서가 쌓이는 순서대로 7장을 붙였다(마지막 장이 완성본).</div>
+<div class="said"><b>강의</b> <span class="ts">00:24~01:22</span> "이번 챕터 주제는 2개 … 첫 번째는 <b>metal–semiconductor junction diode</b>. P 랑 N 을 접합시켰을 때 홀이 디퓨전하고 일렉트론이 디퓨전해서 <b>공핍층</b>이 생기고, 그 공핍층 때문에 한쪽으로만 전류가 흐르는 다이오드가 된다고 배웠는데 — <b>이걸 꼭 두 종류의 반도체로 할 필요가 없습니다.</b> 금속을 쓰고, P 또는 N 타입, 주로 <b>N 타입</b>을 붙여 놨을 때도 PN 정션에서 일어나는 일과 비슷한 일이 일어납니다."</div>
+<div class="board"><b>판서</b> <span class="ts">00:43~01:04</span> <span class="hand">"① metal-semiconductor junction diode" · p | 공핍(빗금) | n 막대 → (diode)</span><br><img src="img/ch9/l_b01.jpg" alt="판서 1 — p|n 막대" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">01:28~02:23</span> "금속의 워크펑션과 N 타입 반도체 워크펑션이 다르기 때문에 <b>일렉트론이 움직이게</b> 됩니다. … 그 움직임의 결과로 <b>공핍층</b>이 생기죠. 공핍층이 생긴다는 말은 <b>전기장</b>이 존재한다는 말이고 — PN 정션에서 공간 전하로 생긴 전기장을 푸아송 방정식으로 구했잖아요 — 이걸 적분하면 <b>포텐셜</b>이 존재한다는 말이고, 마이너스를 곱하면 <b>포텐셜 에너지</b> 분포까지 그릴 수 있게 됩니다. 그러면 이 금속과 N 타입 반도체 사이에 어떤 <b>배리어</b>가 존재한다는 걸 알게 돼요."</div>
+<div class="board"><b>판서</b> <span class="ts">01:22~01:58</span> <span class="hand">metal | p or n 막대(n 에 동그라미) · "e · movement → depletion region", "E-field"</span><br><img src="img/ch9/l_b02.jpg" alt="판서 2 — metal | p or n, e 이동 → 공핍층" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="board"><b>판서</b> <span class="ts">01:58~02:50</span> <span class="hand">"E-field → potential → ×(−e) PE" · 아래에 금속 밴드 시작</span><br><img src="img/ch9/l_b03.jpg" alt="판서 3 — E-field → potential → PE" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">02:30~03:00</span> "결론부터 미리 말씀드리면 이런 식으로 에너지 밴드 다이어그램이 그려집니다. … 중요한 건 <b>페르미 레벨은 컨택을 만들었으면 전체 시스템에서 constant</b> 하다는 게 중요한 교훈이죠. 그래서 이 영역에 디플리션이 생기게 되는데…"</div>
+<div class="said"><b>강의</b> <span class="ts">03:04~04:25</span> "PN 정션과 다른 점이 있다면 — PN 정션은 일렉트론이 느끼는 포텐셜 배리어 크기랑 <b>홀이 느끼는 배리어 크기가 똑같았</b>단 말이죠. 그런데 메탈–세미컨덕터 정션을 만들면 조금 다른 일이 발생합니다. 여기서는 홀이 없고 일렉트론만 움직이는데, <b>메탈에서 출발하는 전자</b> 입장과 <b>세미컨덕터에서 출발하는 전자</b> 입장에서 느끼는 <b>배리어 크기가 방향에 따라 다르게</b> 됩니다."</div>
+<div class="said"><b>강의</b> <span class="ts">04:25~05:00</span> "첫 번째 배리어를 <b>쇼트키 배리어</b>라 그러는데, 금속과 반도체가 접합했을 때 생기는 배리어다. 이 배리어는 <b>우리가 걸어 주는 전압이랑 상관없이 일정한 크기가 유지</b>됩니다. 그런데 반도체에서 출발하는 전자 입장에서 본 배리어는 <b>built-in potential 배리어</b>예요. PN 정션에 생기는 포텐셜처럼, 이 크기는 <b>걸어 주는 전압에 따라 작아지기도</b> 합니다. 이 원리를 이용해서 한쪽으로만 전류를 흘리는 <b>다이오드</b>를 만들 수 있는 거예요."</div>
+<div class="board"><b>판서</b> <span class="ts">02:50~04:50</span> <span class="hand">금속 E<sub>F</sub> · e(동그라미) · metal | 공핍(dep) | n-type 밴드, 두 방향 화살표(↓ ↑, e) · 아래 큰 상자와 "||"</span><br><img src="img/ch9/l_b04.jpg" alt="판서 4 — 두 방향 배리어" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">05:06~06:22</span> "오늘 또 배우는 게 <b>오믹 컨택</b>. 메탈과 세미컨덕터를 접합시키는 게 <b>꼭 다이오드를 만들기 위해서가 아닙니다.</b> MOSFET 을 만든다고 치면 — SiO₂, 폴리실리콘 이렇게 만드는데 — 소스랑 드레인 n⁺ 영역에 <b>메탈을 접합</b>시켜요. 그래야 전기를 걸어 줄 거 아니에요. 쇼트키 다이오드를 안 만들더라도 메탈–세미컨덕터 정션이 생긴다는 겁니다. <b>PN 정션 다이오드를 만들더라도 끝에 결국 메탈이 필요</b>합니다. 그래서 금속–반도체 접합은 항상 생겨요."</div>
+<div class="board"><b>판서</b> <span class="ts">04:50~05:52</span> <span class="hand">오른쪽 "→ diode", "metal | semicon" · 아래 MOSFET(metal / poly-Si · SiO₂ / metal, n⁺ 동그라미, p 기판)</span><br><img src="img/ch9/l_b05.jpg" alt="판서 5 — MOSFET 의 금속 접촉" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">06:22~07:10</span> "오믹 컨택 — V = IR, 그게 바로 옴의 법칙이죠. 거기서 나온 게 오믹 컨택인데 <b>정류 없이, 배리어 없는 컨택</b>을 오믹 컨택이라 그럽니다. 금속–반도체 접합이 다른 반도체 소자에서도 워낙 많이 사용되기 때문에 <b>이 배리어 없는 컨택을 만드는 게 상당히 중요</b>합니다. 그 방법이 챕터 뒷부분에 나옵니다."</div>
+<div class="board"><b>판서</b> <span class="ts">05:52~07:05</span> <span class="hand">pn 막대 양 끝 금속(M | p | n | M), "||", 상자 친 "<b>Ohmic contact</b>"</span><br><img src="img/ch9/l_b06.jpg" alt="판서 6 — Ohmic contact" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">07:10~07:55</span> "마지막으로 <b>밴드갭이 다른 반도체 두 개를 붙여서 만든 헤테로 정션</b>. 헤테로는 <b>이종</b>이라는 말이에요. 꼭 P 랑 N 이 아니어도 됩니다 — <b>N 과 N, P 와 P 여도</b> 되는 거죠. 다른 반도체 소자나 <b>광소자</b>를 만들 때 많이 사용하게 됩니다. 나중에 광전자공학 같은 걸로 이어지기 때문에 흥미롭게 지켜보시면 좋겠습니다."</div>
+<div class="board"><b>판서</b> <span class="ts">07:05~08:02</span> <span class="hand">맨 아래 상자 "<b>Hetero junction</b>" — 완성본</span><br><img src="img/ch9/l_b07.jpg" alt="판서 7 — Overview 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="key"><b>정리</b> Overview 는 세 줄이다. ① <b>쇼트키 다이오드</b>: 일함수 차 → 전자 이동 → 반도체 쪽 공핍층 → E → V → PE 로 장벽. pn 과 달리 <b>방향마다 장벽이 다르다</b> — 금속 쪽에서 본 <b>쇼트키 장벽(전압 무관)</b>, 반도체 쪽에서 본 <b>built-in 장벽(전압으로 조절)</b> → 정류. ② <b>오믹 접촉</b>: 모든 소자 끝에는 금속이 붙으니(MOSFET 소스·드레인, pn 다이오드 양 끝) 장벽 없는 접촉이 필수. ③ <b>이종접합</b>: 밴드갭이 다른 두 반도체, nN · pP 도 가능, 광소자로 이어진다.</div>
 <h2 id="s3">3쪽<small>Contents</small></h2>
 <div class="row"><div class="orig">9.1 The Schottky Barrier Diode<br>9.2 Metal-Semiconductor Ohmic Contact<br>9.3 Heterojunctions</div><div class="exp">세 덩어리다. 9.1 정류하는 금속 접합(쇼트키 다이오드), 9.2 정류하지 않는 금속 접합(오믹 접촉), 9.3 이종접합. <b>11/25 수업은 9.1 + 9.2 까지</b> 나갔다(4~5·7·10~11쪽 + 실리사이드).</div></div>
 
+<h3 class="lmsh" id="l3">LMS 강의 영상 <span class="ts">08:02~09:28</span></h3>
+<div class="said"><b>강의</b> <span class="ts">08:04~09:18</span> "먼저 <b>쇼트키 배리어 다이오드</b> — 메탈–세미컨덕터 정션으로 바로 디바이스를 만드는 것. 그런데 단일 소자뿐 아니라 다른 소자를 만들다가도 이 정션은 아주 많이 생긴다고 했습니다. 그 중요성 때문에 배우는 게 <b>오믹 컨택</b>. 메탈과 세미컨덕터를 연결시키면 <b>항상 배리어가 생기는데</b>, 이 배리어를 이용해서 다이오드를 만드는 게 첫 번째 파트고요, <b>이 배리어를 최대한 줄여서</b> 정션을 만들어야 되는 상황이 — 다이오드를 만드는 것보다 — <b>훨씬 더 많기는 하죠.</b> 그리고 하나는 로우 밴드갭, 하나는 와이드 밴드갭, 이런 애들을 이용하는 게 세 번째 헤테로 정션입니다."</div>
+<div class="board"><b>판서</b> <span class="ts">08:02~09:28</span> <span class="hand">9.1 · 9.2 Ohmic Contact · 9.3 에 동그라미, 오른쪽 "[metal − semiconductor] junction → device", 위 "barrier", 아래 밴드갭 크기가 다른 두 화살표</span><br><img src="img/ch9/l_s03.jpg" alt="3쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="key"><b>정리</b> 9.1 = 장벽을 <b>이용</b>(다이오드), 9.2 = 장벽을 <b>없앰</b>(오믹, 실제로는 이쪽이 훨씬 많이 쓰임), 9.3 = 밴드갭이 다른 두 반도체.</div>
 <!-- ===================== 4쪽 ===================== -->
 <h2 id="s4">4쪽<small>Schottky Barrier — 붙이기 전 / 붙인 후 (녹음 18:32~28:25)</small></h2>
 <div class="row"><div class="orig"><b>Schottky barrier</b>: the barrier formed at the interface between a metal and a semiconductor</div><div class="exp"><b>쇼트키 장벽</b> = 금속과 반도체가 맞닿은 면에 생기는 에너지 장벽.</div></div>
@@ -182,6 +208,16 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="key"><b>정리 — 밴드 그리기 4단계</b> (교수님이 시험 문제 순서라고 말한 그대로)<br>① 일함수 비교 → <b>전자가 어디서 어디로</b> 가나(E<sub>F</sub> 높은 쪽 → 낮은 쪽). ② 그 결과 전하 분포 ρ(x): 반도체엔 이온(공핍층), 금속엔 표면 얇은 층, <b>넓이 같게</b>. ③ ρ → (푸아송) E → V → PE = −eV. ④ PE 모양을 그대로 반도체 밴드에 붙이고, E<sub>F</sub> 를 한 줄로 맞춘다. 계면에서 E<sub>c</sub> 는 금속 E<sub>F</sub> 위 <b>eφ<sub>B0</sub></b> 지점에서 시작(χ 일정).</div>
 <div class="exam"><b>★ 시험 포인트</b> <b>4가지 경우</b>(n/p × φ<sub>m</sub>≷φ<sub>s</sub>)를 다 그릴 수 있어야 한다. 교수님: "해마다 유형을 다르게 하면 되겠지" — 교과서 경우(n, φ<sub>m</sub> &gt; φ<sub>s</sub>)만 외워 가면 안 된다는 뜻.<br>· <b>n, φ<sub>m</sub> &gt; φ<sub>s</sub></b>: 전자 S→M, 반도체 공핍(+), 밴드 위로 휨 → <b>쇼트키(정류)</b><br>· <b>n, φ<sub>m</sub> &lt; φ<sub>s</sub></b>: 전자 M→S, 반도체 표면 전자 축적, 밴드 아래로 휨 → <b>오믹</b>(10쪽)<br>· <b>p, φ<sub>m</sub> &lt; φ<sub>s</sub></b>: 전자 M→S, 홀이 사라져 공핍(−), 밴드 아래로 휨 → 홀에게 장벽 → <b>쇼트키(정류)</b>. φ<sub>Bp</sub> = E<sub>g</sub>/e + χ − φ<sub>m</sub><br>· <b>p, φ<sub>m</sub> &gt; φ<sub>s</sub></b>: 전자 S→M, 홀 축적, 밴드 위로 휨 → <b>오믹</b>(10쪽 아래 그림)<br>외우는 법: "<b>다수 캐리어가 빠져나가 공핍되면 쇼트키, 다수 캐리어가 쌓이면 오믹</b>".</div>
 
+<h3 class="lmsh" id="l4">LMS 강의 영상 <span class="ts">09:28~15:12</span> — 여기부터 영어</h3>
+<div class="board"><b>판서</b> <span class="ts">09:28~15:12</span> <span class="hand">φ<sub>m</sub> &gt; φ<sub>s</sub> · VL 표시 · 금속 E<sub>F</sub> 동그라미 · φ<sub>n</sub> = E<sub>c</sub> − E<sub>F</sub> · 접촉 후 그림에서 금속 쪽 e → 장벽(eφ<sub>B0</sub>), 반도체 쪽 e → 장벽(eV<sub>bi</sub>)</span><br><img src="img/ch9/l_s04.jpg" alt="4쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">09:28</span> "In this chapter we will learn another type of <b>rectifying device</b>, that is the Schottky diode … a diode using the Schottky barrier." — 정류 소자를 하나 더 배운다. 쇼트키 장벽을 쓰는 다이오드다.</div>
+<div class="said"><b>강의</b> <span class="ts">09:48~10:32</span> "φ<sub>m</sub> is the metal work function … φ<sub>s</sub> is the semiconductor work function … the energy difference between <b>vacuum level and the Fermi energy</b> … χ is the electron affinity … between vacuum level and <b>conduction band edge</b>." — 일함수 = 진공 준위 − E<sub>F</sub>, 전자 친화도 = 진공 준위 − E<sub>c</sub>.</div>
+<div class="said"><b>강의</b> <span class="ts">10:39~11:12</span> "We assume that the work function of metal is <b>greater</b> than work function of semiconductor. That means the Fermi energy of the semiconductor is located <b>above</b> … If we make a contact, the Fermi level should be aligned … <b>constant throughout the entire system</b>." — φ<sub>m</sub> &gt; φ<sub>s</sub> 이면 반도체 E<sub>F</sub> 가 더 위에 있다. 붙이면 E<sub>F</sub> 가 한 줄로 맞춰진다.</div>
+<div class="said"><b>강의</b> <span class="ts">11:12~12:25</span> "Electrons in the semiconductor flow into the <b>lower energy states in the metal</b> … As a result of movement of electrons, a <b>depletion region</b> is formed … <b>positively charged donor atoms remain</b> in the semiconductor … we have band bending because of the electric field." — 반도체 전자가 금속의 낮은 에너지 상태로 넘어가고, 반도체에 + 도너 이온이 남아 공핍층 → 전기장 → 밴드가 휜다.</div>
+<div class="said"><b>강의</b> <span class="ts">13:04~13:36</span> "This potential barrier, φ<sub>B0</sub>, is the potential barrier seen by the electron <b>in the metal</b>, trying to move into the semiconductor. This barrier is called the <b>Schottky barrier</b> … <b>φ<sub>m</sub> − χ</b>." — 금속 전자가 본 장벽 = 쇼트키 장벽 = φ<sub>m</sub> − χ.</div>
+<div class="said"><b>강의</b> <span class="ts">13:45~14:27</span> "On the semiconductor side, we have another barrier … the <b>built-in potential barrier</b> … seen by the electron in the conduction band of the semiconductor … similar to the built-in potential of the pn junction … φ<sub>B0</sub> − φ<sub>n</sub> … φ<sub>n</sub> is <b>E<sub>c</sub> − E<sub>F</sub></b>." — 반도체 쪽 장벽 V<sub>bi</sub> = φ<sub>B0</sub> − φ<sub>n</sub>.</div>
+<div class="said"><b>강의</b> <span class="ts">14:27~14:59</span> "When we produce a contact using metal and semiconductor, we have <b>two types of barrier</b> … one looking from the metal side … the other looking from the semiconductor side … This is the <b>distinct property compared to the pn junction</b>." — 장벽이 두 종류라는 것이 pn 접합과 다른 점이다.</div>
+<div class="key"><b>정리</b> φ<sub>m</sub> &gt; φ<sub>s</sub>(n형): 전자 반도체 → 금속, 반도체 쪽에 + 도너 이온(공핍층). <b>eφ<sub>B0</sub> = e(φ<sub>m</sub> − χ)</b>: 금속에서 본 장벽. <b>eV<sub>bi</sub> = e(φ<sub>B0</sub> − φ<sub>n</sub>)</b>, φ<sub>n</sub> = (E<sub>c</sub> − E<sub>F</sub>)/e: 반도체에서 본 장벽. 장벽이 방향마다 다르다는 것이 pn 과의 차이.</div>
 <!-- ===================== 5쪽 ===================== -->
 <h2 id="s5">5쪽<small>The Schottky Barrier — 바이어스를 걸면 (녹음 28:33~37:16)</small></h2>
 <div class="row"><div class="orig">[그림 3개] Without bias · With reverse bias (metal −, semiconductor +) · With forward bias (metal +, semiconductor −)<br>barrier(→): φ<sub>B0</sub> = φ<sub>m</sub> − χ (세 경우 모두)<br>barrier(←): V<sub>bi</sub> = φ<sub>B0</sub> − φ<sub>n</sub> · V<sub>bi</sub> + V<sub>R</sub> · V<sub>bi</sub> − V<sub>a</sub></div><div class="exp">화살표 두 종류를 구분해 읽는다.<br>· <b>오른쪽 화살표(금속→반도체)</b>: 장벽 φ<sub>B0</sub>. 세 그림 모두 <b>같다</b>.<br>· <b>왼쪽 화살표(반도체→금속)</b>: 장벽 V<sub>bi</sub>. 역방향이면 <b>V<sub>bi</sub> + V<sub>R</sub></b>(높아짐), 순방향이면 <b>V<sub>bi</sub> − V<sub>a</sub></b>(낮아짐).<br>순방향 = <b>금속에 +</b>(n 형 반도체에 −). pn 에서 "p 에 +"였던 자리에 금속이 들어간 셈이다.</div></div>
@@ -198,6 +234,14 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="y25"><b>작년(2025) 필기</b> 3쪽 왼쪽 위: ① 순방향(초록) e(V<sub>bi</sub>−V<sub>a</sub>) ② 평형(빨강) eV<sub>bi</sub> ③ 역방향(파랑) e(V<sub>bi</sub>+V<sub>r</sub>), <b>eφ<sub>B0</sub> : 일정하다</b>. 옆 J–V 그래프에 ③ 보라 점선(역방향 누설이 기울어 내려감) → "Non-ideal Effect : 실제로는 eφ<sub>B0</sub> 가 바뀌더라".<br><img src="img/ch9/y25_p3.jpg" alt="작년 필기 3 — 바이어스와 barrier lowering" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
 <div class="exam"><b>★ 시험 포인트 — 장벽 두 개의 정체</b> (교수님이 33:24~35:46 에 가장 길게 설명)<br>· <b>V<sub>bi</sub></b>(반도체→금속): 공핍층 전하가 만든 장벽 → <b>바이어스로 변함</b> (V<sub>bi</sub> ± V)<br>· <b>φ<sub>B0</sub></b>(금속→반도체): 두 물질의 <b>고유값(φ<sub>m</sub>, χ) 차이</b>가 만든 장벽 → <b>바이어스와 무관</b>(이상적일 때)<br>"왜 φ<sub>B0</sub> 는 built-in potential 이 아닌가?"를 말로 답할 수 있어야 한다.</div>
 
+<h3 class="lmsh" id="l5">LMS 강의 영상 <span class="ts">15:12~19:36</span></h3>
+<div class="board"><b>판서</b> <span class="ts">15:12~19:36</span> <span class="hand">세 그림 위에 화살표(전자 흐름 방향), reverse 쪽 금속 "−" · 반도체 "+", forward 쪽 금속 "+" · 반도체 "−", φ<sub>B0</sub> = φ<sub>m</sub> − χ 동그라미, 아래 두 문장 밑줄 · "(Schottky barrier)" 상자</span><br><img src="img/ch9/l_s05.jpg" alt="5쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">15:17~16:00</span> "Without applying a bias … there exist barriers on <b>both sides</b> … φ<sub>B0</sub> … seen from the metal side … V<sub>bi</sub> … seen from the semiconductor side … because of these two barriers, there is <b>no movement of charge carriers</b>." — 바이어스가 없으면 양쪽 장벽 때문에 알짜 흐름이 없다.</div>
+<div class="said"><b>강의</b> <span class="ts">16:07~17:04</span> "Reverse bias means we apply a <b>negative voltage to the metal</b> with respect to the semiconductor … the barrier seen from the metal side <b>remains the same</b> because the barrier height is determined by … φ<sub>m</sub> and χ … However, the built-in potential barrier is <b>greatly increased</b>." — 역방향 = 금속에 (−). 쇼트키 장벽은 그대로, 반도체 쪽 장벽은 V<sub>bi</sub> + V<sub>R</sub> 로 커진다.</div>
+<div class="said"><b>강의</b> <span class="ts">17:10~17:45</span> "Forward bias condition means we apply a <b>positive voltage to the metal</b> … we still have the constant barrier height seen from the metal … from the semiconductor side, the barrier height is <b>reduced</b> … V<sub>bi</sub> − V<sub>a</sub>." — 순방향 = 금속에 (+). 반도체 쪽 장벽만 V<sub>bi</sub> − V<sub>a</sub> 로 줄어든다.</div>
+<div class="said"><b>강의</b> <span class="ts">17:45~18:14</span> "The Schottky barrier height is <b>constant, no matter what kind of voltage we apply</b> … for forward bias or reverse bias … <b>This is really important.</b>" — 쇼트키 장벽 높이는 어떤 전압을 걸어도 일정하다. "really important".</div>
+<div class="said"><b>강의</b> <span class="ts">18:14~19:27</span> "The semiconductor-to-metal barrier … is increased under the reverse bias, and decreased under the forward bias … the barrier height from the semiconductor to metal <b>can be controlled by the applied bias</b> … current can flow under the forward bias … <b>current flows in one way</b>, similar to the pn junction. That's why this is called the Schottky barrier diode … rectifying properties." — 반도체 → 금속 장벽만 전압으로 조절되므로 순방향에서만 전류가 흐른다 = 정류.</div>
+<div class="exam"><b>★ 강조</b> <span class="ts">18:14</span> "This is <b>really important</b>" — 쇼트키 장벽 φ<sub>B0</sub> 는 바이어스와 무관하게 일정하고, V<sub>bi</sub> 만 V<sub>bi</sub> + V<sub>R</sub> / V<sub>bi</sub> − V<sub>a</sub> 로 바뀐다. 역방향 = 금속 (−), 순방향 = 금속 (+) (n형 기준).</div>
 <!-- ===================== 6쪽 ===================== -->
 <h2 id="s6">6쪽<small>Ideal Junction Properties — E, φ, W, C (수업에서 따로 안 다룸)</small></h2>
 <div class="fig">11/25 수업에서는 4쪽 판서(ρ → E → V → PE)로 <b>모양만</b> 짚고 식은 넘어갔다. 아래는 식 해설이다. 7장 one-sided p⁺n 계산과 <b>완전히 같다</b>.</div>
@@ -207,6 +251,14 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="row"><div class="orig">■ The junction capacitance<br>C′ = dQ′/dV<sub>R</sub> = eN<sub>d</sub>(dx<sub>n</sub>/dV<sub>R</sub>) = [eε<sub>s</sub>N<sub>d</sub>/(2(V<sub>bi</sub> + V<sub>R</sub>))]<sup>1/2</sup> → (1/C′)² = 2(V<sub>bi</sub> + V<sub>R</sub>)/(eε<sub>s</sub>N<sub>d</sub>)<br>[그래프] (1/C′)² vs V<sub>R</sub> 직선 (W-Si, W-GaAs)</div><div class="exp">공핍층 전하 Q′ = eN<sub>d</sub>x<sub>n</sub> 이 전압에 따라 변하는 비율이 접합 용량(단위 면적). 정리하면 C′ = ε<sub>s</sub>/W — 평행판 축전기와 같다.<br>(1/C′)² 를 V<sub>R</sub> 에 대해 그리면 <b>직선</b>: <b>기울기 = 2/(eε<sub>s</sub>N<sub>d</sub>) → 도핑 N<sub>d</sub></b>, <b>가로축 절편 = −V<sub>bi</sub></b>. V<sub>bi</sub> 를 알면 φ<sub>B0</sub> = V<sub>bi</sub> + φ<sub>n</sub> 으로 <b>쇼트키 장벽 높이를 실험으로 잰다</b>(C–V 측정).</div></div>
 <div class="only"><b>자료에 없음</b> 7장 부록(작년 족보에 안 나왔는데 교수님이 짚은 것)에 "(1/C′)² 절편"이 있었다. 같은 그래프가 9장에서 다시 나온 셈이다. <b>기울기 → N<sub>d</sub>, 절편 → V<sub>bi</sub> → φ<sub>B0</sub></b> 한 줄로 외워 둘 것.</div>
 
+<h3 class="lmsh" id="l6">LMS 강의 영상 <span class="ts">19:36~23:30</span> — 오프라인 수업에서 안 다룬 쪽</h3>
+<div class="board"><b>판서</b> <span class="ts">19:36~23:30</span> <span class="hand">dE/dx = ρ(x)/ε<sub>s</sub> 상자, C<sub>1</sub>·E(x<sub>n</sub>) = 0 표시, φ(x = 0) = 0 동그라미, V<sub>bi</sub> = |φ(x = x<sub>n</sub>)|, 가운데 m | 공핍(빗금) | n 막대 그림, "one-sided p⁺n junction" 밑줄, (1/C′)² 동그라미</span><br><img src="img/ch9/l_s06.jpg" alt="6쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">19:36~20:12</span> "Similar to the pn junction, we can determine the electrostatic properties … first find the electric field in the space charge region using the <b>Poisson equation</b> … ρ(x) … is the same as the donor concentration, <b>N<sub>d</sub></b>." — pn 과 같은 순서. 공간 전하 = eN<sub>d</sub>.</div>
+<div class="said"><b>강의</b> <span class="ts">20:12~20:47</span> "We can find the electric field by integrating … with the constant C<sub>1</sub> … boundary condition: the electric field is <b>zero at the space charge edge</b> … then we can rewrite the expression of the electric field." — 적분 상수 C<sub>1</sub> 은 "공핍층 끝 x<sub>n</sub> 에서 E = 0" 으로 정한다 → E = −(eN<sub>d</sub>/ε<sub>s</sub>)(x<sub>n</sub> − x).</div>
+<div class="said"><b>강의</b> <span class="ts">20:54~22:11</span> "Potential … by integrating the electric field … we set the <b>interface between the metal and semiconductor as the reference point</b> … the potential at this point equals zero … built-in potential is the potential at the <b>edge of the depletion region</b>, x = x<sub>n</sub> … eN<sub>d</sub>x<sub>n</sub>²/2ε<sub>s</sub>." — 기준점은 계면(x = 0, φ = 0). V<sub>bi</sub> = |φ(x<sub>n</sub>)| = eN<sub>d</sub>x<sub>n</sub>²/2ε<sub>s</sub>.</div>
+<div class="said"><b>강의</b> <span class="ts">22:11~23:07</span> "The space charge width … is very similar to the <b>one-sided p⁺n junction</b> … the entire space charge region is formed in the semiconductor region … there's an accumulation of electrons at the interface, but <b>there's no depletion region in the metal</b>." — W 식은 한쪽 접합(p⁺n)과 같다. 금속 쪽엔 계면에 전자가 얇게 쌓일 뿐 공핍층이 없다.</div>
+<div class="said"><b>강의</b> <span class="ts">23:07~23:22</span> "We can also find the junction capacitance … by plotting <b>1/C′²</b> with respect to the reverse applied bias, we can also find the <b>built-in potential</b> … actually same as the one-sided pn junction." — 1/C′² 대 V<sub>R</sub> 그래프의 절편으로 V<sub>bi</sub> 를 얻는다.</div>
+<div class="key"><b>정리</b> E: dE/dx = eN<sub>d</sub>/ε<sub>s</sub>, E(x<sub>n</sub>) = 0 → <b>E = −(eN<sub>d</sub>/ε<sub>s</sub>)(x<sub>n</sub> − x)</b>. φ: 계면 기준 → <b>V<sub>bi</sub> = eN<sub>d</sub>x<sub>n</sub>²/2ε<sub>s</sub></b>. <b>W = x<sub>n</sub> = [2ε<sub>s</sub>(V<sub>bi</sub> + V<sub>R</sub>)/eN<sub>d</sub>]<sup>1/2</sup></b> (= p⁺n). C′ = [eε<sub>s</sub>N<sub>d</sub>/2(V<sub>bi</sub> + V<sub>R</sub>)]<sup>1/2</sup> → (1/C′)² = 2(V<sub>bi</sub> + V<sub>R</sub>)/eε<sub>s</sub>N<sub>d</sub> 는 V<sub>R</sub> 에 대해 직선, 가로축 절편 = −V<sub>bi</sub>, 기울기로 N<sub>d</sub>. 그림의 W-Si · W-GaAs 직선이 그것이다.</div>
 <!-- ===================== 7쪽 ===================== -->
 <h2 id="s7">7쪽<small>Nonideal Effects on the Barrier Height — Schottky barrier lowering (녹음 37:18~51:44)</small></h2>
 <div class="row"><div class="orig">■ Ideal Schottky barrier height: φ<sub>B0</sub> = φ<sub>m</sub> − χ</div><div class="exp">이상적인 쇼트키 장벽 높이. 지금까지는 이게 상수라고 했다.</div></div>
@@ -246,6 +298,15 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="key"><b>정리 — barrier lowering 한 줄</b><br>영상 전하(1/x 우물) + 접합 전기장(직선 비탈) = 꼭대기가 x<sub>m</sub> 에서 Δφ 만큼 낮아진 언덕. <b>Δφ = √(eE/4πε<sub>s</sub>) ∝ √E</b>. 역방향 전압 ↑ → E ↑ → Δφ ↑ → 역방향 누설 전류가 포화하지 않고 계속 증가(8쪽).<br>전자가 장벽을 지나는 세 방식(작년 필기): <b>thermionic emission</b>(원래 높이를 열로 넘음) · <b>schottky emission</b>(낮아진 높이를 넘음) · <b>field emission / F–N tunneling</b>(얇아진 벽을 뚫음).</div>
 <div class="exam"><b>★ 시험 포인트</b> ① "이상적이면 φ<sub>B0</sub> 는 일정한데 실제로는 왜 바뀌나?" → 영상 전하, 쇼트키 효과. ② Δφ 식에서 <b>제일 중요한 변수 = E</b>(교수님이 직접 질문, 50:11). ③ 그림: 직선 비탈 + 1/x 곡선 = 낮아진 꼭대기, x<sub>m</sub> 표시. ④ 작년엔 별표 + "thermionic / schottky / field emission" 세 이름을 구분했다.</div>
 
+<h3 class="lmsh" id="l7">LMS 강의 영상 <span class="ts">23:30~30:02</span></h3>
+<div class="board"><b>판서</b> <span class="ts">23:30~30:02</span> <span class="hand">맨 위 금속(+) ← e 이미지 전하 그림(metal | metal), PE = −eφ 동그라미, 오른쪽 그래프에 E 만 걸었을 때 직선(빨강)을 겹쳐 그림, e(동그라미) → 낮아진 장벽 eφ<sub>Bn</sub>, Δφ 동그라미</span><br><img src="img/ch9/l_s07.jpg" alt="7쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">23:30~24:16</span> "The ideal Schottky barrier height … φ<sub>m</sub> − χ … there are several <b>non-ideal effects</b> that can modify the Schottky barrier height. One of them is the <b>image-force-induced lowering</b>. This is also called the <b>Schottky effect</b>." — 이상적인 장벽 높이를 바꾸는 비이상 효과 중 하나가 영상력 장벽 낮춤(쇼트키 효과).</div>
+<div class="said"><b>강의</b> <span class="ts">24:16~25:09</span> "An electron is approaching the metal … it will <b>push electrons in the metal</b> from the surface … a <b>positively charged</b> [region] will remain at the surface … a <b>Coulomb attraction</b> between these two … will <b>lower the potential barrier height</b>." — 전자가 금속에 다가가면 금속 표면 전자를 밀어내 + 가 남고, 그 + 와의 쿨롱 인력이 장벽을 낮춘다.</div>
+<div class="said"><b>강의</b> <span class="ts">25:09~26:30</span> "We can add an <b>image charge +e</b> inside the metal located at the <b>same distance x</b> … the Coulomb attraction force … can be described as −e times electric field … integrating the electric field … potential energy can be found by multiplying −e." — 금속 안 같은 거리 x 에 +e 영상 전하를 두면 거리 2x 의 쿨롱 힘 → E → 적분해 φ → ×(−e) 로 위치 에너지.</div>
+<div class="said"><b>강의</b> <span class="ts">26:40~28:12</span> "Let's consider the situation we apply a <b>constant electric field</b> … total potential … potential due to the image force … and potential due to the applied field … the <b>dashed line</b> … without the image force … maximum barrier height is eφ<sub>B0</sub> … with the lowering effect, reduced to <b>φ<sub>Bn</sub></b>, lower than φ<sub>B0</sub>." — 일정한 전기장 E 를 더하면 위치 에너지 = 영상력 곡선 + 직선. 꼭대기가 φ<sub>B0</sub> 에서 φ<sub>Bn</sub> 으로 내려온다.</div>
+<div class="said"><b>강의</b> <span class="ts">28:12~28:54</span> "The position of the maximum barrier, x<sub>m</sub>, by finding where the <b>first derivative becomes 0</b> … the amount of lowering, Δφ." — x<sub>m</sub> 은 도함수 = 0 인 곳, 그 높이 차가 Δφ.</div>
+<div class="said"><b>강의</b> <span class="ts">28:54~29:58</span> "This barrier lowering effect is <b>important when we derive the current–voltage relationship</b> … when you derive the I-V of the Schottky barrier diode, <b>you need to consider this barrier lowering effect</b>." — 다음 쪽 I-V 식에 Δφ 가 들어간다.</div>
+<div class="key"><b>정리</b> 영상 전하 힘 F = −e²/4πε<sub>s</sub>(2x)² → −φ(x) = −e/16πε<sub>s</sub>x. 전기장 E 를 더하면 −φ(x) = −e/16πε<sub>s</sub>x − Ex. 꼭대기 위치 <b>x<sub>m</sub> = √(e/16πε<sub>s</sub>E)</b>, 낮아진 양 <b>Δφ = √(eE/4πε<sub>s</sub>)</b>. E 가 클수록(역방향 전압이 클수록) Δφ 가 커진다 → 8쪽 J<sub>sT</sub> 의 exp(eΔφ/kT).</div>
 <!-- ===================== 8쪽 ===================== -->
 <h2 id="s8">8쪽<small>Ideal Current-Voltage Equation — 열전자 방출 (수업: 역방향 누설 52:51~54:22만)</small></h2>
 <div class="row"><div class="orig">■ Current transport in a pn junction: minority carriers<br>■ Current transport in a metal-semiconductor junction: majority carriers<br>→ Thermionic emission of majority carriers over a potential barrier</div><div class="exp">pn 다이오드 전류 = <b>소수 캐리어</b>가 주입된 뒤 확산(8장). 쇼트키 다이오드 전류 = 반도체의 <b>다수 캐리어(전자)</b>가 장벽을 <b>열에너지로 뛰어넘는 것</b>(<b>열전자 방출, thermionic emission</b>). 금속으로 들어간 전자는 금속의 바다 같은 전자 속에서 바로 섞이므로 "소수 캐리어가 쌓이는" 단계가 없다.</div></div>
@@ -258,6 +319,13 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="y25"><b>작년(2025) 필기</b> 4쪽 오른쪽 J–V: 역방향에 보라 직선 "이로 인해 — 영역이 생김(전압을 계속 높였을 때 전류가 계속 증가하는 이유)" → 빨간 큰 동그라미 "<b>Schottky barrier lowering!!</b>". 작년 수업에서 교수님이 가장 크게 강조한 자리로 보인다.</div>
 <div class="key"><b>정리</b> 쇼트키 J–V 는 pn 과 같은 꼴 J = J<sub>sT</sub>[exp(eV<sub>a</sub>/kT) − 1]. 다만 ① 전류 주인공이 <b>다수 캐리어의 열전자 방출</b>, ② J<sub>sT</sub> = A*T²exp(−eφ<sub>Bn</sub>/kT) 가 pn 보다 훨씬 크고, ③ 역방향에서 barrier lowering 때문에 <b>포화하지 않는다</b>.</div>
 
+<h3 class="lmsh" id="l8">LMS 강의 영상 <span class="ts">30:02~33:42</span> — 오프라인 수업은 역방향 누설만 다룬 쪽</h3>
+<div class="board"><b>판서</b> <span class="ts">30:02~33:42</span> <span class="hand">J<sub>m→s</sub> · J<sub>s→m</sub> 화살표 동그라미, majority carriers 밑줄, A* 옆 "effective Richardson constant for thermionic emission", J 식 · J = J<sub>sT</sub>[exp(eV<sub>a</sub>/kT) − 1] 동그라미, "<b>V<sub>R</sub>↑ → Δφ↑</b>", 그래프 가로축 화살표</span><br><img src="img/ch9/l_s08.jpg" alt="8쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">30:09~30:31</span> "Current transport in the pn junction is due to the <b>diffusion of minority carriers</b> … the Schottky barrier diode current transport is due to the <b>majority carrier</b> … based on the <b>thermionic emission</b> of majority carriers over a potential barrier." — pn = 소수 캐리어 확산, 쇼트키 = 다수 캐리어의 열전자 방출.</div>
+<div class="said"><b>강의</b> <span class="ts">30:31~31:17</span> "The total current is summation of two components … J<sub>s→m</sub> … from the semiconductor into the metal … J<sub>m→s</sub> … from the metal into the semiconductor … <b>J = J<sub>s→m</sub> − J<sub>m→s</sub></b>." — 알짜 전류 = 두 방향 흐름의 차.</div>
+<div class="said"><b>강의</b> <span class="ts">31:17~32:30</span> "If you go through all the derivation processes, then we can obtain this equation … <b>A*</b> is called the <b>effective Richardson constant</b> for thermionic emission … if we define the first part as J<sub>sT</sub>, the reverse saturation current density … this expression is really similar, <b>actually same as</b> the I-V relationship of the pn junction diode." — 앞 덩어리를 J<sub>sT</sub> 로 묶으면 J = J<sub>sT</sub>[exp(eV<sub>a</sub>/kT) − 1], pn 과 같은 꼴.</div>
+<div class="said"><b>강의</b> <span class="ts">32:37~33:34</span> "In J<sub>sT</sub> we have the term Δφ … the image force lowering will <b>increase with the increase in the reverse bias</b> … it will eventually increase J<sub>sT</sub> … as we increase the reverse bias, we also have the increased reverse saturation current … this is <b>distinct from the pn junction</b> diode, where the reverse saturation current is independent of the applied reverse bias." — 역방향 전압 ↑ → Δφ ↑ → J<sub>sT</sub> ↑. pn 다이오드와 다른 점.</div>
+<div class="key"><b>정리</b> <b>J = J<sub>sT</sub>[exp(eV<sub>a</sub>/kT) − 1]</b>, <b>J<sub>sT</sub> = A*T² exp(−eφ<sub>Bn</sub>/kT) = A*T² exp(−eφ<sub>B0</sub>/kT) exp(eΔφ/kT)</b>, A* = 4πem<sub>n</sub>*k²/h³. 식 모양은 pn 과 같지만, 쇼트키는 <b>역방향 포화 전류가 역방향 전압에 따라 커진다</b>(V<sub>R</sub> ↑ → E ↑ → Δφ ↑). 그래프의 Experimental result 가 오른쪽으로 갈수록 올라가는 이유.</div>
 <!-- ===================== 9쪽 ===================== -->
 <h2 id="s9">9쪽<small>Schottky Diode vs. pn Junction Diode (수업에서 안 다룸 — 작년 별표 3개)</small></h2>
 <div class="row"><div class="orig">■ Current mechanism<br>- pn junction diode: diffusion of minority carriers<br>- Schottky diode: thermionic emission of majority carriers over a potential barrier</div><div class="exp">전류의 정체가 다르다. pn = 소수 캐리어 확산, 쇼트키 = 다수 캐리어 열전자 방출.</div></div>
@@ -266,6 +334,13 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="y25"><b>작년(2025) 필기</b> 6쪽 — <b>별표 3개</b>. J–V 그래프 Schottky(파랑, 0.2~0.4 V) vs pn(빨강, 0.6~0.9 V).<br>★ "왜 schottky 가 pn 보다 빨리 커지는가?" → pn: p–n 을 붙여서 만듦 ⇒ built-in potential 大, 극복 전압 필요 / Schottky: 극복해야 하는 장벽이 절반(schottky barrier)<br>★ "왜 schottky 가 pn 보다 더 급격하게 떨어지는가?" → leakage current: schottky 가 pn 보다 큼(by. schottky barrier lowering)<br>★ pn: minority carrier 의 diffusion / Schottky: thermionic emission ⇒ <b>majority carrier device, unipolar device</b> ⇒ high frequency response, fast switching<br>1쪽 별표: "나올 수도?(미출제 요소)" <b>Majority carrier device(Unipolar)</b>: MOSFET, schottky diode — 일반적으로 high speed 구현 가능, 고주파 구동 가능 / <b>minority carrier device(Bipolar)</b>: pn diode, BJT, thyristor, IGBT(MOS+BJT).<br><img src="img/ch9/y25_p6.jpg" alt="작년 필기 6 — Schottky vs pn, 별표 3개" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
 <div class="exam"><b>★ 시험 포인트 (작년 별표 그대로)</b><br>① 왜 쇼트키는 <b>더 낮은 전압</b>에서 켜지나 → J<sub>sT</sub> ≫ J<sub>s</sub>(다수 캐리어, 장벽 하나)<br>② 왜 쇼트키는 <b>역방향 누설이 큰가</b> → J<sub>sT</sub> 자체가 크고 + barrier lowering 으로 계속 증가<br>③ 왜 쇼트키가 <b>빠른가</b> → 다수 캐리어(unipolar) 소자, 소수 캐리어 저장 없음, 확산 용량 없음<br>④ 분류: <b>unipolar = MOSFET, 쇼트키</b> / <b>bipolar = pn, BJT, 사이리스터, IGBT</b>. 작년 필기에 "나올 수도? (미출제 요소)" — 작년엔 안 나왔다는 뜻으로 읽힌다.</div>
 
+<h3 class="lmsh" id="l9">LMS 강의 영상 <span class="ts">33:42~36:22</span> — 오프라인 수업에서 안 다룬 쪽</h3>
+<div class="board"><b>판서</b> <span class="ts">33:42~36:22</span> <span class="hand">diffusion of minority carriers / thermionic emission of majority carriers 밑줄, "dominated by the generation current ~10<sup>−7</sup> A/cm²", <b>J<sub>sT</sub> ≫ J<sub>s</sub></b> 동그라미, eΔφ 동그라미, I-V 그래프의 켜짐 전압 두 곳(≈ 0.3 V · 0.6 V) 동그라미</span><br><img src="img/ch9/l_s09.jpg" alt="9쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">33:44~34:11</span> "The differences between these two types of diode came from the <b>current mechanism</b> … pn: diffusion of minority carriers … Schottky: thermionic emission of majority carriers over a potential barrier." — 차이는 전부 전류 메커니즘에서 나온다.</div>
+<div class="said"><b>강의</b> <span class="ts">34:11~35:09</span> "The reverse saturation current density in the pn junction diode is dominated by the <b>generation current</b> … not very dependent on the applied reverse bias … typically <b>10<sup>−7</sup> A/cm²</b> … in the Schottky diode … increases with the applied reverse bias because of the barrier lowering … J<sub>sT</sub> is typically <b>two or three orders of magnitude higher</b> than J<sub>s</sub>." — pn 의 역포화 전류는 생성 전류가 지배, 약 10<sup>−7</sup> A/cm². 쇼트키 J<sub>sT</sub> 는 그보다 10²~10³ 배 크다.</div>
+<div class="said"><b>강의</b> <span class="ts">35:14~35:35</span> "The <b>turn-on voltage</b> of the Schottky barrier is <b>much lower</b> than the turn-on voltage of the pn junction diode … this also came from the different current mechanism." — 켜짐 전압이 훨씬 낮다(그래프에서 약 0.3 V 대 0.6 V).</div>
+<div class="said"><b>강의</b> <span class="ts">35:35~36:14</span> "Another difference is <b>switching characteristic</b> — in other words, <b>frequency response</b>. Schottky diode is a <b>majority carrier device</b>, while the pn junction diode is a minority carrier device … can be operated in a high frequency region because there's <b>no stored minority carriers</b> … more suitable for high frequency or <b>fast switching</b> applications." — 다수 캐리어 소자라 저장된 소수 캐리어(확산 커패시턴스)가 없어 고주파·고속 스위칭에 유리.</div>
+<div class="key"><b>정리</b> <b>쇼트키 vs pn 세 가지</b> ① 전류: 다수 캐리어 열전자 방출 vs 소수 캐리어 확산. ② 역포화 전류: J<sub>sT</sub> ≫ J<sub>s</sub>(10²~10³ 배), 쇼트키는 V<sub>R</sub> 에 따라 증가 → 켜짐 전압이 낮다. ③ 스위칭: 소수 캐리어 저장 없음, 순방향 확산 커패시턴스 없음 → 고주파 · 빠른 스위칭.</div>
 <!-- ===================== 10쪽 ===================== -->
 <h2 id="s10">10쪽<small>Ohmic Contacts — 이상적 비정류 장벽 (녹음 54:22~57:29)</small></h2>
 <div class="row"><div class="orig">■ <b>Ohmic contacts</b>: non-rectifying metal-to-semiconductor contacts. A low-resistance junction provides conduction in both directions between the metal and semiconductor<br>■ Two types of ohmic contacts: ideal nonrectifying barrier and tunneling barrier</div><div class="exp"><b>오믹 접촉</b> = 정류하지 않는 금속–반도체 접합. 양쪽 방향 모두 저항 작게 흐른다(V = IR 직선 → "옴의").<br>만드는 법 두 가지: ① 처음부터 <b>장벽이 안 생기게</b> 금속을 고른다(이 쪽) ② 장벽은 있지만 <b>아주 얇게 해서 뚫고 지나가게</b> 한다(11쪽).</div></div>
@@ -278,6 +353,14 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="board"><b>내 필기</b> 굿노트 22쪽 아래: <b>M–S contact — rectifying contact : schottky barrier / ohmic contact : barrier-less contact</b> (non-rectifier contact, M–S combination · Tunneling 이용). M | +++ | S 막대와 밴드 "전하가 있는 영역 = 공핍층".</div>
 <div class="only"><b>자료에 없음</b> 왜 "금속을 잘 고르기"가 어려운가 — Si 의 χ = 4.01 eV 인데, n 형 오믹이 되려면 φ<sub>m</sub> 이 φ<sub>s</sub>(≈ 4.0~4.3 eV)보다 작아야 한다. 그런 금속은 알칼리·알칼리토(반응성 큼)라 공정에 못 쓴다. 게다가 실제 Si 계면엔 <b>계면 준위</b>가 많아 E<sub>F</sub> 가 계면에 거의 고정(Fermi level pinning)되어 φ<sub>m</sub> 을 바꿔도 장벽이 잘 안 변한다. 그래서 산업은 거의 다 11쪽 방식(고농도 도핑 + 터널링)을 쓴다.</div>
 
+<h3 class="lmsh" id="l10">LMS 강의 영상 <span class="ts">36:22~41:28</span></h3>
+<div class="board"><b>판서</b> <span class="ts">36:22~41:28</span> <span class="hand">위 "m → s, s → m" (양방향), "low-resistance junction" 동그라미, ideal nonrectifying barrier · tunneling barrier 밑줄, 접촉 후 그림 "<b>more n-type</b>", forward/reverse 쪽 전자 화살표(→ ←, + −), p형 그림 "φ<sub>m</sub> &gt; φ<sub>s</sub>" 동그라미 · "<b>more p-type</b>"</span><br><img src="img/ch9/l_s10.jpg" alt="10쪽 필기 완성본" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">36:22~37:06</span> "Ohmic contact … is an <b>opposite concept to the rectifying contact</b> … non-rectifying metal-to-semiconductor contact … a <b>low resistance junction</b> … current can flow metal to semiconductor, and semiconductor to metal … <b>in both directions</b>." — 정류 접촉의 반대. 저항이 작고 양방향으로 흐른다.</div>
+<div class="said"><b>강의</b> <span class="ts">37:06~37:32</span> "Two possible ways to produce ohmic contact: the first one is <b>ideal non-rectifying barrier</b>, and the second one is <b>tunneling barrier</b>. Ideal non-rectifying barrier can be formed by <b>selecting proper material combination</b> of metal and semiconductor." — 방법 두 가지: 재료 조합으로 장벽을 없애기, 고농도 도핑으로 터널링.</div>
+<div class="said"><b>강의</b> <span class="ts">37:32~38:33</span> "Consider the case when the work function of the semiconductor is greater than the work function of the metal [<b>φ<sub>m</sub> &lt; φ<sub>s</sub></b>, n형] … the Fermi level of the metal is located above … electrons in the metal move toward the semiconductor … the semiconductor becomes <b>more n-type</b> at the interface." — φ<sub>m</sub> &lt; φ<sub>s</sub> 면 전자가 금속 → 반도체로 와서 계면이 더 n형이 된다(공핍이 아니라 축적).</div>
+<div class="said"><b>강의</b> <span class="ts">38:44~40:09</span> "If we apply a forward bias … electrons … can easily <b>go downhill</b> from the semiconductor to metal … there's <b>no barrier for electrons</b> … if we apply the reverse bias … electrons also easily move from the metal to semiconductor … this is considered as a <b>non-rectifying contact</b>, in other words, ohmic contact." — 어느 방향 바이어스든 전자가 내리막으로 간다 → 장벽 없음 → 오믹.</div>
+<div class="said"><b>강의</b> <span class="ts">40:09~41:20</span> "For <b>p-type</b> semiconductors, ohmic contact can be formed when the work function of the metal is <b>greater</b> than the work function of the semiconductor … electrons from the semiconductor move toward the metal … leave holes … the semiconductor becomes <b>more p-type</b> near the junction, and no barrier is formed." — p형은 반대로 φ<sub>m</sub> &gt; φ<sub>s</sub> 일 때 계면이 더 p형이 되어 오믹.</div>
+<div class="key"><b>정리</b> <b>이상적 비정류 장벽(재료 조합)</b>: n형은 <b>φ<sub>m</sub> &lt; φ<sub>s</sub></b> → 계면이 더 n형(전자 축적), p형은 <b>φ<sub>m</sub> &gt; φ<sub>s</sub></b> → 계면이 더 p형(홀 축적). 어느 쪽이든 다수 캐리어가 넘을 장벽이 없다. 쇼트키(n형 φ<sub>m</sub> &gt; φ<sub>s</sub>)와 <b>부등호만 반대</b>다. 그래서 "n형 / p형 × 부등호" 네 경우를 밴드로 그릴 수 있어야 한다(11/25 수업 "총 4가지 경우의 수").</div>
 <!-- ===================== 11쪽 ===================== -->
 <h2 id="s11">11쪽<small>Ohmic Contacts — 고농도 도핑 → 터널링 장벽 (녹음 57:29~61:37)</small></h2>
 <div class="row"><div class="orig">■ Heavily doped semiconductors → tunneling barrier<br>The width of the depletion region decreases as the doping concentration increases<br>→ as the doping concentration increases, the probability of tunneling through the barrier increases</div><div class="exp">공핍층 폭 W ∝ 1/√N<sub>d</sub>(6쪽 식). 도핑을 엄청 높이면 장벽은 높이는 그대로지만 <b>폭이 수 nm 로 얇아진다</b>. 그러면 전자가 넘지 않고 <b>뚫고 지나간다(터널링)</b> — 2장 유한 장벽 터널링 확률이 폭에 지수로 민감했던 그것.</div></div>
@@ -293,6 +376,12 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 <div class="y25"><b>작년(2025) 필기</b> 5쪽 — "ohmic contact 을 만들려면? ⇒ <b>Heavily doped region!</b>" ① 적절한 φ 를 가진 metal 사용 ② doping 높이 : 공핍층↓ ⇒ tunneling 가능(n⁺ doping↑). 그리고 ★ 별표: <b>M | p⁺ | p | n | n⁺ | M</b> 막대 — 양 끝 금속 바로 안쪽에 p⁺, n⁺ 를 넣으면 "ohmic contact 발생!". 아래는 실리사이드(열·laser·Energy ⇒ 합금화(silicide), 저항↓↓ : ohmic contact, unreacted metal / Silicide / Si).<br><img src="img/ch9/y25_p5.jpg" alt="작년 필기 5 — 고농도 도핑 오믹, M-p+-p-n-n+-M, 실리사이드" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
 <div class="exam"><b>★ 시험 포인트</b> ① 오믹 만드는 두 방법(일함수 맞추기 / <b>고농도 도핑 → 공핍층 얇게 → 터널링</b>) ② "왜 고농도면 오믹이 되나"를 W ∝ 1/√N<sub>d</sub>, "밴드 휨 = 공핍층 = 전하" 로 설명 ③ <b>실제 소자 그림에 오믹 자리 표시</b>: MOSFET S/D 의 n⁺, 다이오드 양 끝 p⁺/n⁺ (작년 별표 그림 M–p⁺–p–n–n⁺–M). ④ J<sub>t</sub> ∝ exp(−eφ<sub>Bn</sub>/E<sub>00</sub>), E<sub>00</sub> ∝ √N<sub>d</sub>.</div>
 
+<h3 class="lmsh" id="l11">LMS 강의 영상 <span class="ts">41:28~43:18</span> — 녹화가 여기서 끊김</h3>
+<div class="board"><b>판서</b> <span class="ts">41:28~43:18</span> <span class="hand">"Heavily doped semiconductors → tunneling barrier" 밑줄, 공핍층 화살표 · "N<sub>d</sub>↑↑", Depletion region · Heavily doped region 동그라미, N<sub>d</sub>(E<sub>00</sub>) 동그라미, 터널링 화살표(e<sup>−</sup> ↔)</span><br><img src="img/ch9/l_s11.jpg" alt="11쪽 필기 (녹화 끝 시점)" loading="lazy" style="display:block;width:100%;max-width:820px;margin:8px 0;border:1px solid #ccc;border-radius:6px"></div>
+<div class="said"><b>강의</b> <span class="ts">41:28~42:23</span> "Another way to produce ohmic contact is to use a <b>heavily doped semiconductor</b> to make a <b>tunneling barrier</b> … the width of the depletion region depends on the doping concentration, and it <b>decreases as the doping concentration increases</b> … the probability of tunneling through the barrier increases." — 도핑 ↑ → 공핍층 폭 ↓ → 터널링 확률 ↑.</div>
+<div class="said"><b>강의</b> <span class="ts">42:23~43:11</span> "Because of the high doping concentration, we have a <b>very narrow depletion region</b> … tunneling through the Schottky barrier becomes available … the tunneling current … <b>exponentially increases with the doping concentration</b> … so that's why we…" — 장벽 높이는 그대로여도 폭이 아주 얇아져 전자가 뚫고 지나간다. 터널링 전류는 도핑에 지수적으로 커진다.</div>
+<div class="fig">녹화는 <b>43:18</b>(영상 플레이어 표시 43:12 부근)에서 11쪽 설명 중간에 끊겼다. 11쪽 마지막 문장과 <b>12쪽(이종접합) 영상</b>은 이번 녹화에 없다.</div>
+<div class="key"><b>정리</b> J<sub>t</sub> ∝ exp(−eφ<sub>Bn</sub>/E<sub>00</sub>), E<sub>00</sub> = (eħ/2)√(N<sub>d</sub>/ε<sub>s</sub>m<sub>n</sub>*). N<sub>d</sub> ↑ → E<sub>00</sub> ↑ → 지수 안의 크기 ↓ → J<sub>t</sub> 가 지수적으로 ↑. 실제 공정의 오믹 접촉은 대부분 이 방법이다(금속 밑을 n⁺ 로 — 12/02 수업 판서 "n⁺ = Ohmic contact").</div>
 <!-- ===================== 실리사이드 ===================== -->
 <h2 id="s901">부록<small>실리사이드 — W → Ti → Co → Ni, 그리고 FinFET (녹음 61:37~64:18)</small></h2>
 <div class="fig">슬라이드에 없는 내용이다. 오믹 접촉의 "다음 단계"로 수업 마지막 3분에 판서했다.</div>
@@ -406,6 +495,14 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 8. <b>접촉 저항 재기 = TLM</b> — R<sub>total</sub> = R<sub>ch</sub> + 2R<sub>c</sub>, 채널 길이만 다른 소자 여러 개 → 직선 → L = 0 절편. "측정할 수 있는 걸로 측정 못 하는 걸 추측"<br>
 9. <b>에너지 밴드 다이어그램 — "시험 문제 나옵니다"</b>(16:40) pn · MOS · 쇼트키. 이종접합은 E<sub>F</sub> 정렬 → 각자 E<sub>g</sub> → pn 과 같은 휨 → 계면 ΔE<sub>c</sub>·ΔE<sub>v</sub> 불연속, <b>ΔE<sub>c</sub> 는 바이어스로 안 변함</b>(쇼트키 φ<sub>B0</sub> 와 같은 구도)<br>
 10. <b>nN → 2DEG → HEMT</b> — nN 에도 공핍층 생김, 계면 E<sub>c</sub> &lt; E<sub>F</sub> 우물에 전자 가득, GaAs/AlGaAs, 이동도 큼. 12쪽에 21분
+</div>
+<div class="key">
+<b>LMS 강의 영상에서 짚은 것</b><br>
+11. <b>쇼트키 장벽 높이는 어떤 바이어스에도 일정</b> — "This is <b>really important</b>"(18:14). 바뀌는 건 V<sub>bi</sub> 쪽만(V<sub>bi</sub> + V<sub>R</sub> / V<sub>bi</sub> − V<sub>a</sub>). → <a href="#l5">5쪽</a><br>
+12. <b>장벽이 두 종류</b>(금속 쪽 φ<sub>B0</sub> = φ<sub>m</sub> − χ, 반도체 쪽 V<sub>bi</sub> = φ<sub>B0</sub> − φ<sub>n</sub>) = pn 과 다른 점(14:59). → <a href="#l4">4쪽</a><br>
+13. <b>barrier lowering 은 I-V 유도에서 꼭 고려</b>(29:51) → J<sub>sT</sub> 에 exp(eΔφ/kT), 역포화 전류가 V<sub>R</sub> 따라 증가 = pn 과 다른 점(33:34). → <a href="#l8">8쪽</a><br>
+14. <b>쇼트키 vs pn</b>: 메커니즘(다수 열전자 방출 vs 소수 확산) · J<sub>sT</sub> ≫ J<sub>s</sub>(10²~10³ 배, pn ~10<sup>−7</sup> A/cm²) · 켜짐 전압 낮음 · 고주파/빠른 스위칭(소수 캐리어 저장 없음). → <a href="#l9">9쪽</a><br>
+15. <b>오믹 두 방법</b>: 재료 조합(n형 φ<sub>m</sub> &lt; φ<sub>s</sub> → more n-type / p형 φ<sub>m</sub> &gt; φ<sub>s</sub> → more p-type), 고농도 도핑 → 터널링(J<sub>t</sub> 가 N<sub>d</sub> 에 지수적으로). → <a href="#l10">10쪽</a> · <a href="#l11">11쪽</a>
 </div>
 <div class="y25">
 <b>작년(2025) 필기 별표 ★</b><br>
@@ -1569,8 +1666,332 @@ details.gnd img{max-width:100%;height:auto;border:1px solid var(--line);border-r
 [32:11] 기초가 제일 중요해.
 [32:13] 에너지 밴드 다이어드링이</pre></details></div>
 
+<h2 id="s907">부록<small>LMS 강의 영상 녹화 전사 (00:00~43:18 · 자동 전사 322줄 · 손보지 않음)</small></h2>
+<div class="fig">화면 녹화 3토막(16:18 × 3 = 48:54)을 이어 붙여 Whisper(small)로 자동 전사했다. <b>00:00~09:26 은 한국어</b>(Overview · Contents), <b>09:26 부터는 영어</b>라 영어 모드로 따로 돌렸다. 타임스탬프는 녹화 기준이다(영상 시각과 몇 초 차이). 43:18 뒤는 강의가 아닌 화면이라 뺐다. 용어가 깨진 곳이 있다(예: "farm energy" = Fermi energy, "depression" = depletion, "Schachki" = Schottky, "chromium" = Coulomb).</div>
+<div class="fig"><b>한국어 00:00~09:26</b> — 68줄<details class="gnd"><summary>펼치기 (68줄)</summary><pre style="white-space:pre-wrap;font-size:12.5px;line-height:1.6;background:#fafafa;border:1px solid var(--line);border-radius:6px;padding:10px 12px;max-height:600px;overflow:auto">[00:00] 여러분, 안녕하십니까. 반도체공학 챕터9 강의 시작하도록 하겠습니다. 이번 챕터는 샤킷 컨택이라고 하는 메탈 세미컨덕터 정션에 대한 내용과 그리고 세미컨덕터 헤텔로 스트럭처 헤텔로 정션에 대한 이야기입니다.
+[00:15] 그러면 다른 챕터와 마찬가지로 챕터의 오버뷰를 진행을 하고 간진도를 나가도록 하겠습니다.
+[00:24] 그러면 이번 챕터 오버뷰 한번 보도록 하죠. 방금 간단하게 말씀드린 것처럼 이번 챕터의 주제는 2개라고 했는데 첫 번째 먼저 메탈 세미컨덕터 정션
+[00:44] 다이어드에 대해서 배우는 게 첫 번째입니다. 그래서 우리가 P랑 N 이렇게 접합을 시켰을 때 이제 홀이 디퓨전이 일어나고
+[00:54] elektрон이 디퓨전이 일어나고 해서 이렇게 디플리셔널에게 생기고
+[00:59] 그럼 이 디플리셔널에게 이에서 이제 한쪽으로만 전류가 흐르게 되는 이 다이어드가 된다고 배웠었는데
+[01:05] 이거를 꼭 두 가지 종류의 세미컨덕터로 할 필요가 없습니다. 그래서 이제 메탈 금속을 쓰고요.
+[01:13] 또는 이제 P 또는 이제 N타입 주로 이제 N타입이거든요. 그래서 N타입 반도체를 이렇게 썼을 때 이 반도체와 금속
+[01:22] 금속 이거를 이렇게 붙여놨을 때도 이 PN 정신에서 일어나는 일과 비슷한 일이 일어납니다.
+[01:28] 그래서 금속의 워크펑션과 여기 N타입 반도체 P타입 반도체일 수도 있지만 대부분 이제 N타입을 쓰기 때문에
+[01:35] N타입 반도체 워크펑션이 다르기 때문에 이제 elektron이 움직이게 됩니다. 그래서 elektron이 움직이게 되고요.
+[01:46] 그래서 PN 정신이랑 비슷한 거죠. 그 움직임의 결과로 디플리셔널이 생기게 되죠.
+[01:55] 그래서 디플리셔널이 생긴다는 말은 일렉트리 휠트가 존재한다는 말이죠.
+[01:59] 왜냐하면 우리가 그 포하선 이케이션에서 PN 정신에서 그 스페이스 차지 영역에 있는 그 전화로 인해서 생긴
+[02:06] 일렉트리 휠트 그런 걸 포하선 이케이션을 놓고 했잖아요. 그래서 일렉트리 휠트가 존재한다는 말이고
+[02:12] 이거를 이용하면 이제 포텐셜이 또 존재한다는 말이죠. 이걸 적분을 하면 그죠.
+[02:17] 그 다음에 이 포텐셜이 존재한다는 말은 우리가 곱하기 마이너스를 하게 되면 포텐셜 에너지 품포까지 그릴 수 있게 됩니다.
+[02:23] 그러면 이 메탈과 여기 엔타입 안도체 이 사이에 도 어떤 배려가 존재한다라는 걸 알게 돼요.
+[02:30] 그래서 결론부터 미리 잠깐 말씀을 드리면 이런 식으로 이제 에너지 밴드 다이어크림이 그려집니다.
+[02:48] 이런 식으로 에너지 밴드 다이어크림이 그려집니다.
+[02:51] 근데 물론 이렇게 그려지더라도 중요한 건 뭐냐면 페르미 레벨은 항상 컨택을 만들었으면
+[02:57] 전제 시스템에서 컨스탄 타다는 게 이제 중요한 교훈이죠.
+[03:00] 그래서 이 영역이 이제 디플션이 이렇게 생기게 되는데
+[03:04] 근데 여기 금속과 반도체 이 이렇게 두 개가 두 개를 이렇게 접합을 시켰을 때
+[03:13] 이 피엔 정서가 다른 점이 있다면 피엔 정서는 우리가 에너지 밴드 다이어크림을 그렸을 때 뭐 이런 식으로 그려져서잖아요.
+[03:20] 그죠. 그래서 이쪽에서 이제 피타입이고 엔타입이라고 이렇게 했었을 때 그래서 일렉트로니 느낌은 포텐셜 베리아의 크기랑
+[03:33] 홀이 느끼는 포텐셜 베리아의 크기랑 똑같았단 말이죠. 그래서 홀도
+[03:38] 홀도 똑같은 베리아 크기로 못 가고 일렉트로니도 똑같은 베리아의 크기로 못 가는 것처럼 느꼈는데
+[03:43] 이 메탈 세미컨덕터 정신을 만들게 되면 조금 다른 일이 발생합니다.
+[03:47] 여기서는 이제 홀이 없고 일렉트로마 움직이게 되는데 엔타입 반도체를 썼기 때문에
+[03:53] 그래서 여기 메탈에서 이제 메탈에서 그죠 메탈에서 움직이는 전자 입장과
+[04:00] 여기 세미컨덕터에서 움직이는 전자 입장 이렇게 전자 입장에서 보게 됐을 때 이 느끼는 베리아의 크기가 방향에 따라서 다르게 됩니다.
+[04:09] 방향에 따라서 다르게 된다. 그래서 이 첫 번째 금속에서 출발하는 일렉트로니 입장에서는 이 베리아 크기가 요만큼이겠죠.
+[04:18] 그죠. 그리고 여기 세미컨덕터에서 메탈로 넘어가려는 이 일렉트로니 느끼는 베리아 크기는 요만큼입니다.
+[04:25] 맞습니까 그런데 요 첫 번째 베리아 첫 번째 베리아를 이제 샤키베리아라 그러는데 금속과 이제 반도체가 접합을 했을 때 생기는 베리아다.
+[04:32] 샤키베리아 그러는데 이 베리아는 우리가 여기 전압을 걸어주는 거랑 상관없이 일정한 크기가 유지가 됩니다.
+[04:40] 그런데 이 반도체에서 출발하는 일렉트로니 입장에서 봤을 때 이 베리아는 뷸틴포텐셜 베리아에요.
+[04:46] 마치 피해 인정체에 생기는 포텐셜처럼 근데 요 크기는 우리가 걸어주는 전압에 따라서 이게 작아지기도 합니다.
+[04:53] 그래서 이 원리를 이용해서 한쪽으로만 전류를 흘리는 다이오드를 만들 수가 있는 거예요.
+[05:00] 그래서 더 디테일한 거는 이제 오늘 배울 거고 전체적인 그림은 이렇다라는 거 여러분들 생각을 하시면 되구요.
+[05:06] 그리고 이제 오늘 또 배우는 것이 오미컨덱 이라는 뭐 중요한 것들을 배우게 되는데
+[05:14] 그래서 이게 샤키라이오드라고 했는데 사실 이 메탈 금속과
+[05:20] 메탈과 이제 세미컨덱터를 접합을 시키는 게 이게 꼭 다이오드를 만들기 위해서 접합을 시키는 게 아닙니다.
+[05:27] 예를 들어서 모스패스를 만든다고 치면 모스패스는 예를 들어서 여러분들 전자여러 시간에 배웠기 때문에
+[05:34] 이런 식으로 해서 모스패스를 만들거든요. SIO2 그 다음에 여기 폴리 실리콘 이런 식으로 모스패스 만들는데
+[05:42] 여기 소스랑 드레인 M 플러스 요영역에 여기 이제 메탈을 접합을 시켜요.
+[05:47] 그래야 이제 측정을 우리가 전 전기를 걸어줄 거 아니에요.
+[05:51] 그러면서 이제 우리가 샤키라이오드를 안 만들더라도 이런 식으로 메탈과 세미컨덱터의 정션이 생긴다는 겁니다.
+[05:57] 반도체 소자에서요. 그래서 어떻게 보면 이 샤키라이오드보다 다른 반도체 소자에서
+[06:05] PN 정션 사실 PN 정션 다이오드를 만들더라도 PN 정션 다이오드를 만들더라도 요 끝에 결국 메탈이 필요합니다.
+[06:14] 우리가 이렇게 전기를 걸어주기 위해서는요. 그래서 금속과 반도체 접합을 항상 생겨요. 그래서 샤키라이오드도 물론 중요하지만
+[06:22] 다른 반도체 소자에서 이 메탈과 반도체 정션이 워낙 많이 나오기 때문에 이번 단어는 또 중요한 거고 그리고 이제 그 뒷부분에 나오는 오미컨텍 부분이 있잖아요.
+[06:39] 오미컨텍이 여러분 이제 그 V나 IR 그게 바로 오미의 법칙이죠. 거기서 나온 게 이제 오미컨텍인데 이 오미컨텍이라는 것이 정황이 없이
+[06:49] 그죠. 정황이 없이 배려없이 배려없는 컨택을 이제 오미컨텍이라고 그러는데 이 금속과 반도체 이런 접합이 다른 반도체 소자에서도 워낙 많이 사용이 되기 때문에
+[07:00] 이 배려없이 이런 컨택을 만드는 게 상당히 중요합니다. 그래서 이 오미컨텍을 만드는 방법에 대해서도 이 챕터 뒷부분에 좀 나오게 되는 거고요.
+[07:10] 그리고 이제 마지막으로 배우는 것이 반도체 밴드갭이 다른 반도체를 두 개를 붙여서 만든 혜태로 정션에 대해서 배우게 됩니다.
+[07:21] 혜태로 정션. 그래서 혜태로라는 말은 이제 2종이라는 말이에요. 그래서 2종 접합을 만드는 정션. 그래서 혜태로 정션.
+[07:28] 이 밴드갭이 다른 두 가지 물질을 붙여서 피해 정션이나 또는 꼭 P랑 N이 아닐 수도 됩니다. N과 N이어도 되고 P와 P여도 되는 거죠.
+[07:38] 그래서 이런 거를 이용을 하면 이제 다른 반도체 소자 또는 광소자 이런 걸 만들 때 이 혜태로 정션을 많이 사용을 하게 됩니다.
+[07:46] 그래서 이런 것들은 이제 여러분들 나중에 광전작공항기나 그런 걸로 이어지기 때문에 또 이런 것도 흥미롭게 지켜보시면 좋을 것 같습니다.
+[07:55] 이렇게 챕터 오버피를 마치도록 하고요. 그 콘텐츠 살펴보고 진도 나가도록 하겠습니다.
+[08:04] 먼저 이번 단어의 콘텐츠인데 먼저 이제 샷기베리어 다이오드에 대해서 살펴보고요. 그 다음에 이 얘기를 했지만 메탈과 세미컨덕터의 정션을 이용해서
+[08:24] 바로 이제 디바이스를 만드는 게 바로 이 샷기베리어 다이오드고요. 그런데 이렇게 꼭 이 단일 소자뿐만 아니라 우리가 다른 소자를 만들다가도
+[08:34] 이 메탈과 세미컨덕터의 정션은 아주 많이 생긴다고 했습니다. 그래서 그거에 대해서 그거의 중요성이 있기 때문에 배우는 무엇이 바로 이 오미컨덕 부분입니다.
+[08:43] 그래서 이거 두 개의 베리어가 생기거든요. 메탈과 세미컨덕터를 연결을 시키면 항상 이제 베리어가 생기는데 이 베리어를 이용해서 다이오드를 만드는 게 첫 번째.
+[08:53] 파트고요. 이 베리어를 최대한 줄여서 최대한 줄여서 우리가 메탈 세미컨덕터 정션을 만들어야 되는 상황이 훨씬 더 많기는 하죠.
+[09:03] 이 다이오드를 만드는 것보다 그게 바로 이 오미컨덕에 관한 내용입니다. 그리고 밴드계위 다른 그죠. 한 개는 로밴드계음 한 개는 와이드 밴드계음 이런 애들을 이용해서 뭐 피엔 정션이나 이런 걸 만들 때 이게 바로 이제 헤트로 정션 세 번째
+[09:18] 단 그 챕터입니다. 자 그래서 이번 챕터에서 배울 내용들이 이렇게 되고요. 본격적으로 진도 나가도록 하겠습니다.</pre></details></div>
+<div class="fig"><b>영어 09:26~43:18</b> — 254줄<details class="gnd"><summary>펼치기 (254줄)</summary><pre style="white-space:pre-wrap;font-size:12.5px;line-height:1.6;background:#fafafa;border:1px solid var(--line);border-radius:6px;padding:10px 12px;max-height:600px;overflow:auto">[09:28] Okay, so in this chapter we will learn another type of laxifying device that is the Schottky
+[09:33] diode. So Schottky diode is a diode using the Schottky barrier. So the Schottky barrier is
+[09:41] the barrier formed at the interface between a metal and a semiconductor. So let&#x27;s see the
+[09:48] ideal energy band diagram of metal and anti-semiconductor before making contact. So this is the energy
+[09:55] band diagram before making contact. And here phi m is the metal work function and phi s is
+[10:03] the semiconductor work function. And remember the definition of the work function. So work
+[10:08] function is defined as the energy difference between vacuum level and the farm energy.
+[10:14] So this is the work function of the metal, phi m, and the difference between vacuum
+[10:19] level and farm energy of the semiconductor is defined as the phi s, the work function
+[10:24] of the semiconductor. And here chi is the electron affinity and it is defined as the work energy
+[10:32] difference between vacuum level and conduction band edge. So this is the electron affinity.
+[10:39] So in this situation we assume that the work function of metal is greater than work
+[10:44] function of semiconductor. That means the farm energy of the semiconductor is located
+[10:51] above the farm energy of the metal. And if we make a contact, the farm level should be
+[11:00] aligned. So this is the energy band diagram after we produce a contact. And similar to
+[11:06] the p-n junction, the farm level should be aligned. So farm level has to be constant,
+[11:12] has to be aligned throughout the entire system. And after we produce a contact, electron
+[11:20] in the semiconductor flow into the lower energy stage in the metal because the farm level of
+[11:30] the semiconductor is located above the farm energy of the metal. So electron tried to
+[11:37] find the lowest possible energy stage after we produce contact. So electron in the
+[11:42] n-type semiconductor flow into the lower energy stage in the metal. And as a result
+[11:49] of movement of electron, a depletion layer, depletion region is formed similar to the p-n
+[11:58] junction. So positively charged donor atom remains in the semiconductor region because
+[12:06] electron moves from the semiconductor to the metal. So we have a depletion region in the
+[12:11] semiconductor here. So because we have the depletion region here, so similar to the p-n
+[12:19] junction. So we have a band bending in this region because of the electric field
+[12:25] existing in this region. So we have the barrier here at the interface between
+[12:34] metal and n-type semiconductors. So let me erase a little bit. So as a result of
+[12:43] movement of electron, so we have a depletion region. And because of the
+[12:48] space charge region here, we have a band bending because of the electric field and the
+[12:56] potential existing in this region. So we have the barrier height. We have a potential
+[13:04] barrier at the interface between metal and n-type semiconductors. So this potential
+[13:12] barrier, 5B0, is the potential barrier seen by the electron in the metal, trying to move
+[13:25] into the semiconductor. So this barrier is called as the Schakki barrier. And the barrier
+[13:31] height is defined as the energy difference between the work function of the metal and
+[13:36] the electron affinity of the semiconductor. And on the semiconductor side, we have
+[13:45] another barrier. So that is the built-in potential barrier. So this is the potential
+[13:51] barrier seen by the electron in the conduction band of the semiconductor. So trying to move
+[14:00] into the metal from the semiconductors. So this is similar to the built-in potential
+[14:05] of the p-n junction. And the barrier height is defined as the energy difference between
+[14:12] the work function and the energy difference between the Schakki barrier and phi n. And which
+[14:21] this phi n is the energy difference between the conduction band edge and the Fermi energy.
+[14:27] So phi n is EFH-EF. So when we produce a contact using the metal and semiconductors, we
+[14:44] have two types of barrier. So one is looking from the metal side. So that is the Schakki
+[14:53] barrier. And the other is the barrier looking from the semiconductor side. So this is the
+[14:59] built-in potential barrier. So this is the distinct property compared to the p-n junction.
+[15:12] Okay, then let&#x27;s see what happens when we apply a forward or reverse bias to the Schakki barrier
+[15:17] diode. So this is the energy band diagram of the Schakki barrier without applying a bias.
+[15:29] So as we discussed previously, there exist barriers on the both sides. So phi B0 is the
+[15:38] barrier height, same from the metal side. Okay, and built-in potential, VBI, built-in potential
+[15:51] is the barrier height, same from the semiconductor side. So this is the built-in potential barrier.
+[16:00] So because of these two barriers, there is no movement of charge carriers. Okay, and then
+[16:07] let&#x27;s see what happened, what happened when we apply a reverse bias. So reverse bias means we
+[16:21] apply a negative voltage to the metal with respect to the semiconductor. Okay, so with a reverse bias,
+[16:30] the potential barrier, the potential barrier, same from the metal side,
+[16:36] same from the metal side, remains the same because the barrier height is determined by the
+[16:41] energy difference between the work function of the metal and electron affinity of these semiconductors.
+[16:49] However, the barrier, the built-in potential barrier, so barrier height, same from the
+[16:55] semiconductor side, built-in potential barrier is greatly increased by the applied reverse bias.
+[17:04] So we have increased barrier height, same from the semiconductor side. Okay, then let&#x27;s see what
+[17:10] will happen when we apply the forward bias. So forward bias condition means we apply a positive
+[17:18] voltage to the metal with respect to the semiconductors. Okay, with the forward bias,
+[17:26] we still have the constant barrier height, same from the metal. Okay, but from the semiconductor
+[17:36] side, the barrier height is reduced by the applied forward bias. Okay, so built-in potential
+[17:45] minus applied forward bias, so we have the reduced barrier height. So in summary, the metal to
+[17:53] semiconductor barrier, so this is the Schachki barrier, this is called the Schachki barrier.
+[17:59] So this Schachki barrier height is constant, no matter what kind of voltage we apply. Okay,
+[18:06] so for forward bias or reverse bias, the Schachki barrier height remains the constant. So this is
+[18:14] a really important. Okay, on the other hand, the semiconductor to metal barrier, the semiconductor
+[18:20] to metal barrier, in other words, this is the built-in potential barrier. So this is
+[18:26] increased under the reverse bias, and this barrier height is decreased under the forward bias.
+[18:32] Okay, so because we have a constant barrier height from the metal to semiconductor,
+[18:39] okay, so we have the constant barrier height, same from the metal side,
+[18:45] but also because we have constant barrier height from the metal to semiconductor,
+[18:50] so there&#x27;s no current flow from the metal to semiconductor. Okay, however, the barrier height
+[18:57] from the semiconductor to metal can be controlled by the applied bias.
+[19:06] So current can flow under the forward bias condition
+[19:11] because the electron can move to the metal because of the lowered barrier.
+[19:21] So current flow in one way, similar to the PN junction.
+[19:27] So that&#x27;s why this is called as the Schachke barrier diode. So it has a rectifying properties.
+[19:36] Okay, so similar to the PN junction, we can determine the electrostatic properties of the
+[19:42] metal semiconductor junction. So we can first find the electric field
+[19:52] in the space charge region using the Poisson equation. So this is the Poisson equation
+[19:59] and the charge carrier density here, rho x, is due to the space charge in the depletion region.
+[20:06] And this is the same as the donor-adron concentration, Nd.
+[20:12] So we can find the electric field by integrating this term.
+[20:17] And we can find the expression of the electric field like this with the constant C1.
+[20:24] So we have a boundary condition that is the electric field is zero at the space charge edge.
+[20:32] Then we can find this constant C1. So the electric field at the space charge edge
+[20:40] equals to zero. Then we can find the expression for C1. Then we can rewrite the expression
+[20:47] of the electric field like this. So using the expression of the electric field, we can find
+[20:54] the potential distribution. So potential distribution, potential in the space charge region can be
+[21:03] found by integrating the electric field. Then we have the expression of the potential.
+[21:10] So here we set the interface between the metal and semiconductor at the lepros point.
+[21:17] So the potential at this point equals to zero because this is our reference.
+[21:24] Then we can find the built-in potential using this equation. So built-in potential is the
+[21:29] potential height at the edge of the depletion region. So we can find the built-in potential
+[21:36] from the potential at the edge of the depletion region defined like this. So this is the potential
+[21:42] at the edge of the depletion region, x equal to xn, and this is the built-in potential.
+[21:48] Because the interface between metal and semiconductor, x equal to zero is set as the
+[21:56] lepros point, and the potential at this point is zero. So built-in potential is the potential
+[22:03] at the edge of the depletion region. Then this is the built-in potential. So e and d
+[22:11] xn scale over 2 epsilon s. We can also find the space charge width. And this is defined like this.
+[22:25] And this is very similar to the one-sided p plus n junction. So similar to the one-side
+[22:34] junction, the entire space charge region is formed in the semiconductor region. So this is the metal,
+[22:42] and this is a semiconductor. And electrons move from semiconductor to the metal, and depletion
+[22:49] region is formed in the semiconductor region. So there&#x27;s an accumulation of electrolyte at the
+[22:54] interface, but there&#x27;s no depletion region in the metal. So depletion region is only
+[22:59] generated in the semiconductor region similar to the one-sided p plus n junction.
+[23:07] And we can also find the junction capacitance like this. And by plotting one over c prime
+[23:15] scale with respect to the reverse applied bias, we can also find the built-in potential.
+[23:22] This is also similar, actually same as the one-sided p and junction. So as we discussed previously,
+[23:33] in the Schachki junction, the ideal barrier height is determined by the energy difference between
+[23:40] the work function of the metal and the electron affinity of these semiconductors. So ideal Schachki
+[23:47] barrier height 5B0 is phi m work function of the metal and minus chi electron affinity of these
+[23:55] semiconductors. So this is the ideal Schachki barrier height. And there are several non-ideal
+[24:02] effects that can modify the Schachki barrier height. And one of the non-ideal effects is the
+[24:09] image force induced lowering. This is also called as the Schachki effect.
+[24:16] So let&#x27;s consider the case. An electron is approaching to metal. Okay. So as an electron approaches,
+[24:28] it will push electron in the metal from the surface. So because of the reverse force between
+[24:38] these two electrons, so as a result, a positively charged metal ion will be remained at the surface.
+[24:48] Then there&#x27;s a chromium authority force between these two particles, positive charged metal ion
+[24:54] and negatively charged electron. And the chromium authority force will lower the potential
+[25:02] barrier height. So that&#x27;s the Schachki barrier lowering effect. Okay. So in order to find the
+[25:09] amount of authority force between these two particles, we can add an image charge plus e
+[25:21] inside the metal located at the same distance x from the interface. Then we can write the
+[25:30] chromium authority force like this. So this is the chromium authority force between the electron and
+[25:36] image charge. And this can be, this image force can be described as minus e times electric field.
+[25:46] Okay. Then we can find the electric field like this. So this is the electric field.
+[25:56] Then we can find the potential distribution due to this electric field by integrating the
+[26:02] electric field. Then we can, we have this equation. Then we have this expression.
+[26:10] So this expression describes the potential distribution. Okay. So potential function.
+[26:16] And potential energy can be found by multiplying minus e to the potential function.
+[26:24] So we can find the potential energy. Then we can plot this potential energy with respect to the
+[26:30] distance. So this is the potential energy distribution for the situation that electron
+[26:40] is approaching to the metal. Okay. Then let&#x27;s consider the situation we apply a constant
+[26:51] electric field. So we apply the constant electric field. Then the total potential can be described
+[26:58] like this. So this is the potential due to the image force, image force. And this is the potential
+[27:07] due to the applied electric field. Then the total potential energy, total potential energy can be
+[27:15] displayed like this. Okay. And here, the dashed line here, dashed line, this is the potential energy
+[27:25] without the image force effect. So without the image force effect, the maximum barrier height is this.
+[27:34] Okay. So maximum barrier height is e times 5 e0. Okay. Without the lowering effect.
+[27:42] But with the lowering effect, this is reduced to this, which is 5 Bn, which is lower than 5 B0.
+[27:55] Okay. So with the image force effect, so the total potential barrier is reduced
+[28:02] from 5 Bn, 5 B0 to 5 Bn. So the peak potential barrier is lowered. And this lowering of the
+[28:12] barrier height is called the shakki effect or image force induced lowering. We can also find
+[28:21] the position of the maximum barrier, maximum barrier height, xm, by finding the position
+[28:29] where the first derivative of the potential becomes 0. Okay. First derivative of the potential
+[28:37] energy is 0. Okay. Then we can find xm defined like this. And we can also find the,
+[28:47] we can also find the amount of lowering of the potential barrier, delta phi. Okay. So delta phi
+[28:54] is defined like this. So this barrier lower effect is important when we derive the current
+[29:02] voltage relationship for the shakki barrier diode. So if you consider metal semiconductor interface,
+[29:11] so this solid line here, so this is the solid line here. So this is the energy band diagram
+[29:20] without considering the shakki barrier lowering effect. So this is the original,
+[29:26] so this is the original barrier height seen from the metal. Okay. But with the shakki
+[29:32] barrier lowering effect, so we have the delta phi, which is the lowering of the potential barrier,
+[29:40] then the barrier height seen from the metal is reduced to this. Okay. So when we, when you derive
+[29:51] the current voltage relationship of the shakki barrier diode, you need to consider this barrier
+[29:58] lowering effect. Then let&#x27;s say the ideal current voltage relationship for the shakki barrier diode.
+[30:09] So remember the current transport in the pn junction is due to the diffusion of minority
+[30:16] minority carriers. Okay. On the other hand, the shakki barrier diode current transport is due
+[30:23] to the majority carrier. So current transport happens based on the thermionic emission
+[30:31] of majority carrier overall potential barrier. Okay. So this figure shows the energy band
+[30:39] diagram of the shakki barrier diode and the total current is summation of two components,
+[30:45] jm2s and js2m. So js2m is the electron current density due to the flow of electron from the semiconductor
+[30:55] into metal and jm2s is the electron current density due to the flow of electron from the metal
+[31:02] into the semiconductor. Okay. Then the total current density can be described like this. So
+[31:09] total current density is js2m minus jm2s. So this is the net current density.
+[31:17] And if you go through all the derivation processes, then we can obtain this equation
+[31:24] for the total current in the shakki barrier diode. So this is the total current density.
+[31:30] And here, A star. A star is called as the effective Richardson constant.
+[31:46] Constant for thermionic emission. Okay. So this is the constant. And if we define the first part,
+[32:02] so this part, this part, if we define the first part as jst, which is the reverse
+[32:10] saturation current density, then we have a dislocation. So as the user diode current voltage
+[32:18] relationship, so you may notice that the current voltage relationship, this expression is really
+[32:25] similar, actually same as the current voltage relationship of the PN junction diode. Okay.
+[32:37] So here, jst, we can write jst like this. And here we have the term delta phi. Okay. In jst.
+[32:49] So here, delta phi is the image force lowering. Okay. And this image force lowering will increase
+[32:58] with the increase in the reverse bias voltage. So as we increase the reverse bias,
+[33:06] then it will increase this delta phi image force lowering. Then it will eventually increase jst.
+[33:15] Okay. So you can see that in this graph, as we increase the reverse bias, we also have the
+[33:26] increased reverse saturation current. Okay. So this is distinct from the PN junction diode,
+[33:34] where the reverse saturation current is independent on the applied reverse bias. Okay. So let&#x27;s compare
+[33:44] the Schachy-Berrier diode with the PN junction diode. So the differences between these two
+[33:50] types of diode came from the current mechanism. So as I explained before, the PN junction diode,
+[33:58] current is generated due to the diffusion of minority carriers, while for the Schachy-Berrier
+[34:06] diode, current is generated due to the thermionic emission of majority carrier over a potential
+[34:11] barrier. Okay. So the magnitude of the reverse saturation current is significantly different.
+[34:21] So the reverse saturation current density in the PN junction diode is dominated by the
+[34:28] generation current. Okay. And it is not very dependent on the applied reverse bias. So it&#x27;s
+[34:36] typically 10 to minus 7 and 8 centimeter square. So in the case of Schachy-Berrier diode,
+[34:44] the reverse saturation current increases with the applied reverse bias because of the barrier
+[34:50] lowering. Okay. Barrier lowering effect. So as a result, this jst is typically two or three
+[34:59] orders of magnitude higher than jst. Okay. So this is a greatly larger than js. So this is a typical
+[35:14] current voltage characteristic of the Schachy and PN junction diode. And as you can see, the
+[35:20] turn on voltage, turn on voltage of the Schachy-Berrier is much lower than turn on voltage of the PN
+[35:26] junction diode. So this is also came from the current different current mechanism. And another
+[35:35] different thing is switching characteristic. So also, in other words, frequency response.
+[35:43] So Schachy diode is a majority carrier device, while the PN junction diode is a minority
+[35:49] carrier device. Okay. So the majority carrier device can be operated under a high frequency
+[35:59] region because there&#x27;s no stored minority carriers. So the Schachy-Berrier diode is more
+[36:05] suitable than the PN junction diode for high frequency or fast switching applications.
+[36:14] So that&#x27;s those are the different things between Schachy diode and PN junction diode.
+[36:22] So the next concept we will cover in this chapter is ohmic contact.
+[36:27] So this is an opposite concept to the rectifying contact. So ohmic contact is the non rectifying
+[36:34] matter to semiconductor contact. And ohmic contact provides a low resistance junction,
+[36:42] low resistance junction, and current conduction. Conduction is available in both directions
+[36:50] between the metal and semiconductors. So in ohmic contact, current flow, current can flow metal
+[36:59] to semiconductor, and current can also flow semiconductor to metal. So current conduction
+[37:06] can happen in both directions. So that&#x27;s the ohmic contact. So there are two possible
+[37:17] ways to produce ohmic contact. The first one is ideal non rectifying barrier, and the second one
+[37:24] is tunneling barrier. So ideal non rectifying barrier can be formed by selecting proper
+[37:32] material combination of metal and semiconductors. So let&#x27;s first consider the case when the work
+[37:40] function of the semiconductor is greater than the work function of the metal. Okay, that means the
+[37:47] Fermi level of the metal is located above the Fermi level of the semiconductor. So if we make
+[37:56] contact, electron in the metal, electron in the metal move toward the semiconductor to occupy
+[38:05] the lowest possible energy stage. So we have more electron in the semiconductor. So semiconductor
+[38:13] becomes more n-type at the interface. Okay, so after we produce contact, so we have this kind
+[38:22] of energy band diagram. So in this region, we have more electron and this region becomes more n-type.
+[38:33] Okay, so remember the Fermi level here is aligned throughout the entire system.
+[38:44] So in this situation, if we apply a forward bias, forward bias, that means we apply a positive
+[38:51] voltage to the metal with respect to the semiconductor. Okay, so if we apply the forward bias, then
+[39:01] electron from the semiconductor in the conduction band can easily downhill from the semiconductor
+[39:09] to metal. Okay, so there&#x27;s no barrier for electron. So if we apply the reverse bias,
+[39:17] so electron, so reverse bias means we apply negative bias to the metal with respect to the
+[39:24] semiconductor. So if we apply reverse bias, electron also easily moves from the metal
+[39:33] to a semiconductor. So easily downhill from the metal to semiconductors. So there&#x27;s no
+[39:41] barrier for electron as well. So this is considered as a non-rectifying contact, in other words,
+[39:50] ohmic contact because current conduction can happen in both directions. So forward bias condition,
+[39:56] current conduction, current flow from metal to semiconductor, and in reverse bias condition,
+[40:03] current flow from semiconductor to metal. So this is non-rectifying contact. So in other
+[40:09] words, ohmic contact. So for p-type semiconductors, so ohmic contact can be formed when the work
+[40:18] function of the metal is greater than the work function of the semiconductor. Then electron,
+[40:24] so then the Fermi level of the semiconductor is located above the Fermi level of the metal.
+[40:32] That means electrons, electrons from the semiconductor move toward the metal. And movement of electron will
+[40:42] leave, will leave the hole in the semiconductor. So the semiconductor at this interface becomes more
+[40:52] p-type. So more p-type and near the junction. So semiconductor becomes more p-type near the junction
+[41:07] and no barrier is formed at the junction. So in the forward and reverse bias condition,
+[41:13] electron or hole can freely flow from the metal to semiconductor or semiconductor to metal. So
+[41:20] there&#x27;s no barrier at this idea, non-rectifying barrier. Okay, so another way to produce ohmic
+[41:32] contact is to use heavily doped semiconductor to make a tunneling barrier. Okay, so as we discussed
+[41:43] previously, the width of the differential region depends on the doping concentration. And it
+[41:51] decreases as the doping concentration increases. So in the metal semiconductor contact, we have a
+[42:00] depression region. And as we increase the doping concentration of the semiconductor, we have
+[42:06] reduced depression region width. Okay, so as the doping concentration increases, the probability
+[42:16] of tunneling through the barrier increases. Because as doping concentration increases, we have reduced
+[42:23] the depression region width. Okay, so this figure shows the energy band diagram of the
+[42:31] metal semiconductor junction with the high concentration semiconductors. So this is the
+[42:36] heavily doped region. And because of the high doping concentration, we have a very narrow
+[42:42] depression region width. Okay, so as shown in this figure, the tunneling through the
+[42:48] shakibarrier, tunneling through the shakibarrier becomes available because of the narrow depression
+[42:55] region. So the tunneling current can be described like this. And this is exponentially increases
+[43:05] with the doping concentration. Okay, because as the doping concentration increases, we have
+[43:11] reduced the depression width. So the tunneling probability increases further. So that&#x27;s why we</pre></details></div>
 <h2 id="s904">부록<small>이 문서 읽는 법 · 출처</small></h2>
-<div class="fig"><b>원문</b> = [반도체공학 강의자료] Chapter 9. Metal-Semiconductor and Semiconductor Heterojunctions (본문 12쪽). 쪽 번호는 이 원본 기준. 받은 PDF 의 13~23쪽은 내 굿노트 필기 페이지다.<br><b>오프라인</b> = 2026-11-25 강의실 수업, 굿노트 녹음 64분 23초(전사 583줄 — 수업 시작 Ch.8 보충 13분, 수업 외 이야기 3분, Ch.9 48분). 타임스탬프는 녹음 기준.<br><b>오프라인(12/02)</b> = 2026-12-02 강의실 수업, 굿노트 녹음 2개(짧은 녹음 36초 + 본 녹음 71분 52초, 전사 6 + 1,372줄). 본 녹음 00:00~11:24 오믹 정리·TLM, 11:24~32:15 이종접합(12쪽), 32:15~71:51 Ch.10. 타임스탬프는 본 녹음 기준이다. "짧은"이 붙은 것만 짧은 녹음 기준이다. 판서 = 카톡으로 받은 강의실 화면 사진 24장 가운데 Ch.9 몫 8장(흔들리거나 메뉴가 가린 사진 제외).<br><b>판서</b> = 11/25 강의실 화면 사진 9장(카톡 전송본, 찍은 순서대로 재배열). 쌓여 가는 판서는 단계별로 둘 다 넣었다.<br><b>내 필기</b> = 굿노트 18~23쪽.<br><b>작년(2025) 필기</b> = 2025-11-19 수업 Ch.9 필기 6쪽(전체 필기본 38쪽 중 20~25쪽).<br>수치 예시(Δφ, x<sub>m</sub>, E<sub>00</sub>, J<sub>sT</sub>)는 Si(ε<sub>r</sub> = 11.7, m* = 0.26m₀), 300 K 로 직접 계산한 값이다.<br>이 장은 LMS 영상 강의가 없어(받은 자료 기준) 6·8·9쪽은 녹음 없이 해설·작년 필기로만 채웠다.</div>
+<div class="fig"><b>원문</b> = [반도체공학 강의자료] Chapter 9. Metal-Semiconductor and Semiconductor Heterojunctions (본문 12쪽). 쪽 번호는 이 원본 기준. 받은 PDF 의 13~23쪽은 내 굿노트 필기 페이지다.<br><b>오프라인</b> = 2026-11-25 강의실 수업, 굿노트 녹음 64분 23초(전사 583줄 — 수업 시작 Ch.8 보충 13분, 수업 외 이야기 3분, Ch.9 48분). 타임스탬프는 녹음 기준.<br><b>강의(LMS)</b> = LMS 강의 영상을 화면 녹화한 3토막(2026-12-09, 16:18 × 3). 강의 부분은 00:00~43:18(영상 플레이어 43:12 부근에서 녹화가 끊김). Overview·Contents 는 한국어, 4쪽부터 영어. 타임스탬프는 녹화 기준. 판서·쪽 사진 = 녹화에서 슬라이드 영역(656×492)을 잘라 1.5배로 키운 것(l_b01~07 · l_s03~11).<br><b>오프라인(12/02)</b> = 2026-12-02 강의실 수업, 굿노트 녹음 2개(짧은 녹음 36초 + 본 녹음 71분 52초, 전사 6 + 1,372줄). 본 녹음 00:00~11:24 오믹 정리·TLM, 11:24~32:15 이종접합(12쪽), 32:15~71:51 Ch.10. 타임스탬프는 본 녹음 기준이다. "짧은"이 붙은 것만 짧은 녹음 기준이다. 판서 = 카톡으로 받은 강의실 화면 사진 24장 가운데 Ch.9 몫 8장(흔들리거나 메뉴가 가린 사진 제외).<br><b>판서</b> = 11/25 강의실 화면 사진 9장(카톡 전송본, 찍은 순서대로 재배열). 쌓여 가는 판서는 단계별로 둘 다 넣었다.<br><b>내 필기</b> = 굿노트 18~23쪽.<br><b>작년(2025) 필기</b> = 2025-11-19 수업 Ch.9 필기 6쪽(전체 필기본 38쪽 중 20~25쪽).<br>수치 예시(Δφ, x<sub>m</sub>, E<sub>00</sub>, J<sub>sT</sub>)는 Si(ε<sub>r</sub> = 11.7, m* = 0.26m₀), 300 K 로 직접 계산한 값이다.<br>이 장은 LMS 영상 강의가 없어(받은 자료 기준) 6·8·9쪽은 녹음 없이 해설·작년 필기로만 채웠다.</div>
 <a class="top" href="#top">맨 위로</a>
 </div>
 </body>
